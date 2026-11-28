@@ -109,6 +109,10 @@
     {
       "at": "2026-11-28T01:07:18Z",
       "stars": 3
+    },
+    {
+      "at": "2026-11-28T23:23:16Z",
+      "stars": 3
     }
   ],
   "AlexLiAtDuo/mcp-active-directory-server": [
@@ -236,6 +240,10 @@
     },
     {
       "at": "2026-11-28T01:07:18Z",
+      "stars": 7
+    },
+    {
+      "at": "2026-11-28T23:23:16Z",
       "stars": 7
     }
   ],
@@ -543,6 +551,10 @@
     {
       "at": "2026-11-17T01:36:26Z",
       "stars": 7874
+    },
+    {
+      "at": "2026-11-28T23:23:16Z",
+      "stars": 7911
     }
   ],
   "Dominic789654/awesome-deepseek-harness": [
@@ -713,6 +725,12 @@
       "stars": 0
     }
   ],
+  "IronAdamant/coordinationhub": [
+    {
+      "at": "2026-11-28T23:23:16Z",
+      "stars": 0
+    }
+  ],
   "Ironsail-llc/genus-os": [
     {
       "at": "2026-11-26T01:35:52Z",
@@ -747,6 +765,12 @@
     {
       "at": "2026-11-22T23:15:41Z",
       "stars": 0
+    }
+  ],
+  "JSONbored/mem0-aio": [
+    {
+      "at": "2026-11-28T23:23:16Z",
+      "stars": 21
     }
   ],
   "Jerit3787/htb-mcp": [
@@ -877,6 +901,12 @@
     {
       "at": "2026-11-26T01:35:52Z",
       "stars": 2345
+    }
+  ],
+  "MN-company/whatsapp-copilot": [
+    {
+      "at": "2026-11-28T23:23:16Z",
+      "stars": 0
     }
   ],
   "MRvirusIR/wraith": [
@@ -1227,6 +1257,12 @@
     {
       "at": "2026-11-18T15:08:52Z",
       "stars": 3745
+    }
+  ],
+  "The-Hades-Organization/Hephaestus": [
+    {
+      "at": "2026-11-28T23:23:16Z",
+      "stars": 0
     }
   ],
   "The-Y-CRM/the-y-crm-mcp": [
@@ -2337,6 +2373,12 @@
       "stars": 8
     }
   ],
+  "fadiuniv1/MY_local_AI_project_public": [
+    {
+      "at": "2026-11-28T23:23:16Z",
+      "stars": 0
+    }
+  ],
   "fallintoplace/temporal-rs": [
     {
       "at": "2026-11-13T23:16:10Z",
@@ -2873,6 +2915,10 @@
     {
       "at": "2026-11-28T15:05:00Z",
       "stars": 102
+    },
+    {
+      "at": "2026-11-28T23:23:16Z",
+      "stars": 103
     }
   ],
   "hummbl-io/oss": [
@@ -2909,6 +2955,12 @@
     {
       "at": "2026-11-09T04:46:47Z",
       "stars": 0
+    }
+  ],
+  "integry/propr": [
+    {
+      "at": "2026-11-28T23:23:16Z",
+      "stars": 43
     }
   ],
   "itomek/itomek-news-digest-agent": [
@@ -4027,6 +4079,10 @@
     {
       "at": "2026-11-27T01:29:55Z",
       "stars": 0
+    },
+    {
+      "at": "2026-11-28T23:23:16Z",
+      "stars": 0
     }
   ],
   "shanselman/sandbox-mcp": [
@@ -4157,6 +4213,18 @@
     {
       "at": "2026-11-10T22:51:47Z",
       "stars": 0
+    }
+  ],
+  "stevenwdhu/chipmunk-money": [
+    {
+      "at": "2026-11-28T23:23:16Z",
+      "stars": 0
+    }
+  ],
+  "strata-space/strata-claude-plugin": [
+    {
+      "at": "2026-11-28T23:23:16Z",
+      "stars": 1
     }
   ],
   "sumioshi/wacrew": [
@@ -4353,6 +4421,10 @@
     {
       "at": "2026-11-28T15:05:00Z",
       "stars": 18882
+    },
+    {
+      "at": "2026-11-28T23:23:16Z",
+      "stars": 18946
     }
   ],
   "tanthanhkid/trinity": [
@@ -4708,6 +4780,12 @@
   "yuttan/unofficial-hermes-remote": [
     {
       "at": "2026-11-20T14:55:27Z",
+      "stars": 0
+    }
+  ],
+  "yyildiz/importly-mcp": [
+    {
+      "at": "2026-11-28T23:23:16Z",
       "stars": 0
     }
   ],
