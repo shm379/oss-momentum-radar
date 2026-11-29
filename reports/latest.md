@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-11-29 05:43
+Updated UTC: 2026-11-29 15:05
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-11-29 | 6493 | v0.52.0 | 2026-11-29 | 100+ | 100+ | 100+ | 18992 | not yet measurable | 1384 | not yet measurable | Apache-2.0 |
 | [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-11-29 | 0 | none | — | 100+ | 100+ | 100+ | 103 | 1 | 6 | not yet measurable | MIT |
-| [alphagov/govuk-helm-charts](https://github.com/alphagov/govuk-helm-charts) | infrastructure automation | 2026-11-29 | 20 | kubernetes-events-shipper-1.3.0 | 2026-11-19 | 100+ | 100+ | 100+ | 24 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [mostlydev/shrooms](https://github.com/mostlydev/shrooms) | agent coordination | 2026-11-29 | 17 | v0.43.1 | 2026-11-29 | 79 | 100+ | 100+ | 21 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [objectstack-ai/hotcrm](https://github.com/objectstack-ai/hotcrm) | open source CRM | 2026-11-29 | 71 | v6.7.0 | 2026-11-27 | 11 | 46 | 100+ | 10 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [Langspan/LangSpan.dev](https://github.com/Langspan/LangSpan.dev) | agent coordination | 2026-11-29 | 52 | v0.15.1 | 2026-11-29 | 71 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [Nonprofit-Collaborative/BarnCRM](https://github.com/Nonprofit-Collaborative/BarnCRM) | open source CRM | 2026-11-29 | 5 | none | — | 9 | 35 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [qomiralabs/ujira-mcp](https://github.com/qomiralabs/ujira-mcp) | mcp server | 2026-11-29 | 31 | none | — | 7 | 61 | 81 | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [hhenson/hgl-ai](https://github.com/hhenson/hgl-ai) | agent coordination | 2026-11-29 | 61 | none | — | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [koteshrv/career-agent](https://github.com/koteshrv/career-agent) | self hosted agent | 2026-11-29 | 0 | none | — | 32 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [coollabsio/coolify](https://github.com/coollabsio/coolify) | self hosted paas | 2026-11-29 | 49 | v4.8.0-rc.1 | 2026-11-29 | 1 | 83 | 100+ | 67254 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-11-29 | 6440 | v0.52.0 | 2026-11-29 | 100+ | 100+ | 100+ | 19084 | 202 | not yet measurable | not yet measurable | Apache-2.0 |
+| [aryadwiputra/point-of-sales](https://github.com/aryadwiputra/point-of-sales) | open source CRM | 2026-11-29 | 4 | v3.1.1 | 2026-11-29 | 90 | 100+ | 100+ | 405 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
+| [samson-art/transcriptor-mcp](https://github.com/samson-art/transcriptor-mcp) | mcp server | 2026-11-29 | 7 | v1.2.0 | 2026-07-02 | 65 | 100+ | 100+ | 26 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [alexeygrigorev/agent-hub](https://github.com/alexeygrigorev/agent-hub) | agent coordination | 2026-11-29 | 60 | none | — | 36 | 88 | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [shuji-bonji/s1000d-stack](https://github.com/shuji-bonji/s1000d-stack) | mcp server | 2026-11-29 | 11 | none | — | 15 | 50 | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [tomorrowflow/glovebox](https://github.com/tomorrowflow/glovebox) | self hosted agent | 2026-11-29 | 3 | none | — | 30 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [tranhoangtu-it/agentlens](https://github.com/tranhoangtu-it/agentlens) | self hosted agent | 2026-11-29 | 0 | v1.18.0 | 2026-11-29 | 21 | 23 | 23 | 4 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [lietuva-mcp/sodra](https://github.com/lietuva-mcp/sodra) | mcp server | 2026-11-29 | 0 | v0.1.0 | 2026-11-28 | 6 | 8 | 8 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
