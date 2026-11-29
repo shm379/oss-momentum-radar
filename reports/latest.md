@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-11-28 23:23
+Updated UTC: 2026-11-29 05:43
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-11-28 | 6479 | v0.51.2 | 2026-11-28 | 100+ | 100+ | 100+ | 18946 | 239 | 1338 | not yet measurable | Apache-2.0 |
-| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-11-28 | 0 | none | — | 100+ | 100+ | 100+ | 103 | not yet measurable | 6 | not yet measurable | MIT |
-| [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | open source CRM | 2026-11-28 | 1109 | 24.0.4 | 2026-11-25 | 31 | 100+ | 100+ | 7911 | not yet measurable | not yet measurable | not yet measurable | GPL-3.0 |
-| [integry/propr](https://github.com/integry/propr) | self hosted agent | 2026-11-28 | 76 | desktop-linux-preview-v0.9.3-f9a13635e9d8-all-signed | 2026-11-20 | 42 | 100+ | 100+ | 43 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2026-11-28 | 5118 | monochromatic-git-policy-cli-v0.6.1-alpha.55 | 2026-11-28 | 100+ | 100+ | 100+ | 7 | 0 | not yet measurable | not yet measurable | LGPL-3.0 |
-| [Aiden-HQ/AidenHQ](https://github.com/Aiden-HQ/AidenHQ) | self hosted agent | 2026-11-28 | 37 | 2026.11.28.2 | 2026-11-28 | 73 | 100+ | 100+ | 3 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
-| [The-Hades-Organization/Hephaestus](https://github.com/The-Hades-Organization/Hephaestus) | mcp server | 2026-11-28 | 0 | none | — | 1 | 34 | 35 | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [shaltut/agents-board](https://github.com/shaltut/agents-board) | agent coordination | 2026-11-28 | 10 | none | — | 81 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [fadiuniv1/MY_local_AI_project_public](https://github.com/fadiuniv1/MY_local_AI_project_public) | self hosted agent | 2026-11-28 | 0 | v1.0.0 | 2026-11-27 | 10 | 26 | 26 | 0 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
-| [stevenwdhu/chipmunk-money](https://github.com/stevenwdhu/chipmunk-money) | mcp server | 2026-11-28 | 0 | v0.4.1 | 2026-11-20 | 20 | 22 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-11-29 | 6493 | v0.52.0 | 2026-11-29 | 100+ | 100+ | 100+ | 18992 | not yet measurable | 1384 | not yet measurable | Apache-2.0 |
+| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-11-29 | 0 | none | — | 100+ | 100+ | 100+ | 103 | 1 | 6 | not yet measurable | MIT |
+| [alphagov/govuk-helm-charts](https://github.com/alphagov/govuk-helm-charts) | infrastructure automation | 2026-11-29 | 20 | kubernetes-events-shipper-1.3.0 | 2026-11-19 | 100+ | 100+ | 100+ | 24 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [mostlydev/shrooms](https://github.com/mostlydev/shrooms) | agent coordination | 2026-11-29 | 17 | v0.43.1 | 2026-11-29 | 79 | 100+ | 100+ | 21 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [objectstack-ai/hotcrm](https://github.com/objectstack-ai/hotcrm) | open source CRM | 2026-11-29 | 71 | v6.7.0 | 2026-11-27 | 11 | 46 | 100+ | 10 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [Langspan/LangSpan.dev](https://github.com/Langspan/LangSpan.dev) | agent coordination | 2026-11-29 | 52 | v0.15.1 | 2026-11-29 | 71 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [Nonprofit-Collaborative/BarnCRM](https://github.com/Nonprofit-Collaborative/BarnCRM) | open source CRM | 2026-11-29 | 5 | none | — | 9 | 35 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [qomiralabs/ujira-mcp](https://github.com/qomiralabs/ujira-mcp) | mcp server | 2026-11-29 | 31 | none | — | 7 | 61 | 81 | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [hhenson/hgl-ai](https://github.com/hhenson/hgl-ai) | agent coordination | 2026-11-29 | 61 | none | — | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [koteshrv/career-agent](https://github.com/koteshrv/career-agent) | self hosted agent | 2026-11-29 | 0 | none | — | 32 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
