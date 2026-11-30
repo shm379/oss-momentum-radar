@@ -10,9 +10,12 @@ class Tests(unittest.TestCase):
         self.assertIn("agent coordination", radar.TOPICS)
         self.assertIn("self hosted paas", radar.TOPICS)
 
-    def test_default_topics_cover_opsless_and_ci_cd_reliability(self):
+    def test_default_topics_cover_opsless_crawling_and_ci_cd_reliability(self):
         self.assertIn("ci/cd reliability", radar.TOPICS)
         self.assertIn("infrastructure automation", radar.TOPICS)
+        self.assertIn("server monitoring", radar.TOPICS)
+        self.assertIn("self hosted deployment", radar.TOPICS)
+        self.assertIn("rust web data", radar.TOPICS)
 
     def test_duplicate_results_merge_topic_names(self):
         def api(_):
