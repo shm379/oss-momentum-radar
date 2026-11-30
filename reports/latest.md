@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-11-29 23:43
+Updated UTC: 2026-11-30 06:20
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-11-29 | 0 | none | — | 100+ | 100+ | 100+ | 104 | 1 | 6 | not yet measurable | MIT |
-| [Cotal-AI/Cotal](https://github.com/Cotal-AI/Cotal) | agent coordination | 2026-11-29 | 352 | v0.187.0 | 2026-11-29 | 100+ | 100+ | 100+ | 414 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [alphagov/govuk-helm-charts](https://github.com/alphagov/govuk-helm-charts) | infrastructure automation | 2026-11-29 | 20 | kubernetes-events-shipper-1.3.0 | 2026-11-19 | 100+ | 100+ | 100+ | 24 | 0 | 0 | not yet measurable | MIT |
-| [AftabIbrahimKazi/ai-dev-kit](https://github.com/AftabIbrahimKazi/ai-dev-kit) | mcp server | 2026-11-29 | 0 | none | — | 5 | 100+ | 100+ | 15 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2026-11-29 | 5121 | monochromatic-mpm-shadow-v0.2.7-alpha.28 | 2026-11-29 | 100+ | 100+ | 100+ | 7 | 0 | not yet measurable | not yet measurable | LGPL-3.0 |
-| [NTLx/ServerFS_MCP](https://github.com/NTLx/ServerFS_MCP) | mcp server | 2026-11-29 | 0 | v0.26.0 | 2026-11-26 | 7 | 85 | 100+ | 6 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [akhanatoon/quench](https://github.com/akhanatoon/quench) | mcp server | 2026-11-29 | 2 | v0.6.3 | 2026-11-29 | 28 | 55 | 55 | 2 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [foolish-dev/niri-dotfiles](https://github.com/foolish-dev/niri-dotfiles) | mcp server | 2026-11-29 | 0 | none | — | 24 | 86 | 86 | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [Langspan/LangSpan.dev](https://github.com/Langspan/LangSpan.dev) | agent coordination | 2026-11-29 | 50 | v0.18.2 | 2026-11-29 | 33 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [angelstreet/mycodebox](https://github.com/angelstreet/mycodebox) | self hosted agent | 2026-11-29 | 0 | none | — | 100+ | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-11-30 | 5129 | v0.52.0 | 2026-11-29 | 100+ | 100+ | 100+ | 19187 | 195 | 1385 | not yet measurable | Apache-2.0 |
+| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-11-30 | 0 | none | — | 99 | 99 | 100+ | 105 | 2 | 6 | not yet measurable | MIT |
+| [multica-ai/multica](https://github.com/multica-ai/multica) | self hosted agent | 2026-11-30 | 2190 | v0.13.0 | 2026-11-25 | 11 | 100+ | 100+ | 58423 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
+| [vibeunion/supacloud](https://github.com/vibeunion/supacloud) | self hosted paas | 2026-11-30 | 1 | unknown | — | 17 | 100+ | 100+ | 26 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [Crosery/herdr-pocket](https://github.com/Crosery/herdr-pocket) | self hosted agent | 2026-11-30 | 0 | v0.2.67 | 2026-11-30 | 11 | 56 | 100+ | 8 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
+| [chenwenxinqaq/unified-memory-app](https://github.com/chenwenxinqaq/unified-memory-app) | mcp server | 2026-11-30 | 0 | v0.1.28 | 2026-11-27 | 1 | 100+ | 100+ | 2 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [angelstreet/mycodebox](https://github.com/angelstreet/mycodebox) | self hosted agent | 2026-11-30 | 0 | none | — | 100+ | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [zakiego/palui](https://github.com/zakiego/palui) | self hosted agent | 2026-11-30 | 1 | none | — | 17 | 88 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [margetrp-hub/image-agent-studio](https://github.com/margetrp-hub/image-agent-studio) | self hosted agent | 2026-11-30 | 15 | v1.0.33 | 2026-11-28 | 18 | 24 | 32 | 6 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [arthurhoch/context-mcp](https://github.com/arthurhoch/context-mcp) | mcp server, self hosted agent | 2026-11-30 | 2 | v0.2.0 | 2026-11-29 | 9 | 9 | 9 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
