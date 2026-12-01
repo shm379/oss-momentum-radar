@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-11-30 06:20
+Updated UTC: 2026-12-01 01:07
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-11-30 | 5129 | v0.52.0 | 2026-11-29 | 100+ | 100+ | 100+ | 19187 | 195 | 1385 | not yet measurable | Apache-2.0 |
-| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-11-30 | 0 | none | — | 99 | 99 | 100+ | 105 | 2 | 6 | not yet measurable | MIT |
-| [multica-ai/multica](https://github.com/multica-ai/multica) | self hosted agent | 2026-11-30 | 2190 | v0.13.0 | 2026-11-25 | 11 | 100+ | 100+ | 58423 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
-| [vibeunion/supacloud](https://github.com/vibeunion/supacloud) | self hosted paas | 2026-11-30 | 1 | unknown | — | 17 | 100+ | 100+ | 26 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [Crosery/herdr-pocket](https://github.com/Crosery/herdr-pocket) | self hosted agent | 2026-11-30 | 0 | v0.2.67 | 2026-11-30 | 11 | 56 | 100+ | 8 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
-| [chenwenxinqaq/unified-memory-app](https://github.com/chenwenxinqaq/unified-memory-app) | mcp server | 2026-11-30 | 0 | v0.1.28 | 2026-11-27 | 1 | 100+ | 100+ | 2 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [angelstreet/mycodebox](https://github.com/angelstreet/mycodebox) | self hosted agent | 2026-11-30 | 0 | none | — | 100+ | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [zakiego/palui](https://github.com/zakiego/palui) | self hosted agent | 2026-11-30 | 1 | none | — | 17 | 88 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [margetrp-hub/image-agent-studio](https://github.com/margetrp-hub/image-agent-studio) | self hosted agent | 2026-11-30 | 15 | v1.0.33 | 2026-11-28 | 18 | 24 | 32 | 6 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [arthurhoch/context-mcp](https://github.com/arthurhoch/context-mcp) | mcp server, self hosted agent | 2026-11-30 | 2 | v0.2.0 | 2026-11-29 | 9 | 9 | 9 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-01 | 0 | none | — | 99 | 99 | 100+ | 107 | 3 | 7 | not yet measurable | MIT |
+| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-12-01 | 5443 | v0.53.0 | 2026-11-30 | 100+ | 100+ | 100+ | 19332 | 248 | not yet measurable | not yet measurable | Apache-2.0 |
+| [alphagov/govuk-helm-charts](https://github.com/alphagov/govuk-helm-charts) | infrastructure automation | 2026-12-01 | 22 | kubernetes-events-shipper-1.3.0 | 2026-11-19 | 100+ | 100+ | 100+ | 24 | 0 | not yet measurable | not yet measurable | MIT |
+| [corten-run/corten](https://github.com/corten-run/corten) | rust web data | 2026-12-01 | 166 | v0.3.0 | 2026-11-26 | 100+ | 100+ | 100+ | 10 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2026-12-01 | 5175 | monochromatic-cargo-shadow-v0.1.5-alpha.28 | 2026-12-01 | 100+ | 100+ | 100+ | 7 | 0 | not yet measurable | not yet measurable | LGPL-3.0 |
+| [magicprinc/python-mcp](https://github.com/magicprinc/python-mcp) | mcp server | 2026-12-01 | 0 | v0.2.4 | 2026-11-30 | 42 | 68 | 68 | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [kiff/planque](https://github.com/kiff/planque) | self hosted agent | 2026-12-01 | 16 | none | — | 24 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
+| [ClickerMonkey/fnloom](https://github.com/ClickerMonkey/fnloom) | self hosted agent | 2026-12-01 | 0 | none | — | 41 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [KNDPZ/WASP](https://github.com/KNDPZ/WASP) | self hosted deployment | 2026-12-01 | 0 | v18.4.0h | 2026-12-01 | 12 | 29 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [Keiichi4414/frontatlas-data](https://github.com/Keiichi4414/frontatlas-data) | mcp server | 2026-12-01 | 0 | none | — | 7 | 12 | 12 | 0 | not yet measurable | not yet measurable | not yet measurable | CC-BY-4.0 |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
