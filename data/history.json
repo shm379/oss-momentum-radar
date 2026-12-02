@@ -917,6 +917,10 @@
     {
       "at": "2026-11-29T23:43:20Z",
       "stars": 1
+    },
+    {
+      "at": "2026-12-02T21:29:59Z",
+      "stars": 1
     }
   ],
   "Lasqueti/vanquel-oss": [
@@ -1567,6 +1571,12 @@
       "stars": 1
     }
   ],
+  "abidevopsec-hub/abidevopsec-hub": [
+    {
+      "at": "2026-12-02T21:29:59Z",
+      "stars": 0
+    }
+  ],
   "abulhasanlakhani/gigcraft-for-fiverr": [
     {
       "at": "2026-11-29T05:43:57Z",
@@ -1629,6 +1639,12 @@
     {
       "at": "2026-11-24T03:49:38Z",
       "stars": 6124
+    }
+  ],
+  "aifusionone/allai-mcp": [
+    {
+      "at": "2026-12-02T21:29:59Z",
+      "stars": 0
     }
   ],
   "aignerdevelopment/harnessator": [
@@ -2169,6 +2185,10 @@
     {
       "at": "2026-12-01T01:07:53Z",
       "stars": 10
+    },
+    {
+      "at": "2026-12-02T21:29:59Z",
+      "stars": 10
     }
   ],
   "courage-zen/excel-mcp": [
@@ -2369,6 +2389,12 @@
     {
       "at": "2026-11-17T01:36:26Z",
       "stars": 1
+    }
+  ],
+  "dork-labs/dorkos": [
+    {
+      "at": "2026-12-02T21:29:59Z",
+      "stars": 11
     }
   ],
   "dr-robert-li/frecklebubby": [
@@ -3137,12 +3163,22 @@
     {
       "at": "2026-12-01T01:07:53Z",
       "stars": 107
+    },
+    {
+      "at": "2026-12-02T21:29:59Z",
+      "stars": 107
     }
   ],
   "hummbl-io/oss": [
     {
       "at": "2026-11-24T03:49:38Z",
       "stars": 1
+    }
+  ],
+  "huzaihhyx/status": [
+    {
+      "at": "2026-12-02T21:29:59Z",
+      "stars": 0
     }
   ],
   "hyphae-to/hyp": [
@@ -3217,6 +3253,12 @@
       "stars": 18
     }
   ],
+  "jakegallen/poascan": [
+    {
+      "at": "2026-12-02T21:29:59Z",
+      "stars": 0
+    }
+  ],
   "jasmine7310/CS239_FinancialAdvisor_JasmineFan": [
     {
       "at": "2026-11-21T05:43:43Z",
@@ -3233,6 +3275,12 @@
     {
       "at": "2026-11-10T14:23:20Z",
       "stars": 3
+    }
+  ],
+  "jumpifequal/mcp-freesound": [
+    {
+      "at": "2026-12-02T21:29:59Z",
+      "stars": 0
     }
   ],
   "just-every/run-orbit": [
@@ -3421,6 +3469,10 @@
     {
       "at": "2026-11-24T03:49:38Z",
       "stars": 161782
+    },
+    {
+      "at": "2026-12-02T21:29:59Z",
+      "stars": 162304
     }
   ],
   "lduchosal/kenboard": [
@@ -3687,6 +3739,12 @@
       "stars": 2
     }
   ],
+  "mikolstoppler/quicken-mcp": [
+    {
+      "at": "2026-12-02T21:29:59Z",
+      "stars": 0
+    }
+  ],
   "mindroom-ai/mindroom": [
     {
       "at": "2026-11-08T04:35:18Z",
@@ -3754,6 +3812,12 @@
   "monkeyWie/reignhub": [
     {
       "at": "2026-11-19T15:38:12Z",
+      "stars": 0
+    }
+  ],
+  "morshedgit/opensignoff": [
+    {
+      "at": "2026-12-02T21:29:59Z",
       "stars": 0
     }
   ],
@@ -4139,6 +4203,12 @@
     {
       "at": "2026-11-27T01:29:55Z",
       "stars": 2
+    }
+  ],
+  "pyrpc/mcp-skills": [
+    {
+      "at": "2026-12-02T21:29:59Z",
+      "stars": 0
     }
   ],
   "qomiralabs/ujira-mcp": [
@@ -4579,6 +4649,12 @@
       "stars": 0
     }
   ],
+  "stokaro/arcforge": [
+    {
+      "at": "2026-12-02T21:29:59Z",
+      "stars": 0
+    }
+  ],
   "strata-space/strata-claude-plugin": [
     {
       "at": "2026-11-28T23:23:16Z",
@@ -4631,6 +4707,12 @@
     {
       "at": "2026-11-15T04:54:43Z",
       "stars": 1
+    }
+  ],
+  "szmughal/szmughal": [
+    {
+      "at": "2026-12-02T21:29:59Z",
+      "stars": 0
     }
   ],
   "tadasant/zimmer": [
