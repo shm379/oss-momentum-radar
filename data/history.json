@@ -151,6 +151,12 @@
       "stars": 10
     }
   ],
+  "AndryanZulfi/hermes-server-stack": [
+    {
+      "at": "2026-12-04T01:02:23Z",
+      "stars": 1
+    }
+  ],
   "AntelopeJS/dms": [
     {
       "at": "2026-11-20T00:19:29Z",
@@ -481,6 +487,10 @@
     {
       "at": "2026-11-29T23:43:20Z",
       "stars": 414
+    },
+    {
+      "at": "2026-12-04T01:02:23Z",
+      "stars": 418
     }
   ],
   "Crosery/herdr-pocket": [
@@ -603,6 +613,12 @@
     {
       "at": "2026-11-22T05:13:25Z",
       "stars": 435
+    }
+  ],
+  "Dzarlax-AI/health_dashboard": [
+    {
+      "at": "2026-12-04T01:02:23Z",
+      "stars": 1
     }
   ],
   "EduPucheta/exoplanet-data-mcp": [
@@ -1455,6 +1471,12 @@
       "stars": 2
     }
   ],
+  "Xaxis/blocklore.space": [
+    {
+      "at": "2026-12-04T01:02:23Z",
+      "stars": 0
+    }
+  ],
   "XingLingQAQ/UptimePolaris": [
     {
       "at": "2026-11-23T17:27:29Z",
@@ -2189,6 +2211,10 @@
     {
       "at": "2026-12-02T21:29:59Z",
       "stars": 10
+    },
+    {
+      "at": "2026-12-04T01:02:23Z",
+      "stars": 10
     }
   ],
   "courage-zen/excel-mcp": [
@@ -2391,6 +2417,12 @@
       "stars": 1
     }
   ],
+  "dooven-prime/aigc-lite": [
+    {
+      "at": "2026-12-04T01:02:23Z",
+      "stars": 0
+    }
+  ],
   "dork-labs/dorkos": [
     {
       "at": "2026-12-02T21:29:59Z",
@@ -2401,6 +2433,12 @@
     {
       "at": "2026-11-20T14:55:27Z",
       "stars": 1
+    }
+  ],
+  "dragonked2/alphacode": [
+    {
+      "at": "2026-12-04T01:02:23Z",
+      "stars": 729
     }
   ],
   "dreamor/MemVault": [
@@ -2460,6 +2498,12 @@
   "egao1980/lisp-mcp": [
     {
       "at": "2026-11-18T23:54:32Z",
+      "stars": 0
+    }
+  ],
+  "egebese/seospider-rs": [
+    {
+      "at": "2026-12-04T01:02:23Z",
       "stars": 0
     }
   ],
@@ -2601,6 +2645,12 @@
       "stars": 21
     }
   ],
+  "fenrir-wolf772/mediakit-for-agents": [
+    {
+      "at": "2026-12-04T01:02:23Z",
+      "stars": 0
+    }
+  ],
   "ferropod/ferropod": [
     {
       "at": "2026-11-21T14:15:02Z",
@@ -2617,6 +2667,12 @@
     {
       "at": "2026-11-06T13:46:47Z",
       "stars": 2
+    }
+  ],
+  "flext-sh/flext-infra": [
+    {
+      "at": "2026-12-04T01:02:23Z",
+      "stars": 0
     }
   ],
   "flisk-sh/flisk": [
@@ -3167,6 +3223,10 @@
     {
       "at": "2026-12-02T21:29:59Z",
       "stars": 107
+    },
+    {
+      "at": "2026-12-04T01:02:23Z",
+      "stars": 109
     }
   ],
   "hummbl-io/oss": [
@@ -4247,6 +4307,12 @@
       "stars": 17
     }
   ],
+  "rajneeshmahala/webhook_automtn_backup": [
+    {
+      "at": "2026-12-04T01:02:23Z",
+      "stars": 1
+    }
+  ],
   "rakibuilds/rakibuilds.github.io": [
     {
       "at": "2026-11-22T05:13:25Z",
@@ -4595,6 +4661,12 @@
       "stars": 0
     }
   ],
+  "smeltr-sh/smeltr": [
+    {
+      "at": "2026-12-04T01:02:23Z",
+      "stars": 3
+    }
+  ],
   "smokeysrh/bitcoin-solo-miner-monitor": [
     {
       "at": "2026-11-10T01:12:50Z",
@@ -4881,6 +4953,10 @@
     {
       "at": "2026-12-01T01:07:53Z",
       "stars": 19332
+    },
+    {
+      "at": "2026-12-04T01:02:23Z",
+      "stars": 19740
     }
   ],
   "tanthanhkid/trinity": [
@@ -5102,6 +5178,12 @@
   "vitral-ai/context-session-librarian": [
     {
       "at": "2026-11-18T15:08:52Z",
+      "stars": 0
+    }
+  ],
+  "vllnt/maia": [
+    {
+      "at": "2026-12-04T01:02:23Z",
       "stars": 0
     }
   ],

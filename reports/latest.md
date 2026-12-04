@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-02 21:29
+Updated UTC: 2026-12-04 01:02
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-02 | 0 | none | — | 100+ | 100+ | 100+ | 107 | not yet measurable | 4 | not yet measurable | MIT |
-| [langgenius/dify](https://github.com/langgenius/dify) | self hosted agent, self hosted deployment | 2026-12-02 | 1357 | 1.20.0 | 2026-11-18 | 74 | 100+ | 100+ | 162304 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
-| [dork-labs/dorkos](https://github.com/dork-labs/dorkos) | self hosted agent | 2026-12-02 | 23 | v0.144.1 | 2026-11-30 | 83 | 100+ | 100+ | 11 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [corten-run/corten](https://github.com/corten-run/corten) | rust web data | 2026-12-02 | 165 | v0.3.0 | 2026-11-26 | 100+ | 100+ | 100+ | 10 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [Langspan/LangSpan.dev](https://github.com/Langspan/LangSpan.dev) | agent coordination | 2026-12-02 | 55 | v0.39.0 | 2026-12-02 | 16 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [huzaihhyx/status](https://github.com/huzaihhyx/status) | server monitoring | 2026-12-02 | 0 | none | — | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [jakegallen/poascan](https://github.com/jakegallen/poascan) | mcp server | 2026-12-02 | 1 | v1.1.0 | 2026-10-20 | 11 | 33 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [stokaro/arcforge](https://github.com/stokaro/arcforge) | rust automation | 2026-12-02 | 104 | none | — | 30 | 90 | 90 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [aifusionone/allai-mcp](https://github.com/aifusionone/allai-mcp) | mcp server | 2026-12-02 | 0 | none | — | 24 | 24 | 24 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [szmughal/szmughal](https://github.com/szmughal/szmughal) | infrastructure automation | 2026-12-02 | 0 | none | — | 3 | 12 | 12 | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-04 | 0 | none | — | 99 | 99 | 100+ | 109 | 2 | 7 | not yet measurable | MIT |
+| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-12-04 | 5507 | v0.54.0-nightly.20261203.187.1 | 2026-12-03 | 100+ | 100+ | 100+ | 19740 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [dragonked2/alphacode](https://github.com/dragonked2/alphacode) | rust automation | 2026-12-04 | 0 | v1.1.32 | 2026-12-03 | 65 | 100+ | 100+ | 729 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
+| [Cotal-AI/Cotal](https://github.com/Cotal-AI/Cotal) | agent coordination | 2026-12-04 | 454 | v0.192.0 | 2026-12-01 | 47 | 100+ | 100+ | 418 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [corten-run/corten](https://github.com/corten-run/corten) | rust web data | 2026-12-04 | 171 | v0.3.1 | 2026-12-03 | 100+ | 100+ | 100+ | 10 | 0 | not yet measurable | not yet measurable | MIT |
+| [smeltr-sh/smeltr](https://github.com/smeltr-sh/smeltr) | self hosted deployment | 2026-12-04 | 12 | v1.3.1 | 2026-11-22 | 18 | 100+ | 100+ | 3 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
+| [rajneeshmahala/webhook_automtn_backup](https://github.com/rajneeshmahala/webhook_automtn_backup) | infrastructure automation | 2026-12-04 | 0 | none | — | 9 | 89 | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [AndryanZulfi/hermes-server-stack](https://github.com/AndryanZulfi/hermes-server-stack) | server monitoring | 2026-12-04 | 0 | none | — | 24 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [Xaxis/blocklore.space](https://github.com/Xaxis/blocklore.space) | mcp server | 2026-12-04 | 2 | none | — | 59 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [fenrir-wolf772/mediakit-for-agents](https://github.com/fenrir-wolf772/mediakit-for-agents) | mcp server | 2026-12-04 | 0 | none | — | 11 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
