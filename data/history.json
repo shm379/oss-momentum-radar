@@ -41,6 +41,12 @@
       "stars": 0
     }
   ],
+  "3xDevOps/cloudfield": [
+    {
+      "at": "2026-12-05T00:55:00Z",
+      "stars": 15
+    }
+  ],
   "4rkooo/kubernetes-platform-lab": [
     {
       "at": "2026-11-22T05:13:25Z",
@@ -282,6 +288,10 @@
     },
     {
       "at": "2026-12-01T01:07:53Z",
+      "stars": 7
+    },
+    {
+      "at": "2026-12-05T00:55:00Z",
       "stars": 7
     }
   ],
@@ -1165,6 +1175,12 @@
       "stars": 0
     }
   ],
+  "OneForAllHub/trending-ai-mcp-radar": [
+    {
+      "at": "2026-12-05T00:55:00Z",
+      "stars": 0
+    }
+  ],
   "OpenHCSDev/agent-comms": [
     {
       "at": "2026-11-18T23:54:32Z",
@@ -1445,12 +1461,22 @@
     {
       "at": "2026-11-25T16:49:46Z",
       "stars": 15422
+    },
+    {
+      "at": "2026-12-05T00:55:00Z",
+      "stars": 18213
     }
   ],
   "TruffleCraft/feedbackkit": [
     {
       "at": "2026-11-11T13:36:55Z",
       "stars": 1
+    }
+  ],
+  "TsukiNi22/xcluster": [
+    {
+      "at": "2026-12-05T00:55:00Z",
+      "stars": 0
     }
   ],
   "TulipFarm/tulipfarm": [
@@ -1769,6 +1795,12 @@
     {
       "at": "2026-11-26T01:35:52Z",
       "stars": 0
+    }
+  ],
+  "aliasunder/vault-cortex": [
+    {
+      "at": "2026-12-05T00:55:00Z",
+      "stars": 42
     }
   ],
   "alphagov/govuk-helm-charts": [
@@ -2649,6 +2681,12 @@
       "stars": 14
     }
   ],
+  "ethpandaops/xatu": [
+    {
+      "at": "2026-12-05T00:55:00Z",
+      "stars": 101
+    }
+  ],
   "eugene-chekan/znicz": [
     {
       "at": "2026-11-10T22:51:47Z",
@@ -2943,6 +2981,12 @@
     {
       "at": "2026-11-06T22:44:17Z",
       "stars": 2
+    }
+  ],
+  "growthmora/gtmworks": [
+    {
+      "at": "2026-12-05T00:55:00Z",
+      "stars": 1
     }
   ],
   "grunion-ai/weave": [
@@ -3283,6 +3327,10 @@
     {
       "at": "2026-12-04T14:45:29Z",
       "stars": 109
+    },
+    {
+      "at": "2026-12-05T00:55:00Z",
+      "stars": 110
     }
   ],
   "hummbl-io/oss": [
@@ -3298,6 +3346,10 @@
     },
     {
       "at": "2026-12-04T14:45:29Z",
+      "stars": 0
+    },
+    {
+      "at": "2026-12-05T00:55:00Z",
       "stars": 0
     }
   ],
@@ -3821,6 +3873,10 @@
     {
       "at": "2026-11-15T22:29:40Z",
       "stars": 5420
+    },
+    {
+      "at": "2026-12-05T00:55:00Z",
+      "stars": 5662
     }
   ],
   "metaspartan/homebrew-cybara": [
@@ -4021,6 +4077,12 @@
       "stars": 2
     }
   ],
+  "mysticlancerpace/roblox-fps-unlocker": [
+    {
+      "at": "2026-12-05T00:55:00Z",
+      "stars": 156
+    }
+  ],
   "naoanao/safe-agent-mcp": [
     {
       "at": "2026-11-24T03:49:38Z",
@@ -4083,6 +4145,12 @@
     {
       "at": "2026-11-29T05:43:57Z",
       "stars": 10
+    }
+  ],
+  "olamiralSFDC/mcp-server-signature-verification": [
+    {
+      "at": "2026-12-05T00:55:00Z",
+      "stars": 0
     }
   ],
   "omarabdo516/gtmworks": [
@@ -4471,6 +4539,12 @@
     {
       "at": "2026-11-29T05:43:57Z",
       "stars": 0
+    }
+  ],
+  "roymcfarland/workflow-blueprint": [
+    {
+      "at": "2026-12-05T00:55:00Z",
+      "stars": 1
     }
   ],
   "rudalabs/TeamCraft": [
@@ -5241,6 +5315,12 @@
     {
       "at": "2026-11-30T06:20:00Z",
       "stars": 26
+    }
+  ],
+  "vinayvobbili/resume-kit": [
+    {
+      "at": "2026-12-05T00:55:00Z",
+      "stars": 0
     }
   ],
   "virtualben89/spoolman-mcp-go": [
