@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-08 01:56
+Updated UTC: 2026-12-08 18:14
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-12-08 | 5776 | v0.58.1 | 2026-12-08 | 100+ | 100+ | 100+ | 20385 | 225 | 1053 | not yet measurable | Apache-2.0 |
-| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-08 | 1 | none | — | 100+ | 100+ | 100+ | 111 | 0 | 4 | 22 | MIT |
-| [xiaohei-info/awesome-personal-agent](https://github.com/xiaohei-info/awesome-personal-agent) | self hosted agent | 2026-12-08 | 7 | v0.2.7 | 2026-12-07 | 8 | 100+ | 100+ | 9 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [dryvist/ansible-proxmox](https://github.com/dryvist/ansible-proxmox) | server monitoring | 2026-12-08 | 3 | v2.66.4 | 2026-12-07 | 3 | 30 | 100+ | 4 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [mirrordimensions/mirrordimensions](https://github.com/mirrordimensions/mirrordimensions) | self hosted agent | 2026-12-08 | 6 | v1.0.0 | 2026-12-06 | 3 | 46 | 100+ | 4 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [harlan-zw/pulld](https://github.com/harlan-zw/pulld) | self hosted agent | 2026-12-08 | 2 | v0.15.0 | 2026-12-07 | 13 | 62 | 65 | 2 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [attenuo-dev/attenuo](https://github.com/attenuo-dev/attenuo) | self hosted agent | 2026-12-08 | 3 | v0.2.1 | 2026-11-25 | 15 | 45 | 100+ | 2 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [mehrdadmb2/dual-ping-monitor](https://github.com/mehrdadmb2/dual-ping-monitor) | server monitoring | 2026-12-08 | 0 | none | — | 100+ | 100+ | 100+ | 0 | 0 | not yet measurable | not yet measurable | MIT |
-| [odysseyalive/e2e-proof-mcp](https://github.com/odysseyalive/e2e-proof-mcp) | mcp server | 2026-12-08 | 4 | none | — | 5 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [PaulTizzone/DropTrace](https://github.com/PaulTizzone/DropTrace) | server monitoring | 2026-12-08 | 4 | v0.2.0-alpha | 2026-12-06 | 3 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | Unlicense |
+| [wieslawsoltes/FerroUI](https://github.com/wieslawsoltes/FerroUI) | rust web data | 2026-12-08 | 356 | pdfium-7533-ferroui1 | 2026-12-04 | 28 | 100+ | 100+ | 364 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-08 | 1 | none | — | 100+ | 100+ | 100+ | 111 | 0 | not yet measurable | 22 | MIT |
+| [ChristophWeigert/lab](https://github.com/ChristophWeigert/lab) | infrastructure automation, server monitoring, self hosted deployment | 2026-12-08 | 7 | none | — | 14 | 52 | 100+ | 4 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [stokaro/arcforge](https://github.com/stokaro/arcforge) | rust automation | 2026-12-08 | 117 | none | — | 9 | 100+ | 100+ | 2 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [johnjezl/Embedded-Lab-Control](https://github.com/johnjezl/Embedded-Lab-Control) | mcp server | 2026-12-08 | 26 | v0.3.0 | 2026-11-02 | 34 | 44 | 61 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [serhii-baksheiev/create-agent-rig](https://github.com/serhii-baksheiev/create-agent-rig) | agent coordination | 2026-12-08 | 5 | none | — | 45 | 46 | 58 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [shaltut/agents-board](https://github.com/shaltut/agents-board) | agent coordination | 2026-12-08 | 41 | none | — | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [frederik-bugglin/npo-crm](https://github.com/frederik-bugglin/npo-crm) | open source CRM | 2026-12-08 | 0 | none | — | 66 | 66 | 66 | 0 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
+| [martinoschuetz/sas-mcp-server](https://github.com/martinoschuetz/sas-mcp-server) | mcp server | 2026-12-08 | 0 | v1.25.0 | 2026-12-08 | 2 | 13 | 58 | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [gustavo-em/app-intelligence](https://github.com/gustavo-em/app-intelligence) | mcp server | 2026-12-08 | 0 | none | — | 13 | 13 | 14 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
