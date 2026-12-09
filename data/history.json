@@ -193,10 +193,6 @@
   ],
   "Aquaticats/Monochromatic": [
     {
-      "at": "2026-11-07T21:28:23Z",
-      "stars": 7
-    },
-    {
       "at": "2026-11-08T04:35:18Z",
       "stars": 7
     },
@@ -298,6 +294,10 @@
     },
     {
       "at": "2026-12-05T00:55:00Z",
+      "stars": 7
+    },
+    {
+      "at": "2026-12-09T03:45:46Z",
       "stars": 7
     }
   ],
@@ -751,10 +751,6 @@
   ],
   "Glubiz/zirv-flow": [
     {
-      "at": "2026-11-07T21:28:23Z",
-      "stars": 0
-    },
-    {
       "at": "2026-11-10T14:23:20Z",
       "stars": 0
     }
@@ -802,12 +798,6 @@
   "Herrscherd/herrscher": [
     {
       "at": "2026-11-21T05:43:43Z",
-      "stars": 1
-    }
-  ],
-  "Huzy85/llamawatch": [
-    {
-      "at": "2026-11-07T21:28:23Z",
       "stars": 1
     }
   ],
@@ -1271,6 +1261,12 @@
     {
       "at": "2026-11-26T16:26:37Z",
       "stars": 0
+    }
+  ],
+  "RayLabsHQ/gitea-mirror": [
+    {
+      "at": "2026-12-09T03:45:46Z",
+      "stars": 1592
     }
   ],
   "RdyGaming/hated-wow-mcp": [
@@ -1839,6 +1835,12 @@
       "stars": 42
     }
   ],
+  "allengoldon/grants-gov-funding-radar-mcp": [
+    {
+      "at": "2026-12-09T03:45:46Z",
+      "stars": 0
+    }
+  ],
   "alphagov/govuk-helm-charts": [
     {
       "at": "2026-11-22T14:05:29Z",
@@ -2049,6 +2051,12 @@
       "stars": 0
     }
   ],
+  "becoolme/openflare-control": [
+    {
+      "at": "2026-12-09T03:45:46Z",
+      "stars": 0
+    }
+  ],
   "beenuar/AiSOC": [
     {
       "at": "2026-11-12T23:14:14Z",
@@ -2110,10 +2118,6 @@
     }
   ],
   "blackwell-systems/mcp-assert": [
-    {
-      "at": "2026-11-07T21:28:23Z",
-      "stars": 26
-    },
     {
       "at": "2026-11-10T14:23:20Z",
       "stars": 26
@@ -2233,12 +2237,6 @@
     {
       "at": "2026-11-20T14:55:27Z",
       "stars": 4
-    }
-  ],
-  "chrisryugj/kordoc": [
-    {
-      "at": "2026-11-07T21:28:23Z",
-      "stars": 2938
     }
   ],
   "cirwel/unitares": [
@@ -2491,12 +2489,6 @@
       "stars": 0
     }
   ],
-  "dizzlkheinz/ynab-mcpb": [
-    {
-      "at": "2026-11-07T21:28:23Z",
-      "stars": 9
-    }
-  ],
   "dkedar7/streamlit-mcp": [
     {
       "at": "2026-11-08T12:47:46Z",
@@ -2737,12 +2729,6 @@
       "stars": 0
     }
   ],
-  "extractumio/terminum": [
-    {
-      "at": "2026-11-07T21:28:23Z",
-      "stars": 10
-    }
-  ],
   "ezchx/indieml-ves": [
     {
       "at": "2026-12-05T15:33:16Z",
@@ -2771,6 +2757,12 @@
     {
       "at": "2026-11-09T15:15:42Z",
       "stars": 21
+    }
+  ],
+  "fellowship-dev/prancing-pony": [
+    {
+      "at": "2026-12-09T03:45:46Z",
+      "stars": 0
     }
   ],
   "fenrir-wolf772/mediakit-for-agents": [
@@ -2845,6 +2837,18 @@
       "stars": 0
     }
   ],
+  "founden-bot/trt-clinic-prices": [
+    {
+      "at": "2026-12-09T03:45:46Z",
+      "stars": 0
+    }
+  ],
+  "founden-bot/us-water-damage-freeze-data": [
+    {
+      "at": "2026-12-09T03:45:46Z",
+      "stars": 0
+    }
+  ],
   "frederik-bugglin/npo-crm": [
     {
       "at": "2026-12-08T18:14:50Z",
@@ -2901,10 +2905,6 @@
   ],
   "generalbots/generalbots": [
     {
-      "at": "2026-11-07T21:28:23Z",
-      "stars": 97
-    },
-    {
       "at": "2026-11-08T21:41:49Z",
       "stars": 97
     },
@@ -2923,6 +2923,10 @@
     {
       "at": "2026-11-23T05:52:48Z",
       "stars": 98
+    },
+    {
+      "at": "2026-12-09T03:45:46Z",
+      "stars": 102
     }
   ],
   "georgecejr/hermes-agent-security-automation-lab": [
@@ -3093,12 +3097,6 @@
       "stars": 0
     }
   ],
-  "hara-seihun/kenan-stack": [
-    {
-      "at": "2026-11-07T21:28:23Z",
-      "stars": 0
-    }
-  ],
   "harlan-zw/pulld": [
     {
       "at": "2026-12-08T01:56:00Z",
@@ -3114,6 +3112,12 @@
   "harshjeengar1408/highlevel-clone": [
     {
       "at": "2026-11-08T12:47:46Z",
+      "stars": 0
+    }
+  ],
+  "hdhai03/after-effects-mcp": [
+    {
+      "at": "2026-12-09T03:45:46Z",
       "stars": 0
     }
   ],
@@ -3160,10 +3164,6 @@
     }
   ],
   "hproxy-com/free-proxy-list": [
-    {
-      "at": "2026-11-07T21:28:23Z",
-      "stars": 89
-    },
     {
       "at": "2026-11-08T04:35:18Z",
       "stars": 89
@@ -3383,6 +3383,10 @@
     {
       "at": "2026-12-08T18:14:50Z",
       "stars": 111
+    },
+    {
+      "at": "2026-12-09T03:45:46Z",
+      "stars": 111
     }
   ],
   "hummbl-io/oss": [
@@ -3410,6 +3414,10 @@
     },
     {
       "at": "2026-12-06T20:26:37Z",
+      "stars": 0
+    },
+    {
+      "at": "2026-12-09T03:45:46Z",
       "stars": 0
     }
   ],
@@ -3571,12 +3579,6 @@
     {
       "at": "2026-11-11T13:36:55Z",
       "stars": 0
-    }
-  ],
-  "kanap-hq/KANAP": [
-    {
-      "at": "2026-11-07T21:28:23Z",
-      "stars": 7
     }
   ],
   "kartollikaa/telegram-plugin": [
@@ -4017,12 +4019,6 @@
       "stars": 5675
     }
   ],
-  "metaspartan/homebrew-cybara": [
-    {
-      "at": "2026-11-07T21:28:23Z",
-      "stars": 0
-    }
-  ],
   "mguttmann/bothy": [
     {
       "at": "2026-11-12T00:04:23Z",
@@ -4241,6 +4237,12 @@
       "stars": 0
     }
   ],
+  "naveenkvk/relay-agent-hub": [
+    {
+      "at": "2026-12-09T03:45:46Z",
+      "stars": 0
+    }
+  ],
   "nep-ai/difqo": [
     {
       "at": "2026-11-25T16:49:46Z",
@@ -4385,6 +4387,12 @@
       "stars": 0
     }
   ],
+  "orphainoriginal-cpu/agentcore-mcp-apify": [
+    {
+      "at": "2026-12-09T03:45:46Z",
+      "stars": 0
+    }
+  ],
   "ortic/TaskCraft": [
     {
       "at": "2026-11-12T14:40:30Z",
@@ -4449,12 +4457,6 @@
     {
       "at": "2026-11-10T22:51:47Z",
       "stars": 7
-    }
-  ],
-  "petarov/starghlist": [
-    {
-      "at": "2026-11-07T21:28:23Z",
-      "stars": 17
     }
   ],
   "pgoell/kasten": [
@@ -5039,6 +5041,12 @@
       "stars": 0
     }
   ],
+  "swaphb/ansible-arcane": [
+    {
+      "at": "2026-12-09T03:45:46Z",
+      "stars": 0
+    }
+  ],
   "sympoies/nils-cli": [
     {
       "at": "2026-11-12T23:14:14Z",
@@ -5253,6 +5261,10 @@
     {
       "at": "2026-12-08T01:56:00Z",
       "stars": 20385
+    },
+    {
+      "at": "2026-12-09T03:45:46Z",
+      "stars": 20607
     }
   ],
   "tanthanhkid/trinity": [
@@ -5357,12 +5369,6 @@
     {
       "at": "2026-11-21T14:15:02Z",
       "stars": 46
-    }
-  ],
-  "totobusnello/memoria-nox": [
-    {
-      "at": "2026-11-07T21:28:23Z",
-      "stars": 3
     }
   ],
   "tranhoangtu-it/agentlens": [
@@ -5605,12 +5611,6 @@
     {
       "at": "2026-11-16T04:52:03Z",
       "stars": 1
-    }
-  ],
-  "xtermium/xtermium": [
-    {
-      "at": "2026-11-07T21:28:23Z",
-      "stars": 14
     }
   ],
   "yakisoba0728/nmail-mcp": [
