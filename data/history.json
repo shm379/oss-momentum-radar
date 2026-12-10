@@ -193,10 +193,6 @@
   ],
   "Aquaticats/Monochromatic": [
     {
-      "at": "2026-11-09T04:46:47Z",
-      "stars": 7
-    },
-    {
       "at": "2026-11-09T15:15:42Z",
       "stars": 7
     },
@@ -305,6 +301,10 @@
     {
       "at": "2026-12-07T07:59:44Z",
       "stars": 354
+    },
+    {
+      "at": "2026-12-10T14:24:33Z",
+      "stars": 355
     }
   ],
   "AutumnsGrove/Sepia": [
@@ -384,10 +384,6 @@
     }
   ],
   "ChurchCRM/CRM": [
-    {
-      "at": "2026-11-08T21:41:49Z",
-      "stars": 989
-    },
     {
       "at": "2026-11-10T14:23:20Z",
       "stars": 991
@@ -643,6 +639,12 @@
       "stars": 435
     }
   ],
+  "DylanLIiii/seatkit": [
+    {
+      "at": "2026-12-10T14:24:33Z",
+      "stars": 0
+    }
+  ],
   "Dzarlax-AI/health_dashboard": [
     {
       "at": "2026-12-04T01:02:23Z",
@@ -827,18 +829,6 @@
       "stars": 3
     }
   ],
-  "IvanMurzak/Unreal-MCP": [
-    {
-      "at": "2026-11-09T04:46:47Z",
-      "stars": 58
-    }
-  ],
-  "Iweisc/splee": [
-    {
-      "at": "2026-11-08T21:41:49Z",
-      "stars": 0
-    }
-  ],
   "J-ARTS/de.sketchdraw.io": [
     {
       "at": "2026-11-22T23:15:41Z",
@@ -854,6 +844,18 @@
   "JamesCicada/AIPAC": [
     {
       "at": "2026-12-06T00:00:05Z",
+      "stars": 0
+    }
+  ],
+  "Jennifer249/audio2text-app-mcp": [
+    {
+      "at": "2026-12-10T14:24:33Z",
+      "stars": 0
+    }
+  ],
+  "Jennifer249/videogrid-ai-mcp": [
+    {
+      "at": "2026-12-10T14:24:33Z",
       "stars": 0
     }
   ],
@@ -989,12 +991,6 @@
       "stars": 3
     }
   ],
-  "Luvi-io/luw-mcp": [
-    {
-      "at": "2026-11-08T21:41:49Z",
-      "stars": 0
-    }
-  ],
   "M-SungJoon/eiass-mcp": [
     {
       "at": "2026-11-11T04:49:23Z",
@@ -1043,6 +1039,12 @@
       "stars": 3
     }
   ],
+  "Mihailorama/orgfold": [
+    {
+      "at": "2026-12-10T14:24:33Z",
+      "stars": 3
+    }
+  ],
   "Miosa-osa/OptimalEngine": [
     {
       "at": "2026-11-10T22:51:47Z",
@@ -1074,10 +1076,6 @@
     }
   ],
   "MustCodeAl/seleniumbase-rs": [
-    {
-      "at": "2026-11-08T21:41:49Z",
-      "stars": 1
-    },
     {
       "at": "2026-11-10T22:51:47Z",
       "stars": 1
@@ -1219,9 +1217,21 @@
       "stars": 588
     }
   ],
+  "Pugal2601/AWS_projects": [
+    {
+      "at": "2026-12-10T14:24:33Z",
+      "stars": 0
+    }
+  ],
   "RJCogburn/plasma-mcp": [
     {
       "at": "2026-11-29T23:43:20Z",
+      "stars": 0
+    }
+  ],
+  "RK905/mcp-server-kit": [
+    {
+      "at": "2026-12-10T14:24:33Z",
       "stars": 0
     }
   ],
@@ -1259,12 +1269,6 @@
     {
       "at": "2026-11-12T00:04:23Z",
       "stars": 1
-    }
-  ],
-  "Rirychh/revit-mcp": [
-    {
-      "at": "2026-11-09T04:46:47Z",
-      "stars": 0
     }
   ],
   "SI-sases/sases": [
@@ -1348,18 +1352,6 @@
   "SmallSpider0/labmon-open": [
     {
       "at": "2026-12-06T07:25:30Z",
-      "stars": 0
-    }
-  ],
-  "Softeria/ms-365-mcp-server": [
-    {
-      "at": "2026-11-08T21:41:49Z",
-      "stars": 1122
-    }
-  ],
-  "Sora-bluesky/real-estate-brokerage-act-mcp": [
-    {
-      "at": "2026-11-08T21:41:49Z",
       "stars": 0
     }
   ],
@@ -1925,12 +1917,6 @@
       "stars": 1
     }
   ],
-  "arilumbudeta/edlink-mcp": [
-    {
-      "at": "2026-11-08T21:41:49Z",
-      "stars": 0
-    }
-  ],
   "arthurhoch/context-mcp": [
     {
       "at": "2026-11-30T06:20:00Z",
@@ -1974,10 +1960,6 @@
     }
   ],
   "atomantic/PortOS": [
-    {
-      "at": "2026-11-09T04:46:47Z",
-      "stars": 73
-    },
     {
       "at": "2026-11-15T22:29:40Z",
       "stars": 74
@@ -2357,12 +2339,6 @@
       "stars": 0
     }
   ],
-  "danilkotelnikov/Molecullage": [
-    {
-      "at": "2026-11-08T21:41:49Z",
-      "stars": 3
-    }
-  ],
   "danishashko/greenroom": [
     {
       "at": "2026-11-18T15:08:52Z",
@@ -2408,12 +2384,6 @@
   "dembaca/ai-agent-bus": [
     {
       "at": "2026-11-26T16:26:37Z",
-      "stars": 0
-    }
-  ],
-  "dev-universe/fender-studio-pro-mcp": [
-    {
-      "at": "2026-11-09T04:46:47Z",
       "stars": 0
     }
   ],
@@ -2529,12 +2499,6 @@
     {
       "at": "2026-12-08T01:56:00Z",
       "stars": 4
-    }
-  ],
-  "duketopceo/tallyline": [
-    {
-      "at": "2026-11-09T04:46:47Z",
-      "stars": 1
     }
   ],
   "dungnguyenv/pinwall": [
@@ -2703,12 +2667,6 @@
       "stars": 0
     }
   ],
-  "f-miousset/demo-tinternship": [
-    {
-      "at": "2026-11-08T21:41:49Z",
-      "stars": 0
-    }
-  ],
   "fadiuniv1/MY_local_AI_project_public": [
     {
       "at": "2026-11-28T23:23:16Z",
@@ -2853,12 +2811,6 @@
       "stars": 5
     }
   ],
-  "garyhooi/omnichat": [
-    {
-      "at": "2026-11-09T04:46:47Z",
-      "stars": 0
-    }
-  ],
   "gdressino/scipq-mcp": [
     {
       "at": "2026-11-24T16:59:14Z",
@@ -2872,10 +2824,6 @@
     }
   ],
   "generalbots/generalbots": [
-    {
-      "at": "2026-11-08T21:41:49Z",
-      "stars": 97
-    },
     {
       "at": "2026-11-15T22:29:40Z",
       "stars": 98
@@ -2987,18 +2935,8 @@
   ],
   "grunion-ai/weave": [
     {
-      "at": "2026-11-08T21:41:49Z",
-      "stars": 15
-    },
-    {
       "at": "2026-11-10T22:51:47Z",
       "stars": 16
-    }
-  ],
-  "guaardvark/guaardvark": [
-    {
-      "at": "2026-11-09T04:46:47Z",
-      "stars": 308
     }
   ],
   "guru431/studio": [
@@ -3029,18 +2967,6 @@
     {
       "at": "2026-11-20T00:19:29Z",
       "stars": 0
-    }
-  ],
-  "handaas/cloudmigration-skill": [
-    {
-      "at": "2026-11-09T04:46:47Z",
-      "stars": 2
-    }
-  ],
-  "handaas/competitive-analysis-skill": [
-    {
-      "at": "2026-11-09T04:46:47Z",
-      "stars": 2
     }
   ],
   "handochan/aelix-ai": [
@@ -3341,6 +3267,10 @@
     {
       "at": "2026-12-09T03:45:46Z",
       "stars": 111
+    },
+    {
+      "at": "2026-12-10T14:24:33Z",
+      "stars": 111
     }
   ],
   "hummbl-io/oss": [
@@ -3413,12 +3343,6 @@
     {
       "at": "2026-11-17T15:31:32Z",
       "stars": 605
-    }
-  ],
-  "innotelinc/sage": [
-    {
-      "at": "2026-11-09T04:46:47Z",
-      "stars": 0
     }
   ],
   "integry/propr": [
@@ -4113,10 +4037,6 @@
   ],
   "multica-ai/multica": [
     {
-      "at": "2026-11-09T04:46:47Z",
-      "stars": 55340
-    },
-    {
       "at": "2026-11-14T12:59:16Z",
       "stars": 56092
     },
@@ -4137,6 +4057,12 @@
     {
       "at": "2026-11-19T05:59:10Z",
       "stars": 2
+    }
+  ],
+  "munshka/Multi-server-MCP-application": [
+    {
+      "at": "2026-12-10T14:24:33Z",
+      "stars": 0
     }
   ],
   "mxdvl/whereabouts": [
@@ -4301,18 +4227,6 @@
       "stars": 7
     }
   ],
-  "opikdev/mcp-server-python-starter": [
-    {
-      "at": "2026-11-09T04:46:47Z",
-      "stars": 0
-    }
-  ],
-  "opikdev/mcp-server-ts-starter": [
-    {
-      "at": "2026-11-09T04:46:47Z",
-      "stars": 0
-    }
-  ],
   "opok-ops/MindForge": [
     {
       "at": "2026-11-17T01:36:26Z",
@@ -4374,6 +4288,12 @@
   "parkjaehyeon12354/crack-mcp": [
     {
       "at": "2026-11-18T23:54:32Z",
+      "stars": 0
+    }
+  ],
+  "pathvector-studio/biblioflow": [
+    {
+      "at": "2026-12-10T14:24:33Z",
       "stars": 0
     }
   ],
@@ -4563,6 +4483,12 @@
       "stars": 0
     }
   ],
+  "reeve-iot/reeve": [
+    {
+      "at": "2026-12-10T14:24:33Z",
+      "stars": 0
+    }
+  ],
   "relaton/relaton-mcp": [
     {
       "at": "2026-11-26T01:35:52Z",
@@ -4717,12 +4643,6 @@
       "stars": 4
     }
   ],
-  "sapientsai/openfda-mcp-server": [
-    {
-      "at": "2026-11-08T21:41:49Z",
-      "stars": 1
-    }
-  ],
   "sarthakdev143-lite/toolwarden": [
     {
       "at": "2026-11-14T21:59:14Z",
@@ -4775,6 +4695,12 @@
     {
       "at": "2026-11-12T14:40:30Z",
       "stars": 1
+    }
+  ],
+  "seungdeok/screenfarm": [
+    {
+      "at": "2026-12-10T14:24:33Z",
+      "stars": 0
     }
   ],
   "sfls1397/Apple-Tools-MCP": [
@@ -4951,6 +4877,10 @@
     {
       "at": "2026-12-08T18:14:50Z",
       "stars": 2
+    },
+    {
+      "at": "2026-12-10T14:24:33Z",
+      "stars": 2
     }
   ],
   "strata-space/strata-claude-plugin": [
@@ -5012,10 +4942,6 @@
     }
   ],
   "tangency-labs/solidcraft": [
-    {
-      "at": "2026-11-08T21:41:49Z",
-      "stars": 15006
-    },
     {
       "at": "2026-11-09T15:15:42Z",
       "stars": 15204
@@ -5231,12 +5157,6 @@
       "stars": 0
     }
   ],
-  "themark-net/pfy-mentat": [
-    {
-      "at": "2026-11-08T21:41:49Z",
-      "stars": 0
-    }
-  ],
   "thingery/thingery": [
     {
       "at": "2026-11-13T13:57:34Z",
@@ -5335,12 +5255,6 @@
       "stars": 0
     }
   ],
-  "vasdko4/universal-crm-ua": [
-    {
-      "at": "2026-11-08T21:41:49Z",
-      "stars": 0
-    }
-  ],
   "vaugouin/fastapi-text2sql": [
     {
       "at": "2026-11-15T22:29:40Z",
@@ -5365,10 +5279,6 @@
   ],
   "veyndo/veyndo": [
     {
-      "at": "2026-11-09T04:46:47Z",
-      "stars": 0
-    },
-    {
       "at": "2026-11-10T14:23:20Z",
       "stars": 1
     },
@@ -5392,6 +5302,10 @@
     },
     {
       "at": "2026-11-30T06:20:00Z",
+      "stars": 26
+    },
+    {
+      "at": "2026-12-10T14:24:33Z",
       "stars": 26
     }
   ],
@@ -5595,6 +5509,12 @@
     {
       "at": "2026-12-08T18:14:50Z",
       "stars": 4
+    }
+  ],
+  "zixwei/Octopus": [
+    {
+      "at": "2026-12-10T14:24:33Z",
+      "stars": 1
     }
   ],
   "zkyron-de/agent-bridge-for-bitwig": [
