@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-11 09:12
+Updated UTC: 2026-12-12 05:50
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-12-11 | 6033 | v0.61.0-nightly.20261211.208.1 | 2026-12-11 | 100+ | 100+ | 100+ | 20955 | not yet measurable | 1215 | 5405 | Apache-2.0 |
-| [langgenius/dify](https://github.com/langgenius/dify) | self hosted deployment | 2026-12-11 | 1458 | 1.21.0 | 2026-12-11 | 37 | 100+ | 100+ | 162833 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
-| [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | self hosted agent | 2026-12-11 | 1015 | v0.8.9 | 2026-11-17 | 48 | 100+ | 100+ | 48096 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-11 | 1 | none | — | 99 | 99 | 100+ | 111 | not yet measurable | 2 | 23 | MIT |
-| [HelpCode-ai/anythingmcp](https://github.com/HelpCode-ai/anythingmcp) | mcp server | 2026-12-11 | 35 | v0.55.28 | 2026-12-10 | 7 | 42 | 100+ | 864 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
-| [Ascaronus/RAG](https://github.com/Ascaronus/RAG) | mcp server | 2026-12-11 | 0 | v0.6.0 | 2026-12-10 | 9 | 58 | 64 | 3 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [tomorrow-dev/tomorrow-code](https://github.com/tomorrow-dev/tomorrow-code) | self hosted agent | 2026-12-11 | 16 | v0.1.13 | 2026-12-10 | 45 | 100+ | 100+ | 2 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
-| [aptes-set/AIAS](https://github.com/aptes-set/AIAS) | self hosted agent | 2026-12-11 | 0 | none | — | 60 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [JTCorrin/tramline](https://github.com/JTCorrin/tramline) | self hosted deployment | 2026-12-11 | 19 | v0.1.2 | 2026-12-10 | 20 | 94 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
-| [Maxlumiere/bot-relay-mcp](https://github.com/Maxlumiere/bot-relay-mcp) | agent coordination | 2026-12-11 | 28 | v4.0.0 | 2026-10-27 | 9 | 14 | 45 | 5 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-12 | 1 | none | — | 100+ | 100+ | 100+ | 111 | not yet measurable | 1 | 23 | MIT |
+| [vibeunion/supacloud](https://github.com/vibeunion/supacloud) | self hosted paas | 2026-12-12 | 1 | unknown | — | 43 | 100+ | 100+ | 27 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [corten-run/corten](https://github.com/corten-run/corten) | rust web data | 2026-12-12 | 183 | v0.3.2 | 2026-12-10 | 100+ | 100+ | 100+ | 12 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2026-12-12 | 5079 | monochromatic-mpm-shadow-v0.2.7-alpha.45 | 2026-12-12 | 100+ | 100+ | 100+ | 7 | not yet measurable | 0 | 0 | LGPL-3.0 |
+| [YogaNovvaindra/kube](https://github.com/YogaNovvaindra/kube) | self hosted deployment | 2026-12-12 | 2 | none | — | 13 | 46 | 100+ | 3 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [XaineChaeson/tycho](https://github.com/XaineChaeson/tycho) | self hosted agent | 2026-12-12 | 1 | v1.5.0 | 2026-12-11 | 82 | 100+ | 100+ | 3 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [stingrayzboy/homeserver](https://github.com/stingrayzboy/homeserver) | server monitoring | 2026-12-12 | 0 | none | — | 19 | 27 | 74 | 8 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [aawc/home-server](https://github.com/aawc/home-server) | server monitoring | 2026-12-12 | 0 | v-2026-12-12-05-50 | 2026-12-12 | 16 | 92 | 92 | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [patrickbdevaney/manuk](https://github.com/patrickbdevaney/manuk) | rust automation | 2026-12-12 | 0 | v1.3.0 | 2026-11-26 | 55 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [hugoferreira/airc](https://github.com/hugoferreira/airc) | agent coordination | 2026-12-12 | 2 | v0.3.0 | 2026-12-11 | 100+ | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
