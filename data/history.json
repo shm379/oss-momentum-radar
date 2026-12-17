@@ -149,6 +149,12 @@
       "stars": 0
     }
   ],
+  "Amirhosseing/agent-identity-graph": [
+    {
+      "at": "2026-12-17T05:45:46Z",
+      "stars": 0
+    }
+  ],
   "AndryanZulfi/hermes-server-stack": [
     {
       "at": "2026-12-04T01:02:23Z",
@@ -245,6 +251,10 @@
     {
       "at": "2026-12-17T00:00:05Z",
       "stars": 7
+    },
+    {
+      "at": "2026-12-17T05:45:46Z",
+      "stars": 7
     }
   ],
   "Ascaronus/RAG": [
@@ -328,10 +338,6 @@
     }
   ],
   "ChurchCRM/CRM": [
-    {
-      "at": "2026-11-16T04:52:03Z",
-      "stars": 997
-    },
     {
       "at": "2026-11-21T22:47:11Z",
       "stars": 1002
@@ -819,12 +825,6 @@
       "stars": 1
     }
   ],
-  "LeoLin990405/Conductor": [
-    {
-      "at": "2026-11-16T04:52:03Z",
-      "stars": 0
-    }
-  ],
   "Leonfinn/Boss_Man": [
     {
       "at": "2026-11-26T16:26:37Z",
@@ -861,12 +861,6 @@
       "stars": 0
     }
   ],
-  "MaksPyn/arxiv-mcp-server": [
-    {
-      "at": "2026-11-16T04:52:03Z",
-      "stars": 1
-    }
-  ],
   "MarcoFekry/RoboMate-CloudAutomation": [
     {
       "at": "2026-11-24T03:49:38Z",
@@ -901,6 +895,18 @@
     {
       "at": "2026-12-10T14:24:33Z",
       "stars": 3
+    }
+  ],
+  "Milvasoft/fulow": [
+    {
+      "at": "2026-12-17T05:45:46Z",
+      "stars": 84
+    }
+  ],
+  "Mmore35/phantab": [
+    {
+      "at": "2026-12-17T05:45:46Z",
+      "stars": 1
     }
   ],
   "MobinX/awesome-mcp-list": [
@@ -946,10 +952,6 @@
     }
   ],
   "NijoP/electronics-agent-kit-new-prototype": [
-    {
-      "at": "2026-11-16T04:52:03Z",
-      "stars": 0
-    },
     {
       "at": "2026-11-23T05:52:48Z",
       "stars": 0
@@ -1673,6 +1675,12 @@
       "stars": 0
     }
   ],
+  "asimfali/datum": [
+    {
+      "at": "2026-12-17T05:45:46Z",
+      "stars": 2
+    }
+  ],
   "asun-labs/codemap": [
     {
       "at": "2026-11-27T16:11:36Z",
@@ -1749,6 +1757,12 @@
     {
       "at": "2026-11-19T15:38:12Z",
       "stars": 0
+    }
+  ],
+  "bobisme/rite": [
+    {
+      "at": "2026-12-17T05:45:46Z",
+      "stars": 5
     }
   ],
   "bohous04/devbox": [
@@ -2485,12 +2499,6 @@
       "stars": 2
     }
   ],
-  "greenfield-inc/Pane": [
-    {
-      "at": "2026-11-16T04:52:03Z",
-      "stars": 636
-    }
-  ],
   "grigent/trustdex": [
     {
       "at": "2026-11-23T05:52:48Z",
@@ -2513,12 +2521,6 @@
     {
       "at": "2026-11-17T15:31:32Z",
       "stars": 6
-    }
-  ],
-  "gwnexus/nexus-mcp": [
-    {
-      "at": "2026-11-16T04:52:03Z",
-      "stars": 0
     }
   ],
   "haddadyousef/nba-scout-mcp": [
@@ -2590,10 +2592,6 @@
     }
   ],
   "hproxy-com/free-proxy-list": [
-    {
-      "at": "2026-11-16T04:52:03Z",
-      "stars": 92
-    },
     {
       "at": "2026-11-17T15:31:32Z",
       "stars": 94
@@ -2777,6 +2775,10 @@
     {
       "at": "2026-12-17T00:00:05Z",
       "stars": 115
+    },
+    {
+      "at": "2026-12-17T05:45:46Z",
+      "stars": 115
     }
   ],
   "hugoferreira/airc": [
@@ -2887,6 +2889,12 @@
       "stars": 9
     }
   ],
+  "instaserver/hyperx-rmm": [
+    {
+      "at": "2026-12-17T05:45:46Z",
+      "stars": 0
+    }
+  ],
   "integry/propr": [
     {
       "at": "2026-11-28T23:23:16Z",
@@ -2938,6 +2946,12 @@
   "johnjezl/Embedded-Lab-Control": [
     {
       "at": "2026-12-08T18:14:50Z",
+      "stars": 0
+    }
+  ],
+  "joshcazalas/auxide": [
+    {
+      "at": "2026-12-17T05:45:46Z",
       "stars": 0
     }
   ],
@@ -3201,6 +3215,18 @@
       "stars": 0
     }
   ],
+  "madfam-org/enclii": [
+    {
+      "at": "2026-12-17T05:45:46Z",
+      "stars": 5
+    }
+  ],
+  "madhurisharma88/AgenticAI": [
+    {
+      "at": "2026-12-17T05:45:46Z",
+      "stars": 0
+    }
+  ],
   "madmuzz05/server-monitoring": [
     {
       "at": "2026-12-13T13:20:56Z",
@@ -3240,12 +3266,6 @@
     },
     {
       "at": "2026-12-14T07:49:06Z",
-      "stars": 0
-    }
-  ],
-  "marciocar/kg-ssot": [
-    {
-      "at": "2026-11-16T04:52:03Z",
       "stars": 0
     }
   ],
@@ -3349,12 +3369,6 @@
       "stars": 96
     }
   ],
-  "michalhron/new-outlook-mcp": [
-    {
-      "at": "2026-11-16T04:52:03Z",
-      "stars": 0
-    }
-  ],
   "migl06/penclone": [
     {
       "at": "2026-11-16T14:52:06Z",
@@ -3383,12 +3397,6 @@
     {
       "at": "2026-11-18T15:08:52Z",
       "stars": 7
-    }
-  ],
-  "mirastacklabs-ai/mirafleet": [
-    {
-      "at": "2026-11-16T04:52:03Z",
-      "stars": 0
     }
   ],
   "mirrordimensions/mirrordimensions": [
@@ -3425,12 +3433,6 @@
     {
       "at": "2026-11-27T16:11:36Z",
       "stars": 55
-    }
-  ],
-  "momcrm/momcrm": [
-    {
-      "at": "2026-11-16T04:52:03Z",
-      "stars": 0
     }
   ],
   "monkeyWie/reignhub": [
@@ -3481,6 +3483,10 @@
     {
       "at": "2026-11-30T06:20:00Z",
       "stars": 58423
+    },
+    {
+      "at": "2026-12-17T05:45:46Z",
+      "stars": 60716
     }
   ],
   "mumong/mcpServer-holmesgpt": [
@@ -3885,6 +3891,10 @@
     {
       "at": "2026-12-07T07:59:44Z",
       "stars": 1
+    },
+    {
+      "at": "2026-12-17T05:45:46Z",
+      "stars": 1
     }
   ],
   "rakibuilds/rakibuilds.github.io": [
@@ -4095,6 +4105,12 @@
       "stars": 0
     }
   ],
+  "shashwat282002/b2b-data-mcp-tools": [
+    {
+      "at": "2026-12-17T05:45:46Z",
+      "stars": 0
+    }
+  ],
   "shipkeepdev/shipkeep": [
     {
       "at": "2026-11-17T15:31:32Z",
@@ -4275,10 +4291,6 @@
   ],
   "tangency-labs/solidcraft": [
     {
-      "at": "2026-11-16T04:52:03Z",
-      "stars": 16538
-    },
-    {
       "at": "2026-11-16T14:52:06Z",
       "stars": 16615
     },
@@ -4425,6 +4437,10 @@
     {
       "at": "2026-12-14T07:49:06Z",
       "stars": 119
+    },
+    {
+      "at": "2026-12-17T05:45:46Z",
+      "stars": 186
     }
   ],
   "team-automation-calculator/core-iac": [
@@ -4446,10 +4462,6 @@
     }
   ],
   "tiobeharxi1987/blender-ai-copilot-flow": [
-    {
-      "at": "2026-11-16T04:52:03Z",
-      "stars": 510
-    },
     {
       "at": "2026-11-17T15:31:32Z",
       "stars": 514
@@ -4727,22 +4739,12 @@
   ],
   "xiechimon/cairn": [
     {
-      "at": "2026-11-16T04:52:03Z",
-      "stars": 4
-    },
-    {
       "at": "2026-11-22T05:13:25Z",
       "stars": 5
     },
     {
       "at": "2026-11-27T16:11:36Z",
       "stars": 6
-    }
-  ],
-  "xiron902224/norix": [
-    {
-      "at": "2026-11-16T04:52:03Z",
-      "stars": 1
     }
   ],
   "yakisoba0728/nmail-mcp": [
