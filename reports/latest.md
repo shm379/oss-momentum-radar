@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-16 17:08
+Updated UTC: 2026-12-17 00:00
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [Paca-AI/paca](https://github.com/Paca-AI/paca) | self hosted agent | 2026-12-16 | 24 | v0.22.3 | 2026-12-07 | 65 | 100+ | 100+ | 2202 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [swarmcns/swarmcns](https://github.com/swarmcns/swarmcns) | mcp server, agent coordination | 2026-12-16 | 0 | v2.4.0 | 2026-12-16 | 26 | 100+ | 100+ | 178 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
-| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-16 | 1 | none | — | 100+ | 100+ | 100+ | 115 | not yet measurable | not yet measurable | 23 | MIT |
-| [fderuiter/wedding_website](https://github.com/fderuiter/wedding_website) | self hosted deployment | 2026-12-16 | 2 | v0.3.0.2 | 2026-12-13 | 22 | 100+ | 100+ | 8 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
-| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2026-12-16 | 2685 | monochromatic-git-policy-cli-v0.6.1-alpha.108 | 2026-12-16 | 100+ | 100+ | 100+ | 7 | not yet measurable | not yet measurable | 0 | LGPL-3.0 |
-| [triple6xseven/ReflexCore](https://github.com/triple6xseven/ReflexCore) | rust automation | 2026-12-16 | 19 | v0.7.1-alpha.2-windows.6 | 2026-12-13 | 48 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [prasenjit-net/go-virtual](https://github.com/prasenjit-net/go-virtual) | self hosted deployment | 2026-12-16 | 0 | v3.0.0 | 2026-12-15 | 20 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [zackbart/browsa](https://github.com/zackbart/browsa) | self hosted agent | 2026-12-16 | 0 | none | — | 22 | 22 | 22 | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [sblattj/agentic-password-injector](https://github.com/sblattj/agentic-password-injector) | self hosted agent | 2026-12-16 | 3 | v0.18.0 | 2026-12-16 | 2 | 17 | 58 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [FlicLabs/awesome-mcp-and-skills](https://github.com/FlicLabs/awesome-mcp-and-skills) | mcp server | 2026-12-16 | 5 | v1.0.0 | 2026-12-12 | 1 | 9 | 9 | 2 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) | self hosted agent | 2026-12-16 | 693 | desktop-v0.9.13 | 2026-12-13 | 100+ | 100+ | 100+ | 2348 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
+| [kryptobaseddev/cleo](https://github.com/kryptobaseddev/cleo) | agent coordination | 2026-12-16 | 19 | v2026.12.9 | 2026-12-16 | 21 | 100+ | 100+ | 161 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-16 | 1 | none | — | 99 | 99 | 100+ | 115 | not yet measurable | not yet measurable | 23 | MIT |
+| [magnusfroste/flowwink](https://github.com/magnusfroste/flowwink) | open source CRM | 2026-12-16 | 3 | v4.1.0 | 2026-11-21 | 12 | 100+ | 100+ | 29 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [vibeunion/supacloud](https://github.com/vibeunion/supacloud) | self hosted paas | 2026-12-16 | 3 | unknown | — | 26 | 100+ | 100+ | 26 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [0x000NULL/vicerpf](https://github.com/0x000NULL/vicerpf) | mcp server | 2026-12-16 | 4 | v0.3.4 | 2026-12-14 | 8 | 34 | 100+ | 18 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [insightflo/peers-bridge](https://github.com/insightflo/peers-bridge) | self hosted agent | 2026-12-16 | 1 | v0.8.41 | 2026-12-16 | 92 | 100+ | 100+ | 9 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
+| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2026-12-17 | 2093 | monochromatic-lint-v0.5.2-alpha.33 | 2026-12-16 | 100+ | 100+ | 100+ | 7 | not yet measurable | 0 | not yet measurable | LGPL-3.0 |
+| [picoduck/wollipog](https://github.com/picoduck/wollipog) | self hosted agent | 2026-12-16 | 197 | v0.40.0-rc.1 | 2026-12-16 | 36 | 85 | 100+ | 3 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [huzaihhyx/status](https://github.com/huzaihhyx/status) | server monitoring | 2026-12-16 | 0 | none | — | 100+ | 100+ | 100+ | 0 | not yet measurable | 0 | not yet measurable | unverified |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.

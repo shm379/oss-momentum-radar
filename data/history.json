@@ -1,4 +1,10 @@
 {
+  "0x000NULL/vicerpf": [
+    {
+      "at": "2026-12-17T00:00:05Z",
+      "stars": 18
+    }
+  ],
   "0xVarius/basedloans-agents": [
     {
       "at": "2026-11-17T15:31:32Z",
@@ -169,10 +175,6 @@
   ],
   "Aquaticats/Monochromatic": [
     {
-      "at": "2026-11-15T22:29:40Z",
-      "stars": 7
-    },
-    {
       "at": "2026-11-18T00:34:05Z",
       "stars": 7
     },
@@ -238,6 +240,10 @@
     },
     {
       "at": "2026-12-16T17:08:52Z",
+      "stars": 7
+    },
+    {
+      "at": "2026-12-17T00:00:05Z",
       "stars": 7
     }
   ],
@@ -322,10 +328,6 @@
     }
   ],
   "ChurchCRM/CRM": [
-    {
-      "at": "2026-11-15T22:29:40Z",
-      "stars": 997
-    },
     {
       "at": "2026-11-16T04:52:03Z",
       "stars": 997
@@ -1311,6 +1313,12 @@
       "stars": 13
     }
   ],
+  "VenuBandi/agent-council": [
+    {
+      "at": "2026-12-17T00:00:05Z",
+      "stars": 0
+    }
+  ],
   "VitexSoftware/mcprack": [
     {
       "at": "2026-12-09T20:49:08Z",
@@ -1451,6 +1459,10 @@
     {
       "at": "2026-11-26T01:35:52Z",
       "stars": 2052
+    },
+    {
+      "at": "2026-12-17T00:00:05Z",
+      "stars": 2348
     }
   ],
   "agentscope-ai/AgentTeams": [
@@ -1486,12 +1498,6 @@
   "akhanatoon/quench": [
     {
       "at": "2026-11-29T23:43:20Z",
-      "stars": 2
-    }
-  ],
-  "aleskalfas/project-kit": [
-    {
-      "at": "2026-11-15T22:29:40Z",
       "stars": 2
     }
   ],
@@ -1579,6 +1585,12 @@
     {
       "at": "2026-11-28T01:07:18Z",
       "stars": 1
+    }
+  ],
+  "andrea-dagostino/diario-di-un-analista-tools": [
+    {
+      "at": "2026-12-17T00:00:05Z",
+      "stars": 0
     }
   ],
   "angelina10504/bharatpay-mcp": [
@@ -1671,12 +1683,6 @@
     {
       "at": "2026-11-27T16:11:36Z",
       "stars": 0
-    }
-  ],
-  "atomantic/PortOS": [
-    {
-      "at": "2026-11-15T22:29:40Z",
-      "stars": 74
     }
   ],
   "attenuo-dev/attenuo": [
@@ -1773,12 +1779,6 @@
     {
       "at": "2026-11-22T14:05:29Z",
       "stars": 0
-    }
-  ],
-  "bykarantelicom/bykaranteli-mcp": [
-    {
-      "at": "2026-11-15T22:29:40Z",
-      "stars": 2
     }
   ],
   "camerondwills/lazyads-mcp": [
@@ -2043,12 +2043,6 @@
       "stars": 0
     }
   ],
-  "discostu105/lox": [
-    {
-      "at": "2026-11-15T22:29:40Z",
-      "stars": 40
-    }
-  ],
   "ditrytus/acs": [
     {
       "at": "2026-12-06T20:26:37Z",
@@ -2160,12 +2154,6 @@
   "ebloxygaming-tech/my-mcp-server": [
     {
       "at": "2026-12-05T15:33:16Z",
-      "stars": 0
-    }
-  ],
-  "edddh/voxlyne": [
-    {
-      "at": "2026-11-15T22:29:40Z",
       "stars": 0
     }
   ],
@@ -2431,10 +2419,6 @@
   ],
   "generalbots/generalbots": [
     {
-      "at": "2026-11-15T22:29:40Z",
-      "stars": 98
-    },
-    {
       "at": "2026-11-18T15:08:52Z",
       "stars": 98
     },
@@ -2606,10 +2590,6 @@
     }
   ],
   "hproxy-com/free-proxy-list": [
-    {
-      "at": "2026-11-15T22:29:40Z",
-      "stars": 92
-    },
     {
       "at": "2026-11-16T04:52:03Z",
       "stars": 92
@@ -2793,6 +2773,10 @@
     {
       "at": "2026-12-16T17:08:52Z",
       "stars": 115
+    },
+    {
+      "at": "2026-12-17T00:00:05Z",
+      "stars": 115
     }
   ],
   "hugoferreira/airc": [
@@ -2843,6 +2827,10 @@
     {
       "at": "2026-12-13T13:20:56Z",
       "stars": 0
+    },
+    {
+      "at": "2026-12-17T00:00:05Z",
+      "stars": 0
     }
   ],
   "hyphae-to/hyp": [
@@ -2891,6 +2879,12 @@
     {
       "at": "2026-12-16T05:54:38Z",
       "stars": 0
+    }
+  ],
+  "insightflo/peers-bridge": [
+    {
+      "at": "2026-12-17T00:00:05Z",
+      "stars": 9
     }
   ],
   "integry/propr": [
@@ -3043,6 +3037,12 @@
     {
       "at": "2026-12-06T00:00:05Z",
       "stars": 0
+    }
+  ],
+  "kryptobaseddev/cleo": [
+    {
+      "at": "2026-12-17T00:00:05Z",
+      "stars": 161
     }
   ],
   "kstevica/captain-claw": [
@@ -3217,6 +3217,10 @@
     {
       "at": "2026-11-18T23:54:32Z",
       "stars": 26
+    },
+    {
+      "at": "2026-12-17T00:00:05Z",
+      "stars": 29
     }
   ],
   "mahtab712270/CentralBrain": [
@@ -3322,10 +3326,6 @@
     }
   ],
   "melgarafael/DeskcommCRM": [
-    {
-      "at": "2026-11-15T22:29:40Z",
-      "stars": 5420
-    },
     {
       "at": "2026-12-05T00:55:00Z",
       "stars": 5662
@@ -3573,12 +3573,6 @@
       "stars": 6
     }
   ],
-  "nri99/aerolith-agent": [
-    {
-      "at": "2026-11-15T22:29:40Z",
-      "stars": 0
-    }
-  ],
   "nweii/apple-messages-mcp": [
     {
       "at": "2026-12-06T00:00:05Z",
@@ -3752,6 +3746,10 @@
   "picoduck/wollipog": [
     {
       "at": "2026-11-22T23:15:41Z",
+      "stars": 3
+    },
+    {
+      "at": "2026-12-17T00:00:05Z",
       "stars": 3
     }
   ],
@@ -4097,12 +4095,6 @@
       "stars": 0
     }
   ],
-  "shinobi81/fusion360-mcp-server": [
-    {
-      "at": "2026-11-15T22:29:40Z",
-      "stars": 0
-    }
-  ],
   "shipkeepdev/shipkeep": [
     {
       "at": "2026-11-17T15:31:32Z",
@@ -4175,10 +4167,10 @@
       "stars": 0
     }
   ],
-  "spietrza/taskcell": [
+  "special-place-ai-heaven/symforge": [
     {
-      "at": "2026-11-15T22:29:40Z",
-      "stars": 5
+      "at": "2026-12-17T00:00:05Z",
+      "stars": 0
     }
   ],
   "spyrosbazios/drawer": [
@@ -4226,12 +4218,6 @@
   "styropyr0/Visionary": [
     {
       "at": "2026-12-16T05:54:38Z",
-      "stars": 4
-    }
-  ],
-  "sumioshi/wacrew": [
-    {
-      "at": "2026-11-15T22:29:40Z",
       "stars": 4
     }
   ],
@@ -4559,10 +4545,6 @@
   ],
   "vaugouin/fastapi-text2sql": [
     {
-      "at": "2026-11-15T22:29:40Z",
-      "stars": 1
-    },
-    {
       "at": "2026-11-23T17:27:29Z",
       "stars": 1
     }
@@ -4603,6 +4585,10 @@
     {
       "at": "2026-12-12T05:50:56Z",
       "stars": 27
+    },
+    {
+      "at": "2026-12-17T00:00:05Z",
+      "stars": 26
     }
   ],
   "vinayvobbili/resume-kit": [
@@ -4721,6 +4707,12 @@
       "stars": 369
     }
   ],
+  "wilddoo/tahoe-mcp-connector": [
+    {
+      "at": "2026-12-17T00:00:05Z",
+      "stars": 0
+    }
+  ],
   "wuhanwoaini521/self-tools": [
     {
       "at": "2026-11-21T05:43:43Z",
@@ -4763,6 +4755,12 @@
     {
       "at": "2026-12-05T15:33:16Z",
       "stars": 16
+    }
+  ],
+  "yhoyoex/opencode-figma-mcp": [
+    {
+      "at": "2026-12-17T00:00:05Z",
+      "stars": 0
     }
   ],
   "yhuan416/serial-hub-mcp": [
