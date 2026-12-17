@@ -307,6 +307,12 @@
       "stars": 0
     }
   ],
+  "Blooide/AltHostIOS": [
+    {
+      "at": "2026-12-17T12:56:30Z",
+      "stars": 1
+    }
+  ],
   "BotShelfVampire/botshelf-mcp": [
     {
       "at": "2026-11-21T05:43:43Z",
@@ -464,6 +470,10 @@
   "DOS/Ludy": [
     {
       "at": "2026-12-15T10:02:04Z",
+      "stars": 1
+    },
+    {
+      "at": "2026-12-17T12:56:30Z",
       "stars": 1
     }
   ],
@@ -787,6 +797,12 @@
     {
       "at": "2026-12-01T01:07:53Z",
       "stars": 0
+    }
+  ],
+  "Kolass2004/rexon-home": [
+    {
+      "at": "2026-12-17T12:56:30Z",
+      "stars": 2
     }
   ],
   "L337-org/send-to-influx": [
@@ -1955,6 +1971,12 @@
       "stars": 12
     }
   ],
+  "coworkerd/coworkerd": [
+    {
+      "at": "2026-12-17T12:56:30Z",
+      "stars": 4
+    }
+  ],
   "cretli/cretli": [
     {
       "at": "2026-11-20T23:41:41Z",
@@ -2165,6 +2187,12 @@
       "stars": 174
     }
   ],
+  "earlvanze/baselane-mcp": [
+    {
+      "at": "2026-12-17T12:56:30Z",
+      "stars": 0
+    }
+  ],
   "ebloxygaming-tech/my-mcp-server": [
     {
       "at": "2026-12-05T15:33:16Z",
@@ -2286,6 +2314,10 @@
     },
     {
       "at": "2026-12-09T20:49:08Z",
+      "stars": 1
+    },
+    {
+      "at": "2026-12-17T12:56:30Z",
       "stars": 1
     }
   ],
@@ -2411,6 +2443,12 @@
     {
       "at": "2026-12-09T20:49:08Z",
       "stars": 0
+    }
+  ],
+  "future-agi/future-agi": [
+    {
+      "at": "2026-12-17T12:56:30Z",
+      "stars": 2989
     }
   ],
   "gabrielemontagnini/sosya": [
@@ -2779,6 +2817,10 @@
     {
       "at": "2026-12-17T05:45:46Z",
       "stars": 115
+    },
+    {
+      "at": "2026-12-17T12:56:30Z",
+      "stars": 115
     }
   ],
   "hugoferreira/airc": [
@@ -2875,6 +2917,10 @@
     {
       "at": "2026-11-17T15:31:32Z",
       "stars": 605
+    },
+    {
+      "at": "2026-12-17T12:56:30Z",
+      "stars": 616
     }
   ],
   "innotelinc/telno": [
@@ -3342,6 +3388,10 @@
     },
     {
       "at": "2026-12-08T01:56:00Z",
+      "stars": 0
+    },
+    {
+      "at": "2026-12-17T12:56:30Z",
       "stars": 0
     }
   ],
@@ -3963,6 +4013,12 @@
       "stars": 0
     }
   ],
+  "rodion981/ha-netbird": [
+    {
+      "at": "2026-12-17T12:56:30Z",
+      "stars": 3
+    }
+  ],
   "roseengineering/nina_planner_mcp_server": [
     {
       "at": "2026-11-18T00:34:05Z",
@@ -4070,6 +4126,12 @@
   "sequeltom/sqlh": [
     {
       "at": "2026-11-28T15:05:00Z",
+      "stars": 0
+    }
+  ],
+  "sergeyhatunzev/arm64-stealth-cloud-browser-mcp": [
+    {
+      "at": "2026-12-17T12:56:30Z",
       "stars": 0
     }
   ],
@@ -4567,6 +4629,12 @@
       "stars": 0
     }
   ],
+  "vedranius/web-browser-RDM-public": [
+    {
+      "at": "2026-12-17T12:56:30Z",
+      "stars": 6
+    }
+  ],
   "verge-io/ansible-collection-vergeos": [
     {
       "at": "2026-11-25T16:49:46Z",
@@ -4699,6 +4767,12 @@
       "stars": 1
     }
   ],
+  "wawazer/Nebula-mcp-suite": [
+    {
+      "at": "2026-12-17T12:56:30Z",
+      "stars": 0
+    }
+  ],
   "webtools-dotcom/Zynlex": [
     {
       "at": "2026-11-22T05:13:25Z",
@@ -4823,6 +4897,12 @@
     {
       "at": "2026-11-30T06:20:00Z",
       "stars": 0
+    }
+  ],
+  "zebrabi/zebra-bi": [
+    {
+      "at": "2026-12-17T12:56:30Z",
+      "stars": 1
     }
   ],
   "zedensix/homerun": [

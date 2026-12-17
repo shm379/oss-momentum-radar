@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-17 05:45
+Updated UTC: 2026-12-17 12:56
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [multica-ai/multica](https://github.com/multica-ai/multica) | self hosted agent | 2026-12-17 | 2464 | v0.16.1 | 2026-12-16 | 36 | 100+ | 100+ | 60716 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
-| [taskdeskdev/taskdesk](https://github.com/taskdeskdev/taskdesk) | self hosted agent | 2026-12-17 | 555 | v0.5.0 | 2026-12-15 | 100+ | 100+ | 100+ | 186 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-17 | 1 | none | — | 100+ | 100+ | 100+ | 115 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [Milvasoft/fulow](https://github.com/Milvasoft/fulow) | self hosted agent | 2026-12-17 | 2 | v2.9.0 | 2026-12-17 | 25 | 100+ | 100+ | 84 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2026-12-17 | 1125 | ide-v0.2.0 | 2026-12-17 | 100+ | 100+ | 100+ | 7 | not yet measurable | 0 | not yet measurable | LGPL-3.0 |
-| [madfam-org/enclii](https://github.com/madfam-org/enclii) | self hosted paas | 2026-12-17 | 70 | v1.0.0-alpha.14 | 2026-10-02 | 13 | 36 | 100+ | 5 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
-| [asimfali/datum](https://github.com/asimfali/datum) | rust automation | 2026-12-17 | 0 | v0.6.1 | 2026-12-15 | 7 | 51 | 100+ | 2 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [rajneeshmahala/webhook_automtn_backup](https://github.com/rajneeshmahala/webhook_automtn_backup) | infrastructure automation | 2026-12-17 | 0 | none | — | 26 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [Mmore35/phantab](https://github.com/Mmore35/phantab) | mcp server | 2026-12-17 | 2 | v0.6.17 | 2026-12-16 | 56 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [bobisme/rite](https://github.com/bobisme/rite) | agent coordination | 2026-12-17 | 0 | v0.38.0 | 2026-12-17 | 12 | 26 | 26 | 5 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [future-agi/future-agi](https://github.com/future-agi/future-agi) | self hosted agent | 2026-12-17 | 2459 | v1.68.0 | 2026-12-16 | 3 | 100+ | 100+ | 2989 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [inclusionAI/Avernet](https://github.com/inclusionAI/Avernet) | agent coordination | 2026-12-17 | 410 | bcs-bridge-v0.1.4-beta.2 | 2026-10-13 | 29 | 100+ | 100+ | 616 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-17 | 1 | none | — | 100+ | 100+ | 100+ | 115 | 1 | not yet measurable | not yet measurable | MIT |
+| [vedranius/web-browser-RDM-public](https://github.com/vedranius/web-browser-RDM-public) | self hosted agent, self hosted deployment | 2026-12-17 | 6 | v14.23.1 | 2026-12-17 | 16 | 100+ | 100+ | 6 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
+| [coworkerd/coworkerd](https://github.com/coworkerd/coworkerd) | self hosted deployment | 2026-12-17 | 95 | kernel-6c0f9dc43e2f-run-49963621320-1 | 2026-12-17 | 18 | 100+ | 100+ | 4 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [DOS/Ludy](https://github.com/DOS/Ludy) | open source CRM | 2026-12-17 | 589 | ext-v0.3.1 | 2026-12-17 | 72 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
+| [earlvanze/baselane-mcp](https://github.com/earlvanze/baselane-mcp) | mcp server | 2026-12-17 | 0 | none | — | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [mehrdadmb2/dual-ping-monitor](https://github.com/mehrdadmb2/dual-ping-monitor) | server monitoring | 2026-12-17 | 0 | none | — | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [Kolass2004/rexon-home](https://github.com/Kolass2004/rexon-home) | server monitoring | 2026-12-17 | 0 | v2.0.0 | 2026-12-17 | 11 | 21 | 21 | 2 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [wawazer/Nebula-mcp-suite](https://github.com/wawazer/Nebula-mcp-suite) | mcp server | 2026-12-17 | 0 | none | — | 8 | 15 | 15 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
