@@ -55,12 +55,6 @@
       "stars": 0
     }
   ],
-  "AIpRoBuilder/FlowX": [
-    {
-      "at": "2026-11-16T14:52:06Z",
-      "stars": 203
-    }
-  ],
   "AKzar1el/mcp-trendpulse": [
     {
       "at": "2026-11-23T05:52:48Z",
@@ -555,10 +549,6 @@
   ],
   "Dolibarr/dolibarr": [
     {
-      "at": "2026-11-16T14:52:06Z",
-      "stars": 7875
-    },
-    {
       "at": "2026-11-17T01:36:26Z",
       "stars": 7874
     },
@@ -624,6 +614,12 @@
   "FluffBaal/control-tower-oss": [
     {
       "at": "2026-11-25T16:49:46Z",
+      "stars": 0
+    }
+  ],
+  "FlyCockpit/ws-sandbox-proxy": [
+    {
+      "at": "2026-12-17T22:00:17Z",
       "stars": 0
     }
   ],
@@ -859,6 +855,12 @@
       "stars": 0
     }
   ],
+  "Lipian-Labs/solidedge-mcp-rs": [
+    {
+      "at": "2026-12-17T22:00:17Z",
+      "stars": 0
+    }
+  ],
   "LukeStackLab/db-semantic-mcp": [
     {
       "at": "2026-11-24T16:59:14Z",
@@ -887,12 +889,6 @@
     {
       "at": "2026-11-22T05:13:25Z",
       "stars": 1
-    }
-  ],
-  "Martynez99/nexus-flow": [
-    {
-      "at": "2026-11-16T14:52:06Z",
-      "stars": 0
     }
   ],
   "Maxlumiere/bot-relay-mcp": [
@@ -1289,12 +1285,6 @@
       "stars": 0
     }
   ],
-  "UFCalendar/fight-api-skill": [
-    {
-      "at": "2026-11-16T14:52:06Z",
-      "stars": 0
-    }
-  ],
   "UPinar/contrastapi": [
     {
       "at": "2026-11-20T14:55:27Z",
@@ -1627,6 +1617,12 @@
       "stars": 1
     }
   ],
+  "anomalyco/browse": [
+    {
+      "at": "2026-12-17T22:00:17Z",
+      "stars": 1493
+    }
+  ],
   "anthod0/pontia": [
     {
       "at": "2026-11-25T01:55:30Z",
@@ -1683,6 +1679,12 @@
     {
       "at": "2026-11-29T15:05:38Z",
       "stars": 405
+    }
+  ],
+  "aseelert/bublex": [
+    {
+      "at": "2026-12-17T22:00:17Z",
+      "stars": 0
     }
   ],
   "asevillano/mcp-private-lab": [
@@ -1867,18 +1869,8 @@
   ],
   "chrismsmr-celcom/cerbere-cohort": [
     {
-      "at": "2026-11-16T14:52:06Z",
-      "stars": 1
-    },
-    {
       "at": "2026-11-20T14:55:27Z",
       "stars": 4
-    }
-  ],
-  "cirwel/unitares": [
-    {
-      "at": "2026-11-16T14:52:06Z",
-      "stars": 6
     }
   ],
   "cisoexpert/agf-claude-plugin": [
@@ -1939,6 +1931,10 @@
     {
       "at": "2026-12-09T20:49:08Z",
       "stars": 68107
+    },
+    {
+      "at": "2026-12-17T22:00:17Z",
+      "stars": 68415
     }
   ],
   "corten-run/corten": [
@@ -2055,6 +2051,12 @@
       "stars": 0
     }
   ],
+  "dbtlr/modgud": [
+    {
+      "at": "2026-12-17T22:00:17Z",
+      "stars": 0
+    }
+  ],
   "ded-lmfao/WebDep": [
     {
       "at": "2026-11-25T16:49:46Z",
@@ -2088,12 +2090,6 @@
   "dmashuda/rustc4": [
     {
       "at": "2026-12-04T14:45:29Z",
-      "stars": 0
-    }
-  ],
-  "docteurzoidberg/circuit-studio-agent-kit": [
-    {
-      "at": "2026-11-16T14:52:06Z",
       "stars": 0
     }
   ],
@@ -2231,12 +2227,6 @@
     {
       "at": "2026-12-06T20:26:37Z",
       "stars": 0
-    }
-  ],
-  "elcoosp/takumi-motion": [
-    {
-      "at": "2026-11-16T14:52:06Z",
-      "stars": 1
     }
   ],
   "electrification-bus/homie5-mcp-server": [
@@ -2457,6 +2447,12 @@
       "stars": 0
     }
   ],
+  "gdevic/mcp-ui": [
+    {
+      "at": "2026-12-17T22:00:17Z",
+      "stars": 0
+    }
+  ],
   "gdressino/scipq-mcp": [
     {
       "at": "2026-11-24T16:59:14Z",
@@ -2546,6 +2542,12 @@
   "growthmora/gtmworks": [
     {
       "at": "2026-12-05T00:55:00Z",
+      "stars": 1
+    }
+  ],
+  "guilherme-vasques-ltda/mexerica-power": [
+    {
+      "at": "2026-12-17T22:00:17Z",
       "stars": 1
     }
   ],
@@ -2821,6 +2823,10 @@
     {
       "at": "2026-12-17T12:56:30Z",
       "stars": 115
+    },
+    {
+      "at": "2026-12-17T22:00:17Z",
+      "stars": 116
     }
   ],
   "hugoferreira/airc": [
@@ -3135,10 +3141,6 @@
   ],
   "langfuse/langfuse": [
     {
-      "at": "2026-11-16T14:52:06Z",
-      "stars": 37493
-    },
-    {
       "at": "2026-11-18T15:08:52Z",
       "stars": 37594
     }
@@ -3224,6 +3226,12 @@
   "lock-down/dsh-capability-switch": [
     {
       "at": "2026-11-27T01:29:55Z",
+      "stars": 0
+    }
+  ],
+  "lockoutgate/lockout": [
+    {
+      "at": "2026-12-17T22:00:17Z",
       "stars": 0
     }
   ],
@@ -3419,12 +3427,6 @@
       "stars": 96
     }
   ],
-  "migl06/penclone": [
-    {
-      "at": "2026-11-16T14:52:06Z",
-      "stars": 0
-    }
-  ],
   "mike840609/knowledge-hub": [
     {
       "at": "2026-12-16T05:54:38Z",
@@ -3479,6 +3481,12 @@
       "stars": 0
     }
   ],
+  "mochapulse/nexus-API": [
+    {
+      "at": "2026-12-17T22:00:17Z",
+      "stars": 0
+    }
+  ],
   "modelship-ai/modelship": [
     {
       "at": "2026-11-27T16:11:36Z",
@@ -3494,6 +3502,10 @@
   "morshedgit/opensignoff": [
     {
       "at": "2026-12-02T21:29:59Z",
+      "stars": 0
+    },
+    {
+      "at": "2026-12-17T22:00:17Z",
       "stars": 0
     }
   ],
@@ -3669,6 +3681,12 @@
       "stars": 0
     }
   ],
+  "oksoko-ai/oksoko": [
+    {
+      "at": "2026-12-17T22:00:17Z",
+      "stars": 2
+    }
+  ],
   "olamiralSFDC/mcp-server-signature-verification": [
     {
       "at": "2026-12-05T00:55:00Z",
@@ -3679,12 +3697,6 @@
     {
       "at": "2026-11-21T05:43:43Z",
       "stars": 1
-    }
-  ],
-  "openartifact/openartifact-agent-plugin": [
-    {
-      "at": "2026-11-16T14:52:06Z",
-      "stars": 0
     }
   ],
   "openforlearning/learn-ansible": [
@@ -3971,6 +3983,12 @@
       "stars": 0
     }
   ],
+  "relaticle/relaticle": [
+    {
+      "at": "2026-12-17T22:00:17Z",
+      "stars": 1978
+    }
+  ],
   "relaton/relaton-mcp": [
     {
       "at": "2026-11-26T01:35:52Z",
@@ -4054,10 +4072,6 @@
     }
   ],
   "ryuzcorp/noite": [
-    {
-      "at": "2026-11-16T14:52:06Z",
-      "stars": 37
-    },
     {
       "at": "2026-11-17T15:31:32Z",
       "stars": 37
@@ -4353,10 +4367,6 @@
   ],
   "tangency-labs/solidcraft": [
     {
-      "at": "2026-11-16T14:52:06Z",
-      "stars": 16615
-    },
-    {
       "at": "2026-11-17T01:36:26Z",
       "stars": 16684
     },
@@ -4517,6 +4527,12 @@
       "stars": 0
     }
   ],
+  "thatacebreaker-beep/radiusmon-python": [
+    {
+      "at": "2026-12-17T22:00:17Z",
+      "stars": 1
+    }
+  ],
   "theycallmeloki/sandman": [
     {
       "at": "2026-12-16T05:54:38Z",
@@ -4621,12 +4637,6 @@
     {
       "at": "2026-11-23T17:27:29Z",
       "stars": 1
-    }
-  ],
-  "vdeabreu/bring-mcp": [
-    {
-      "at": "2026-11-16T14:52:06Z",
-      "stars": 0
     }
   ],
   "vedranius/web-browser-RDM-public": [
@@ -4737,12 +4747,6 @@
     {
       "at": "2026-11-26T01:35:52Z",
       "stars": 1
-    }
-  ],
-  "waddington/job-application-tracker": [
-    {
-      "at": "2026-11-16T14:52:06Z",
-      "stars": 15
     }
   ],
   "waggle-sh/waggle": [
