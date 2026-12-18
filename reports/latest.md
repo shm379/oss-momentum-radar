@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-17 22:00
+Updated UTC: 2026-12-18 05:14
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-17 | 1 | none | — | 100+ | 100+ | 100+ | 116 | 1 | 5 | 22 | MIT |
-| [coollabsio/coolify](https://github.com/coollabsio/coolify) | self hosted paas | 2026-12-17 | 37 | v4.7.12 | 2026-12-17 | 17 | 56 | 100+ | 68415 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [relaticle/relaticle](https://github.com/relaticle/relaticle) | open source CRM | 2026-12-17 | 38 | v3.17.2 | 2026-12-16 | 26 | 100+ | 100+ | 1978 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
-| [anomalyco/browse](https://github.com/anomalyco/browse) | mcp server | 2026-12-17 | 37 | v0.4.0 | 2026-12-12 | 7 | 33 | 100+ | 1493 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [oksoko-ai/oksoko](https://github.com/oksoko-ai/oksoko) | self hosted agent | 2026-12-17 | 0 | v0.7.6 | 2026-12-17 | 19 | 73 | 100+ | 2 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
-| [guilherme-vasques-ltda/mexerica-power](https://github.com/guilherme-vasques-ltda/mexerica-power) | self hosted agent | 2026-12-17 | 66 | runtime-v0.1.91 | 2026-12-05 | 100+ | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [aseelert/bublex](https://github.com/aseelert/bublex) | mcp server | 2026-12-17 | 16 | v2.4.0 | 2026-12-17 | 41 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
-| [morshedgit/opensignoff](https://github.com/morshedgit/opensignoff) | open source CRM | 2026-12-17 | 15 | none | — | 15 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
-| [FlyCockpit/ws-sandbox-proxy](https://github.com/FlyCockpit/ws-sandbox-proxy) | self hosted agent | 2026-12-17 | 5 | v1.8.0 | 2026-12-14 | 1 | 68 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [Lipian-Labs/solidedge-mcp-rs](https://github.com/Lipian-Labs/solidedge-mcp-rs) | rust automation | 2026-12-17 | 22 | none | — | 15 | 23 | 23 | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-18 | 1 | none | — | 100+ | 100+ | 100+ | 117 | 2 | not yet measurable | 23 | MIT |
+| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2026-12-18 | 795 | monochromatic-git-policy-cli-v0.6.1-alpha.112 | 2026-12-18 | 100+ | 100+ | 100+ | 7 | 0 | not yet measurable | 0 | LGPL-3.0 |
+| [socialreins/brain](https://github.com/socialreins/brain) | mcp server, rust automation | 2026-12-18 | 0 | v0.5.0 | 2026-12-15 | 10 | 100+ | 100+ | 3 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
+| [rajneeshmahala/webhook_automtn_backup](https://github.com/rajneeshmahala/webhook_automtn_backup) | infrastructure automation | 2026-12-18 | 0 | none | — | 21 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [mmini-bot/a2a](https://github.com/mmini-bot/a2a) | self hosted agent | 2026-12-18 | 3 | v0.1.0 | 2026-12-13 | 34 | 96 | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [orue/ai-engineering-lab](https://github.com/orue/ai-engineering-lab) | server monitoring | 2026-12-18 | 2 | none | — | 21 | 72 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [corytron/arr-remote-mcp](https://github.com/corytron/arr-remote-mcp) | mcp server | 2026-12-18 | 12 | v2.0-beta.1 | 2026-12-17 | 11 | 89 | 89 | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [Embernet-ai/hearth](https://github.com/Embernet-ai/hearth) | open source CRM | 2026-12-18 | 4 | v2.53.5 | 2026-12-18 | 34 | 66 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
+| [nathjw/agent-orchestrator](https://github.com/nathjw/agent-orchestrator) | self hosted agent | 2026-12-18 | 0 | v0.1.9 | 2026-12-18 | 5 | 54 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [mr-szgz/StashRemote](https://github.com/mr-szgz/StashRemote) | server monitoring | 2026-12-18 | 0 | v0.10.0 | 2026-12-18 | 33 | 33 | 33 | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.

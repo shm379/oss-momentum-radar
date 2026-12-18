@@ -249,6 +249,10 @@
     {
       "at": "2026-12-17T05:45:46Z",
       "stars": 7
+    },
+    {
+      "at": "2026-12-18T05:14:25Z",
+      "stars": 7
     }
   ],
   "Ascaronus/RAG": [
@@ -373,12 +377,6 @@
       "stars": 0
     }
   ],
-  "CoderHelm/coderhelm-platform": [
-    {
-      "at": "2026-11-17T01:36:26Z",
-      "stars": 2
-    }
-  ],
   "CopilotKit/OpenBot": [
     {
       "at": "2026-11-18T00:34:05Z",
@@ -390,10 +388,6 @@
     }
   ],
   "Cotal-AI/Cotal": [
-    {
-      "at": "2026-11-17T01:36:26Z",
-      "stars": 394
-    },
     {
       "at": "2026-11-17T15:31:32Z",
       "stars": 395
@@ -549,10 +543,6 @@
   ],
   "Dolibarr/dolibarr": [
     {
-      "at": "2026-11-17T01:36:26Z",
-      "stars": 7874
-    },
-    {
       "at": "2026-11-28T23:23:16Z",
       "stars": 7911
     }
@@ -584,6 +574,12 @@
   "Eilbera/dgx-multi-agent-lab": [
     {
       "at": "2026-11-19T15:38:12Z",
+      "stars": 0
+    }
+  ],
+  "Embernet-ai/hearth": [
+    {
+      "at": "2026-12-18T05:14:25Z",
       "stars": 0
     }
   ],
@@ -645,12 +641,6 @@
     {
       "at": "2026-11-28T01:07:18Z",
       "stars": 0
-    }
-  ],
-  "Goldwep/enfusion-workbench-mcp": [
-    {
-      "at": "2026-11-17T01:36:26Z",
-      "stars": 2
     }
   ],
   "Govcraft/beankeeper": [
@@ -1049,6 +1039,12 @@
       "stars": 1
     }
   ],
+  "Pmacdon15/patmac-mcp": [
+    {
+      "at": "2026-12-18T05:14:25Z",
+      "stars": 0
+    }
+  ],
   "Pnex/pnex-rs": [
     {
       "at": "2026-12-05T15:33:16Z",
@@ -1205,12 +1201,6 @@
       "stars": 0
     }
   ],
-  "Starlight-Unit-Studio/CoreAI-TCI-Interface": [
-    {
-      "at": "2026-11-17T01:36:26Z",
-      "stars": 1
-    }
-  ],
   "Supersynergy/superiss": [
     {
       "at": "2026-11-20T00:19:29Z",
@@ -1259,12 +1249,6 @@
       "stars": 0
     }
   ],
-  "The-Y-CRM/the-y-crm-mcp": [
-    {
-      "at": "2026-11-17T01:36:26Z",
-      "stars": 0
-    }
-  ],
   "Tracer-Cloud/opensre": [
     {
       "at": "2026-11-22T23:15:41Z",
@@ -1307,12 +1291,6 @@
     {
       "at": "2026-11-21T22:47:11Z",
       "stars": 6
-    }
-  ],
-  "Vanclief/compose": [
-    {
-      "at": "2026-11-17T01:36:26Z",
-      "stars": 0
     }
   ],
   "Velocity-Astro/velocity-cms": [
@@ -1645,12 +1623,6 @@
       "stars": 1
     }
   ],
-  "aphrody-labs/auto": [
-    {
-      "at": "2026-11-17T01:36:26Z",
-      "stars": 0
-    }
-  ],
   "api-evangelist/kernel": [
     {
       "at": "2026-12-09T20:49:08Z",
@@ -1739,12 +1711,6 @@
     {
       "at": "2026-11-18T23:54:32Z",
       "stars": 8257
-    }
-  ],
-  "ben-efros/caddy-rs": [
-    {
-      "at": "2026-11-17T01:36:26Z",
-      "stars": 0
     }
   ],
   "benjamin-di/signin-window": [
@@ -1967,6 +1933,12 @@
       "stars": 12
     }
   ],
+  "corytron/arr-remote-mcp": [
+    {
+      "at": "2026-12-18T05:14:25Z",
+      "stars": 0
+    }
+  ],
   "coworkerd/coworkerd": [
     {
       "at": "2026-12-17T12:56:30Z",
@@ -2102,12 +2074,6 @@
   "domondi1/inferrail": [
     {
       "at": "2026-11-22T23:15:41Z",
-      "stars": 1
-    }
-  ],
-  "dongdonglog/Agenthub": [
-    {
-      "at": "2026-11-17T01:36:26Z",
       "stars": 1
     }
   ],
@@ -2619,6 +2585,12 @@
       "stars": 0
     }
   ],
+  "hoanmt1310/hoanmt1310": [
+    {
+      "at": "2026-12-18T05:14:25Z",
+      "stars": 0
+    }
+  ],
   "hospinteltech/tukonta-mcp": [
     {
       "at": "2026-12-13T13:20:56Z",
@@ -2827,6 +2799,10 @@
     {
       "at": "2026-12-17T22:00:17Z",
       "stars": 116
+    },
+    {
+      "at": "2026-12-18T05:14:25Z",
+      "stars": 117
     }
   ],
   "hugoferreira/airc": [
@@ -3433,6 +3409,12 @@
       "stars": 0
     }
   ],
+  "mikee111/Windows-Server-2025-IT-Lab": [
+    {
+      "at": "2026-12-18T05:14:25Z",
+      "stars": 0
+    }
+  ],
   "mikeng-io/nora": [
     {
       "at": "2026-11-27T01:29:55Z",
@@ -3473,6 +3455,12 @@
     {
       "at": "2026-11-30T06:20:00Z",
       "stars": 0
+    }
+  ],
+  "mmini-bot/a2a": [
+    {
+      "at": "2026-12-18T05:14:25Z",
+      "stars": 1
     }
   ],
   "mniramubrad/OCI-Toolkit": [
@@ -3531,6 +3519,12 @@
       "stars": 45
     }
   ],
+  "mr-szgz/StashRemote": [
+    {
+      "at": "2026-12-18T05:14:25Z",
+      "stars": 0
+    }
+  ],
   "mrwhats-it/flagtop": [
     {
       "at": "2026-11-28T15:05:00Z",
@@ -3584,6 +3578,12 @@
   "naoanao/safe-agent-mcp": [
     {
       "at": "2026-11-24T03:49:38Z",
+      "stars": 0
+    }
+  ],
+  "nathjw/agent-orchestrator": [
+    {
+      "at": "2026-12-18T05:14:25Z",
       "stars": 0
     }
   ],
@@ -3719,10 +3719,6 @@
   ],
   "opok-ops/MindForge": [
     {
-      "at": "2026-11-17T01:36:26Z",
-      "stars": 4
-    },
-    {
       "at": "2026-11-23T05:52:48Z",
       "stars": 3
     }
@@ -3736,6 +3732,12 @@
   "orphainoriginal-cpu/agentcore-mcp-apify": [
     {
       "at": "2026-12-09T03:45:46Z",
+      "stars": 0
+    }
+  ],
+  "orue/ai-engineering-lab": [
+    {
+      "at": "2026-12-18T05:14:25Z",
       "stars": 0
     }
   ],
@@ -3881,12 +3883,6 @@
       "stars": 0
     }
   ],
-  "punkpeye/awesome-remote-mcp-servers": [
-    {
-      "at": "2026-11-17T01:36:26Z",
-      "stars": 3359
-    }
-  ],
   "punt-labs/biff": [
     {
       "at": "2026-11-21T22:47:11Z",
@@ -3933,12 +3929,6 @@
       "stars": 0
     }
   ],
-  "raiigauravv/job-hunt-n8n": [
-    {
-      "at": "2026-11-17T01:36:26Z",
-      "stars": 0
-    }
-  ],
   "rainbow2009/devops-sre-platform": [
     {
       "at": "2026-11-28T15:05:00Z",
@@ -3956,6 +3946,10 @@
     },
     {
       "at": "2026-12-17T05:45:46Z",
+      "stars": 1
+    },
+    {
+      "at": "2026-12-18T05:14:25Z",
       "stars": 1
     }
   ],
@@ -4241,6 +4235,12 @@
       "stars": 3
     }
   ],
+  "socialreins/brain": [
+    {
+      "at": "2026-12-18T05:14:25Z",
+      "stars": 3
+    }
+  ],
   "soma-intelligence/open-health-sync": [
     {
       "at": "2026-11-22T05:13:25Z",
@@ -4366,10 +4366,6 @@
     }
   ],
   "tangency-labs/solidcraft": [
-    {
-      "at": "2026-11-17T01:36:26Z",
-      "stars": 16684
-    },
     {
       "at": "2026-11-17T15:31:32Z",
       "stars": 16811
@@ -4537,6 +4533,12 @@
     {
       "at": "2026-12-16T05:54:38Z",
       "stars": 1
+    }
+  ],
+  "tinyguardgit/relaycade-mcp": [
+    {
+      "at": "2026-12-18T05:14:25Z",
+      "stars": 0
     }
   ],
   "tiobeharxi1987/blender-ai-copilot-flow": [
@@ -4809,6 +4811,12 @@
       "stars": 1
     }
   ],
+  "x-cmd-install/excel-mcp-server": [
+    {
+      "at": "2026-12-18T05:14:25Z",
+      "stars": 0
+    }
+  ],
   "xiaohei-info/awesome-personal-agent": [
     {
       "at": "2026-12-08T01:56:00Z",
@@ -4882,12 +4890,6 @@
   "yyildiz/importly-mcp": [
     {
       "at": "2026-11-28T23:23:16Z",
-      "stars": 0
-    }
-  ],
-  "zaccomode/github-issues-mcp": [
-    {
-      "at": "2026-11-17T01:36:26Z",
       "stars": 0
     }
   ],
