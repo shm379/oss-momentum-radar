@@ -5,12 +5,6 @@
       "stars": 18
     }
   ],
-  "0xVarius/basedloans-agents": [
-    {
-      "at": "2026-11-17T15:31:32Z",
-      "stars": 0
-    }
-  ],
   "0xlearner/leadgraph-mcp": [
     {
       "at": "2026-12-04T14:45:29Z",
@@ -165,6 +159,10 @@
     {
       "at": "2026-12-06T20:26:37Z",
       "stars": 27
+    },
+    {
+      "at": "2026-12-18T21:55:07Z",
+      "stars": 30
     }
   ],
   "Apexflowlabsllc/apex-flow-web-scraper": [
@@ -252,6 +250,10 @@
     },
     {
       "at": "2026-12-18T05:14:25Z",
+      "stars": 7
+    },
+    {
+      "at": "2026-12-18T21:55:07Z",
       "stars": 7
     }
   ],
@@ -388,10 +390,6 @@
     }
   ],
   "Cotal-AI/Cotal": [
-    {
-      "at": "2026-11-17T15:31:32Z",
-      "stars": 395
-    },
     {
       "at": "2026-11-19T05:59:10Z",
       "stars": 401
@@ -746,6 +744,12 @@
   "JamesCicada/AIPAC": [
     {
       "at": "2026-12-06T00:00:05Z",
+      "stars": 0
+    }
+  ],
+  "JasonHMY/OpenBoard": [
+    {
+      "at": "2026-12-18T21:55:07Z",
       "stars": 0
     }
   ],
@@ -1171,6 +1175,12 @@
       "stars": 0
     }
   ],
+  "Servant-Software-LLC/claude-archive-service": [
+    {
+      "at": "2026-12-18T21:55:07Z",
+      "stars": 0
+    }
+  ],
   "ShawnBraven/warehouse-mapf-mas": [
     {
       "at": "2026-12-07T07:59:44Z",
@@ -1299,12 +1309,6 @@
       "stars": 37
     }
   ],
-  "Usame794/snapchat-ads-mcp": [
-    {
-      "at": "2026-11-17T15:31:32Z",
-      "stars": 0
-    }
-  ],
   "UziB26/spark-dev-mcp": [
     {
       "at": "2026-12-11T09:12:32Z",
@@ -1341,6 +1345,12 @@
       "stars": 2
     }
   ],
+  "Xafloc/nightdesk": [
+    {
+      "at": "2026-12-18T21:55:07Z",
+      "stars": 0
+    }
+  ],
   "XaineChaeson/tycho": [
     {
       "at": "2026-12-12T05:50:56Z",
@@ -1357,6 +1367,12 @@
     {
       "at": "2026-11-23T17:27:29Z",
       "stars": 13
+    }
+  ],
+  "Yalton/Eyesol8": [
+    {
+      "at": "2026-12-18T21:55:07Z",
+      "stars": 0
     }
   ],
   "YamiDarknezz/mcp-agent": [
@@ -1758,6 +1774,12 @@
   "berntpopp/hgnc-link": [
     {
       "at": "2026-11-20T00:19:29Z",
+      "stars": 0
+    }
+  ],
+  "bitbyone/uniflow": [
+    {
+      "at": "2026-12-18T21:55:07Z",
       "stars": 0
     }
   ],
@@ -2473,6 +2495,12 @@
       "stars": 11
     }
   ],
+  "genagent/gen_agent_server": [
+    {
+      "at": "2026-12-18T21:55:07Z",
+      "stars": 0
+    }
+  ],
   "generalbots/generalbots": [
     {
       "at": "2026-11-18T15:08:52Z",
@@ -2489,6 +2517,12 @@
     {
       "at": "2026-12-09T03:45:46Z",
       "stars": 102
+    }
+  ],
+  "getenetwoldu-tech/Cloud-IAM-Security-LAB": [
+    {
+      "at": "2026-12-18T21:55:07Z",
+      "stars": 0
     }
   ],
   "getrunbase/runbase": [
@@ -2563,12 +2597,6 @@
     {
       "at": "2026-12-08T18:14:50Z",
       "stars": 0
-    }
-  ],
-  "guuguo/agent-control": [
-    {
-      "at": "2026-11-17T15:31:32Z",
-      "stars": 6
     }
   ],
   "haddadyousef/nba-scout-mcp": [
@@ -2646,10 +2674,6 @@
     }
   ],
   "hproxy-com/free-proxy-list": [
-    {
-      "at": "2026-11-17T15:31:32Z",
-      "stars": 94
-    },
     {
       "at": "2026-11-18T00:34:05Z",
       "stars": 94
@@ -2845,6 +2869,10 @@
     {
       "at": "2026-12-18T05:14:25Z",
       "stars": 117
+    },
+    {
+      "at": "2026-12-18T21:55:07Z",
+      "stars": 117
     }
   ],
   "hugoferreira/airc": [
@@ -2899,6 +2927,10 @@
     {
       "at": "2026-12-17T00:00:05Z",
       "stars": 0
+    },
+    {
+      "at": "2026-12-18T21:55:07Z",
+      "stars": 0
     }
   ],
   "hyphae-to/hyp": [
@@ -2931,17 +2963,7 @@
       "stars": 0
     }
   ],
-  "imwangpan/WeMind": [
-    {
-      "at": "2026-11-17T15:31:32Z",
-      "stars": 0
-    }
-  ],
   "inclusionAI/Avernet": [
-    {
-      "at": "2026-11-17T15:31:32Z",
-      "stars": 605
-    },
     {
       "at": "2026-12-17T12:56:30Z",
       "stars": 616
@@ -2969,12 +2991,6 @@
     {
       "at": "2026-11-28T23:23:16Z",
       "stars": 43
-    }
-  ],
-  "itomek/itomek-news-digest-agent": [
-    {
-      "at": "2026-11-17T15:31:32Z",
-      "stars": 1
     }
   ],
   "itsoltech/canopy": [
@@ -3345,10 +3361,6 @@
   ],
   "manaty/ameesh": [
     {
-      "at": "2026-11-17T15:31:32Z",
-      "stars": 0
-    },
-    {
       "at": "2026-11-19T05:59:10Z",
       "stars": 0
     },
@@ -3411,12 +3423,6 @@
       "stars": 0
     }
   ],
-  "mdiri-ai/SoduWork": [
-    {
-      "at": "2026-11-17T15:31:32Z",
-      "stars": 1578
-    }
-  ],
   "medmonie/csi-mcp": [
     {
       "at": "2026-11-29T05:43:57Z",
@@ -3455,6 +3461,10 @@
     {
       "at": "2026-12-06T07:25:30Z",
       "stars": 5675
+    },
+    {
+      "at": "2026-12-18T21:55:07Z",
+      "stars": 5770
     }
   ],
   "miabi-io/miabi": [
@@ -3829,6 +3839,12 @@
       "stars": 0
     }
   ],
+  "pablocaminog/agentgw": [
+    {
+      "at": "2026-12-18T21:55:07Z",
+      "stars": 0
+    }
+  ],
   "panguard-ai/panguard-ai": [
     {
       "at": "2026-11-18T23:54:32Z",
@@ -4129,16 +4145,16 @@
       "stars": 23
     }
   ],
+  "ryder777777/darwin-omega-wealth-swarm": [
+    {
+      "at": "2026-12-18T21:55:07Z",
+      "stars": 0
+    }
+  ],
   "ryuhq/ryu-marketplace": [
     {
       "at": "2026-12-01T01:07:53Z",
       "stars": 2
-    }
-  ],
-  "ryuzcorp/noite": [
-    {
-      "at": "2026-11-17T15:31:32Z",
-      "stars": 37
     }
   ],
   "saadiqhorton/remotehub": [
@@ -4253,10 +4269,6 @@
   ],
   "shipkeepdev/shipkeep": [
     {
-      "at": "2026-11-17T15:31:32Z",
-      "stars": 5
-    },
-    {
       "at": "2026-11-21T14:15:02Z",
       "stars": 6
     },
@@ -4339,6 +4351,12 @@
     {
       "at": "2026-12-17T00:00:05Z",
       "stars": 0
+    }
+  ],
+  "spinje/hokuz-image-gen": [
+    {
+      "at": "2026-12-18T21:55:07Z",
+      "stars": 2
     }
   ],
   "spyrosbazios/drawer": [
@@ -4442,10 +4460,6 @@
     }
   ],
   "tangency-labs/solidcraft": [
-    {
-      "at": "2026-11-17T15:31:32Z",
-      "stars": 16811
-    },
     {
       "at": "2026-11-18T00:34:05Z",
       "stars": 16944
@@ -4621,12 +4635,6 @@
     {
       "at": "2026-12-18T05:14:25Z",
       "stars": 0
-    }
-  ],
-  "tiobeharxi1987/blender-ai-copilot-flow": [
-    {
-      "at": "2026-11-17T15:31:32Z",
-      "stars": 514
     }
   ],
   "tnappliancerepair-hub/assistant247-mcp": [
@@ -4841,12 +4849,6 @@
     {
       "at": "2026-11-23T17:27:29Z",
       "stars": 1
-    }
-  ],
-  "wallago/mind": [
-    {
-      "at": "2026-11-17T15:31:32Z",
-      "stars": 0
     }
   ],
   "wanchurk/wanchurk-studio": [
