@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-19 05:03
+Updated UTC: 2026-12-19 11:57
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [future-agi/future-agi](https://github.com/future-agi/future-agi) | self hosted agent | 2026-12-19 | 2425 | v1.68.0 | 2026-12-16 | 0 | 100+ | 100+ | 3111 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | open source CRM | 2026-12-19 | 543 | 7.9.0 | 2026-12-15 | 100+ | 100+ | 100+ | 1023 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [ReinaMacCredy/maestro](https://github.com/ReinaMacCredy/maestro) | agent coordination | 2026-12-19 | 7 | v0.131.1 | 2026-12-19 | 61 | 61 | 100+ | 240 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-19 | 1 | none | — | 100+ | 100+ | 100+ | 117 | 1 | not yet measurable | 23 | MIT |
-| [vivaanjv-lab/sourcerouter](https://github.com/vivaanjv-lab/sourcerouter) | mcp server | 2026-12-19 | 0 | none | — | 1 | 79 | 89 | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [ASTRANL/astranl-mcp](https://github.com/ASTRANL/astranl-mcp) | mcp server, agent coordination | 2026-12-19 | 5 | v1.37.43 | 2026-11-17 | 49 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [michaelatamuk/avatar](https://github.com/michaelatamuk/avatar) | self hosted agent | 2026-12-19 | 0 | v0.1.0 | 2026-12-19 | 86 | 86 | 86 | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [mikee111/Windows-Server-2025-IT-Lab](https://github.com/mikee111/Windows-Server-2025-IT-Lab) | infrastructure automation | 2026-12-19 | 0 | none | — | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [PaulTizzone/DropTrace](https://github.com/PaulTizzone/DropTrace) | server monitoring | 2026-12-19 | 24 | v0.7.2-beta | 2026-12-14 | 21 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | GPL-3.0 |
-| [muhib-karim/readbell](https://github.com/muhib-karim/readbell) | self hosted agent | 2026-12-19 | 0 | v0.2.0 | 2026-12-19 | 5 | 29 | 29 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [langgenius/dify](https://github.com/langgenius/dify) | self hosted deployment | 2026-12-19 | 1651 | 1.21.0 | 2026-12-11 | 20 | 100+ | 100+ | 163332 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
+| [future-agi/future-agi](https://github.com/future-agi/future-agi) | self hosted agent | 2026-12-19 | 2402 | v1.68.0 | 2026-12-16 | 0 | 100+ | 100+ | 3156 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [3xDevOps/cloudfield](https://github.com/3xDevOps/cloudfield) | self hosted agent | 2026-12-19 | 443 | v0.11.0-nightly.180 | 2026-12-19 | 38 | 100+ | 100+ | 17 | not yet measurable | not yet measurable | not yet measurable | GPL-3.0 |
+| [shipkeepdev/shipkeep](https://github.com/shipkeepdev/shipkeep) | self hosted paas | 2026-12-19 | 95 | v0.1.0-beta.3 | 2026-12-18 | 22 | 45 | 100+ | 10 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [usenotra/notra-mcp](https://github.com/usenotra/notra-mcp) | mcp server | 2026-12-19 | 2 | none | — | 3 | 40 | 91 | 5 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [pathvector-studio/biblioflow](https://github.com/pathvector-studio/biblioflow) | mcp server | 2026-12-19 | 1 | v0.4.0 | 2026-12-10 | 39 | 100+ | 100+ | 2 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [corsur/swarm-tips](https://github.com/corsur/swarm-tips) | agent coordination | 2026-12-19 | 9 | neuralese-weights-v2 | 2026-12-11 | 16 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [huzaihhyx/status](https://github.com/huzaihhyx/status) | server monitoring | 2026-12-19 | 0 | none | — | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [Embernet-ai/hearth](https://github.com/Embernet-ai/hearth) | open source CRM | 2026-12-19 | 8 | v2.54.6 | 2026-12-19 | 31 | 100+ | 100+ | 0 | 0 | not yet measurable | not yet measurable | NOASSERTION |
+| [ccruz-dev/venulo-swarm](https://github.com/ccruz-dev/venulo-swarm) | agent coordination | 2026-12-19 | 0 | none | — | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | 0 | unverified |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.

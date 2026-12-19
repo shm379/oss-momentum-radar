@@ -35,6 +35,10 @@
     {
       "at": "2026-12-06T07:25:30Z",
       "stars": 15
+    },
+    {
+      "at": "2026-12-19T11:57:19Z",
+      "stars": 17
     }
   ],
   "4rkooo/kubernetes-platform-lab": [
@@ -578,6 +582,10 @@
   "Embernet-ai/hearth": [
     {
       "at": "2026-12-18T05:14:25Z",
+      "stars": 0
+    },
+    {
+      "at": "2026-12-19T11:57:19Z",
       "stars": 0
     }
   ],
@@ -1531,6 +1539,12 @@
       "stars": 2
     }
   ],
+  "alertemikope/capy-agy-subagent": [
+    {
+      "at": "2026-12-19T11:57:19Z",
+      "stars": 0
+    }
+  ],
   "alex-bridges/coord": [
     {
       "at": "2026-11-20T00:19:29Z",
@@ -1863,6 +1877,10 @@
     {
       "at": "2026-11-18T23:54:32Z",
       "stars": 0
+    },
+    {
+      "at": "2026-12-19T11:57:19Z",
+      "stars": 0
     }
   ],
   "cedricziel/hermes-app": [
@@ -1969,6 +1987,12 @@
     {
       "at": "2026-12-17T22:00:17Z",
       "stars": 68415
+    }
+  ],
+  "corsur/swarm-tips": [
+    {
+      "at": "2026-12-19T11:57:19Z",
+      "stars": 1
     }
   ],
   "corten-run/corten": [
@@ -2339,6 +2363,10 @@
     {
       "at": "2026-12-17T12:56:30Z",
       "stars": 1
+    },
+    {
+      "at": "2026-12-19T11:57:19Z",
+      "stars": 1
     }
   ],
   "ethpandaops/xatu": [
@@ -2425,6 +2453,12 @@
       "stars": 1
     }
   ],
+  "founden-bot/boutiqo-europe-boutique-hotels-mcp": [
+    {
+      "at": "2026-12-19T11:57:19Z",
+      "stars": 0
+    }
+  ],
   "founden-bot/farout-mcp": [
     {
       "at": "2026-12-19T05:03:28Z",
@@ -2475,6 +2509,10 @@
     {
       "at": "2026-12-19T05:03:28Z",
       "stars": 3111
+    },
+    {
+      "at": "2026-12-19T11:57:19Z",
+      "stars": 3156
     }
   ],
   "gabrielemontagnini/sosya": [
@@ -2937,11 +2975,21 @@
     {
       "at": "2026-12-18T21:55:07Z",
       "stars": 0
+    },
+    {
+      "at": "2026-12-19T11:57:19Z",
+      "stars": 0
     }
   ],
   "hyphae-to/hyp": [
     {
       "at": "2026-11-27T01:29:55Z",
+      "stars": 0
+    }
+  ],
+  "iam-hassan/mcp-obsidian": [
+    {
+      "at": "2026-12-19T11:57:19Z",
       "stars": 0
     }
   ],
@@ -3213,6 +3261,10 @@
     {
       "at": "2026-12-15T10:02:04Z",
       "stars": 163093
+    },
+    {
+      "at": "2026-12-19T11:57:19Z",
+      "stars": 163332
     }
   ],
   "lduchosal/kenboard": [
@@ -3883,6 +3935,10 @@
     {
       "at": "2026-12-10T14:24:33Z",
       "stars": 0
+    },
+    {
+      "at": "2026-12-19T11:57:19Z",
+      "stars": 2
     }
   ],
   "patrickbdevaney/manuk": [
@@ -4267,6 +4323,12 @@
       "stars": 0
     }
   ],
+  "shaikdilsha67/Log-File-Analyzer-Using-C-STL-Containers": [
+    {
+      "at": "2026-12-19T11:57:19Z",
+      "stars": 0
+    }
+  ],
   "shaltut/agents-board": [
     {
       "at": "2026-11-27T01:29:55Z",
@@ -4299,6 +4361,10 @@
     {
       "at": "2026-11-27T16:11:36Z",
       "stars": 8
+    },
+    {
+      "at": "2026-12-19T11:57:19Z",
+      "stars": 10
     }
   ],
   "shuaihuadu/peonyai": [
@@ -4717,6 +4783,12 @@
     {
       "at": "2026-12-16T05:54:38Z",
       "stars": 4
+    }
+  ],
+  "usenotra/notra-mcp": [
+    {
+      "at": "2026-12-19T11:57:19Z",
+      "stars": 5
     }
   ],
   "valentinalexeev/mcp-transport": [
