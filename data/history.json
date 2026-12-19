@@ -263,6 +263,10 @@
     {
       "at": "2026-12-19T16:58:59Z",
       "stars": 7
+    },
+    {
+      "at": "2026-12-19T21:13:18Z",
+      "stars": 7
     }
   ],
   "Ascaronus/RAG": [
@@ -1071,6 +1075,10 @@
     {
       "at": "2026-12-05T15:33:16Z",
       "stars": 0
+    },
+    {
+      "at": "2026-12-19T21:13:18Z",
+      "stars": 0
     }
   ],
   "PrismorSec/prismor": [
@@ -1545,6 +1553,12 @@
       "stars": 0
     }
   ],
+  "alex09x/prod-code": [
+    {
+      "at": "2026-12-19T21:13:18Z",
+      "stars": 9
+    }
+  ],
   "alexeygrigorev/agent-hub": [
     {
       "at": "2026-11-29T15:05:38Z",
@@ -1604,6 +1618,10 @@
     },
     {
       "at": "2026-12-01T01:07:53Z",
+      "stars": 24
+    },
+    {
+      "at": "2026-12-19T21:13:18Z",
       "stars": 24
     }
   ],
@@ -1875,6 +1893,10 @@
     {
       "at": "2026-12-19T11:57:19Z",
       "stars": 0
+    },
+    {
+      "at": "2026-12-19T21:13:18Z",
+      "stars": 0
     }
   ],
   "cedricziel/hermes-app": [
@@ -2065,6 +2087,12 @@
     {
       "at": "2026-11-22T05:13:25Z",
       "stars": 6
+    }
+  ],
+  "dan-tech-academy/locodeck": [
+    {
+      "at": "2026-12-19T21:13:18Z",
+      "stars": 1
     }
   ],
   "danielwagn3r/bookamate": [
@@ -2513,6 +2541,12 @@
       "stars": 0
     }
   ],
+  "garrenudy-ops/regimeapi": [
+    {
+      "at": "2026-12-19T21:13:18Z",
+      "stars": 0
+    }
+  ],
   "gdevic/mcp-ui": [
     {
       "at": "2026-12-17T22:00:17Z",
@@ -2905,6 +2939,10 @@
     {
       "at": "2026-12-19T16:58:59Z",
       "stars": 117
+    },
+    {
+      "at": "2026-12-19T21:13:18Z",
+      "stars": 117
     }
   ],
   "hugoferreira/airc": [
@@ -3164,6 +3202,12 @@
   "knowz-io/knowz": [
     {
       "at": "2026-12-12T22:02:35Z",
+      "stars": 0
+    }
+  ],
+  "knyghty/jmap-mcp": [
+    {
+      "at": "2026-12-19T21:13:18Z",
       "stars": 0
     }
   ],
@@ -4287,6 +4331,12 @@
       "stars": 2
     }
   ],
+  "seb-noirot/akhq-mcp-server": [
+    {
+      "at": "2026-12-19T21:13:18Z",
+      "stars": 0
+    }
+  ],
   "sectr-dev/sectr": [
     {
       "at": "2026-12-11T09:12:32Z",
@@ -4365,6 +4415,10 @@
     {
       "at": "2026-12-19T11:57:19Z",
       "stars": 10
+    },
+    {
+      "at": "2026-12-19T21:13:18Z",
+      "stars": 11
     }
   ],
   "shuaihuadu/peonyai": [
@@ -4448,6 +4502,18 @@
   "spyrosbazios/drawer": [
     {
       "at": "2026-11-21T22:47:11Z",
+      "stars": 0
+    }
+  ],
+  "srikanta30/vebluai": [
+    {
+      "at": "2026-12-19T21:13:18Z",
+      "stars": 0
+    }
+  ],
+  "stellarzerolab/Neurochain-DSL-Stellar": [
+    {
+      "at": "2026-12-19T21:13:18Z",
       "stars": 0
     }
   ],
@@ -4543,6 +4609,12 @@
     {
       "at": "2026-12-02T21:29:59Z",
       "stars": 0
+    }
+  ],
+  "tamalmaity-dev/meghify": [
+    {
+      "at": "2026-12-19T21:13:18Z",
+      "stars": 1
     }
   ],
   "tangency-labs/solidcraft": [
@@ -4760,6 +4832,12 @@
   "trutohq/truto-mcp-stdio": [
     {
       "at": "2026-12-07T07:59:44Z",
+      "stars": 0
+    }
+  ],
+  "tunnabri-ops/RT-7": [
+    {
+      "at": "2026-12-19T21:13:18Z",
       "stars": 0
     }
   ],
