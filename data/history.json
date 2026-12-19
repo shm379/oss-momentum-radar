@@ -259,6 +259,10 @@
     {
       "at": "2026-12-18T21:55:07Z",
       "stars": 7
+    },
+    {
+      "at": "2026-12-19T16:58:59Z",
+      "stars": 7
     }
   ],
   "Ascaronus/RAG": [
@@ -296,12 +300,6 @@
   "BeenamoniAjay/linux-server-administration-infrastructure-automation": [
     {
       "at": "2026-12-01T01:07:53Z",
-      "stars": 0
-    }
-  ],
-  "BleonaHalimi/accessibility-widget-skill": [
-    {
-      "at": "2026-11-18T15:08:52Z",
       "stars": 0
     }
   ],
@@ -368,10 +366,6 @@
     }
   ],
   "ClickHouse/loom": [
-    {
-      "at": "2026-11-18T15:08:52Z",
-      "stars": 164
-    },
     {
       "at": "2026-12-14T07:49:06Z",
       "stars": 324
@@ -1253,6 +1247,12 @@
       "stars": 0
     }
   ],
+  "SyanCode/Mas": [
+    {
+      "at": "2026-12-19T16:58:59Z",
+      "stars": 0
+    }
+  ],
   "TED-H-com/Freedom-VPN": [
     {
       "at": "2026-12-16T05:54:38Z",
@@ -1275,12 +1275,6 @@
     {
       "at": "2026-11-19T05:59:10Z",
       "stars": 0
-    }
-  ],
-  "Tencent/LoopForge": [
-    {
-      "at": "2026-11-18T15:08:52Z",
-      "stars": 3745
     }
   ],
   "The-Hades-Organization/Hephaestus": [
@@ -1643,12 +1637,6 @@
       "stars": 0
     }
   ],
-  "angelina10504/bharatpay-mcp": [
-    {
-      "at": "2026-11-18T15:08:52Z",
-      "stars": 0
-    }
-  ],
   "angelstreet/mycodebox": [
     {
       "at": "2026-11-29T23:43:20Z",
@@ -1663,6 +1651,12 @@
     {
       "at": "2026-12-17T22:00:17Z",
       "stars": 1493
+    }
+  ],
+  "anoopjhn02-hue/open-research-hub": [
+    {
+      "at": "2026-12-19T16:58:59Z",
+      "stars": 0
     }
   ],
   "anthod0/pontia": [
@@ -1759,6 +1753,12 @@
       "stars": 1
     }
   ],
+  "azylman/aerial": [
+    {
+      "at": "2026-12-19T16:58:59Z",
+      "stars": 1
+    }
+  ],
   "bcheng004/dsh-databricks-genie-one-mcp": [
     {
       "at": "2026-11-19T15:38:12Z",
@@ -1793,12 +1793,6 @@
     {
       "at": "2026-12-18T21:55:07Z",
       "stars": 0
-    }
-  ],
-  "biterik/openbis-mcp-server": [
-    {
-      "at": "2026-11-18T15:08:52Z",
-      "stars": 3
     }
   ],
   "blowhorn-ai/blowhorn-mcp": [
@@ -2079,12 +2073,6 @@
       "stars": 0
     }
   ],
-  "danishashko/greenroom": [
-    {
-      "at": "2026-11-18T15:08:52Z",
-      "stars": 0
-    }
-  ],
   "daquv-core/mcp-fuse": [
     {
       "at": "2026-11-19T05:59:10Z",
@@ -2197,6 +2185,12 @@
     {
       "at": "2026-11-23T05:52:48Z",
       "stars": 2
+    }
+  ],
+  "dreamshiftdev/dreamshift": [
+    {
+      "at": "2026-12-19T16:58:59Z",
+      "stars": 225
     }
   ],
   "drichardson/pi-litellm-gateway": [
@@ -2489,12 +2483,6 @@
       "stars": 0
     }
   ],
-  "fuba-agent/feiyu-tools": [
-    {
-      "at": "2026-11-18T15:08:52Z",
-      "stars": 0
-    }
-  ],
   "furkanorbeyi/mcp-apify-n8n-hub": [
     {
       "at": "2026-12-09T20:49:08Z",
@@ -2513,6 +2501,10 @@
     {
       "at": "2026-12-19T11:57:19Z",
       "stars": 3156
+    },
+    {
+      "at": "2026-12-19T16:58:59Z",
+      "stars": 3310
     }
   ],
   "gabrielemontagnini/sosya": [
@@ -2546,10 +2538,6 @@
     }
   ],
   "generalbots/generalbots": [
-    {
-      "at": "2026-11-18T15:08:52Z",
-      "stars": 98
-    },
     {
       "at": "2026-11-20T00:19:29Z",
       "stars": 98
@@ -2718,10 +2706,6 @@
     }
   ],
   "hproxy-com/free-proxy-list": [
-    {
-      "at": "2026-11-18T15:08:52Z",
-      "stars": 94
-    },
     {
       "at": "2026-11-18T23:54:32Z",
       "stars": 94
@@ -2916,6 +2900,10 @@
     },
     {
       "at": "2026-12-19T05:03:28Z",
+      "stars": 117
+    },
+    {
+      "at": "2026-12-19T16:58:59Z",
       "stars": 117
     }
   ],
@@ -3217,12 +3205,6 @@
       "stars": 199
     }
   ],
-  "kyaswanthneeli-stack/codeatlas-mcp": [
-    {
-      "at": "2026-11-18T15:08:52Z",
-      "stars": 0
-    }
-  ],
   "labsiqbal/minarbot": [
     {
       "at": "2026-11-21T22:47:11Z",
@@ -3237,12 +3219,6 @@
     {
       "at": "2026-11-28T15:05:00Z",
       "stars": 0
-    }
-  ],
-  "langfuse/langfuse": [
-    {
-      "at": "2026-11-18T15:08:52Z",
-      "stars": 37594
     }
   ],
   "langgenius/dify": [
@@ -3265,6 +3241,10 @@
     {
       "at": "2026-12-19T11:57:19Z",
       "stars": 163332
+    },
+    {
+      "at": "2026-12-19T16:58:59Z",
+      "stars": 163344
     }
   ],
   "lduchosal/kenboard": [
@@ -3347,6 +3327,12 @@
     {
       "at": "2026-12-18T12:37:28Z",
       "stars": 0
+    }
+  ],
+  "lucasbabur/cutokyo": [
+    {
+      "at": "2026-12-19T16:58:59Z",
+      "stars": 43
     }
   ],
   "lucasyoung972-web/content-agent-open-source": [
@@ -3539,6 +3525,10 @@
     {
       "at": "2026-12-19T05:03:28Z",
       "stars": 0
+    },
+    {
+      "at": "2026-12-19T16:58:59Z",
+      "stars": 0
     }
   ],
   "mike840609/knowledge-hub": [
@@ -3567,12 +3557,6 @@
     {
       "at": "2026-12-02T21:29:59Z",
       "stars": 0
-    }
-  ],
-  "minusxai/artifactbin": [
-    {
-      "at": "2026-11-18T15:08:52Z",
-      "stars": 7
     }
   ],
   "mirrordimensions/mirrordimensions": [
@@ -3787,6 +3771,12 @@
     {
       "at": "2026-11-25T16:49:46Z",
       "stars": 6
+    }
+  ],
+  "njdaniel/conch": [
+    {
+      "at": "2026-12-19T16:58:59Z",
+      "stars": 1
     }
   ],
   "nweii/apple-messages-mcp": [
@@ -4099,6 +4089,12 @@
       "stars": 0
     }
   ],
+  "rajarshighoshal/local-memory": [
+    {
+      "at": "2026-12-19T16:58:59Z",
+      "stars": 4
+    }
+  ],
   "rajneeshmahala/webhook_automtn_backup": [
     {
       "at": "2026-12-04T01:02:23Z",
@@ -4145,6 +4141,10 @@
     {
       "at": "2026-12-17T22:00:17Z",
       "stars": 1978
+    },
+    {
+      "at": "2026-12-19T16:58:59Z",
+      "stars": 1980
     }
   ],
   "relaton/relaton-mcp": [
@@ -4547,10 +4547,6 @@
   ],
   "tangency-labs/solidcraft": [
     {
-      "at": "2026-11-18T15:08:52Z",
-      "stars": 17059
-    },
-    {
       "at": "2026-11-18T23:54:32Z",
       "stars": 17106
     },
@@ -4719,9 +4715,9 @@
       "stars": 0
     }
   ],
-  "tnappliancerepair-hub/assistant247-mcp": [
+  "tj60647/designsystem-studio": [
     {
-      "at": "2026-11-18T15:08:52Z",
+      "at": "2026-12-19T16:58:59Z",
       "stars": 0
     }
   ],
@@ -4860,12 +4856,6 @@
   "virtualben89/spoolman-mcp-go": [
     {
       "at": "2026-11-21T22:47:11Z",
-      "stars": 0
-    }
-  ],
-  "vitral-ai/context-session-librarian": [
-    {
-      "at": "2026-11-18T15:08:52Z",
       "stars": 0
     }
   ],
@@ -5064,6 +5054,12 @@
   "zakiego/palui": [
     {
       "at": "2026-11-30T06:20:00Z",
+      "stars": 0
+    }
+  ],
+  "zdeadex/hooklib-mcp": [
+    {
+      "at": "2026-12-19T16:58:59Z",
       "stars": 0
     }
   ],
