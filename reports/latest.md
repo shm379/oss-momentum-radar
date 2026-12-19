@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-18 21:55
+Updated UTC: 2026-12-19 05:03
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | open source CRM | 2026-12-18 | 559 | v1.158.0 | 2026-12-18 | 100+ | 100+ | 100+ | 5770 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-18 | 1 | none | — | 100+ | 100+ | 100+ | 117 | 2 | not yet measurable | 23 | MIT |
-| [Anton-Barinov/TropaTT](https://github.com/Anton-Barinov/TropaTT) | open source CRM | 2026-12-18 | 1 | v0.2.0.22 | 2026-12-17 | 91 | 100+ | 100+ | 30 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
-| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2026-12-18 | 789 | monochromatic-git-policy-cli-v0.6.1-alpha.115 | 2026-12-18 | 100+ | 100+ | 100+ | 7 | not yet measurable | not yet measurable | 0 | LGPL-3.0 |
-| [huzaihhyx/status](https://github.com/huzaihhyx/status) | server monitoring | 2026-12-18 | 0 | none | — | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [Xafloc/nightdesk](https://github.com/Xafloc/nightdesk) | self hosted agent | 2026-12-18 | 2 | none | — | 22 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [getenetwoldu-tech/Cloud-IAM-Security-LAB](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB) | infrastructure automation | 2026-12-18 | 0 | none | — | 4 | 38 | 46 | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [JasonHMY/OpenBoard](https://github.com/JasonHMY/OpenBoard) | self hosted agent | 2026-12-18 | 1 | none | — | 57 | 57 | 62 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [bitbyone/uniflow](https://github.com/bitbyone/uniflow) | self hosted agent | 2026-12-18 | 1 | none | — | 19 | 19 | 19 | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [genagent/gen_agent_server](https://github.com/genagent/gen_agent_server) | mcp server | 2026-12-18 | 25 | v0.6.0 | 2026-10-14 | 8 | 15 | 64 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [future-agi/future-agi](https://github.com/future-agi/future-agi) | self hosted agent | 2026-12-19 | 2425 | v1.68.0 | 2026-12-16 | 0 | 100+ | 100+ | 3111 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | open source CRM | 2026-12-19 | 543 | 7.9.0 | 2026-12-15 | 100+ | 100+ | 100+ | 1023 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [ReinaMacCredy/maestro](https://github.com/ReinaMacCredy/maestro) | agent coordination | 2026-12-19 | 7 | v0.131.1 | 2026-12-19 | 61 | 61 | 100+ | 240 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-19 | 1 | none | — | 100+ | 100+ | 100+ | 117 | 1 | not yet measurable | 23 | MIT |
+| [vivaanjv-lab/sourcerouter](https://github.com/vivaanjv-lab/sourcerouter) | mcp server | 2026-12-19 | 0 | none | — | 1 | 79 | 89 | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [ASTRANL/astranl-mcp](https://github.com/ASTRANL/astranl-mcp) | mcp server, agent coordination | 2026-12-19 | 5 | v1.37.43 | 2026-11-17 | 49 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [michaelatamuk/avatar](https://github.com/michaelatamuk/avatar) | self hosted agent | 2026-12-19 | 0 | v0.1.0 | 2026-12-19 | 86 | 86 | 86 | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [mikee111/Windows-Server-2025-IT-Lab](https://github.com/mikee111/Windows-Server-2025-IT-Lab) | infrastructure automation | 2026-12-19 | 0 | none | — | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [PaulTizzone/DropTrace](https://github.com/PaulTizzone/DropTrace) | server monitoring | 2026-12-19 | 24 | v0.7.2-beta | 2026-12-14 | 21 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | GPL-3.0 |
+| [muhib-karim/readbell](https://github.com/muhib-karim/readbell) | self hosted agent | 2026-12-19 | 0 | v0.2.0 | 2026-12-19 | 5 | 29 | 29 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.

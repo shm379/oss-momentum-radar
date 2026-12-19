@@ -67,6 +67,10 @@
     {
       "at": "2026-11-28T15:05:00Z",
       "stars": 0
+    },
+    {
+      "at": "2026-12-19T05:03:28Z",
+      "stars": 0
     }
   ],
   "Abhiram-Rakesh/Abhiram-Rakesh": [
@@ -172,10 +176,6 @@
     }
   ],
   "Aquaticats/Monochromatic": [
-    {
-      "at": "2026-11-18T00:34:05Z",
-      "stars": 7
-    },
     {
       "at": "2026-11-19T05:59:10Z",
       "stars": 7
@@ -351,6 +351,10 @@
     {
       "at": "2026-11-28T01:07:18Z",
       "stars": 1006
+    },
+    {
+      "at": "2026-12-19T05:03:28Z",
+      "stars": 1023
     }
   ],
   "Claudinho013/NetControl": [
@@ -380,10 +384,6 @@
     }
   ],
   "CopilotKit/OpenBot": [
-    {
-      "at": "2026-11-18T00:34:05Z",
-      "stars": 12738
-    },
     {
       "at": "2026-12-05T15:33:16Z",
       "stars": 14733
@@ -771,12 +771,6 @@
       "stars": 0
     }
   ],
-  "Joao-Paulino/expiry-radar": [
-    {
-      "at": "2026-11-18T00:34:05Z",
-      "stars": 0
-    }
-  ],
   "JoeyKhd/ostra": [
     {
       "at": "2026-11-20T14:55:27Z",
@@ -787,12 +781,6 @@
     {
       "at": "2026-12-01T01:07:53Z",
       "stars": 0
-    }
-  ],
-  "Kali123411/k402-mcp": [
-    {
-      "at": "2026-11-18T00:34:05Z",
-      "stars": 1
     }
   ],
   "Keiichi4414/frontatlas-data": [
@@ -1053,6 +1041,10 @@
     {
       "at": "2026-12-08T01:56:00Z",
       "stars": 0
+    },
+    {
+      "at": "2026-12-19T05:03:28Z",
+      "stars": 0
     }
   ],
   "Pavithran030/Anchor-Engine": [
@@ -1131,6 +1123,12 @@
     {
       "at": "2026-12-13T13:20:56Z",
       "stars": 0
+    }
+  ],
+  "ReinaMacCredy/maestro": [
+    {
+      "at": "2026-12-19T05:03:28Z",
+      "stars": 240
     }
   ],
   "RyanCardin15/milk-and-minutes-mcp": [
@@ -1825,6 +1823,12 @@
       "stars": 0
     }
   ],
+  "bradleymoore1/kamea-mcp": [
+    {
+      "at": "2026-12-19T05:03:28Z",
+      "stars": 0
+    }
+  ],
   "buildd-ai/buildd": [
     {
       "at": "2026-12-12T22:02:35Z",
@@ -2273,10 +2277,6 @@
   ],
   "emreocell/Praxi-Bot": [
     {
-      "at": "2026-11-18T00:34:05Z",
-      "stars": 0
-    },
-    {
       "at": "2026-11-21T22:47:11Z",
       "stars": 11
     },
@@ -2407,10 +2407,6 @@
   ],
   "florinel-chis/GopherCRM": [
     {
-      "at": "2026-11-18T00:34:05Z",
-      "stars": 26
-    },
-    {
       "at": "2026-11-20T00:19:29Z",
       "stars": 26
     },
@@ -2427,6 +2423,18 @@
     {
       "at": "2026-11-29T23:43:20Z",
       "stars": 1
+    }
+  ],
+  "founden-bot/farout-mcp": [
+    {
+      "at": "2026-12-19T05:03:28Z",
+      "stars": 0
+    }
+  ],
+  "founden-bot/robot-training-jobs-open-data": [
+    {
+      "at": "2026-12-19T05:03:28Z",
+      "stars": 0
     }
   ],
   "founden-bot/trt-clinic-prices": [
@@ -2447,12 +2455,6 @@
       "stars": 0
     }
   ],
-  "frizynn/nenu": [
-    {
-      "at": "2026-11-18T00:34:05Z",
-      "stars": 1
-    }
-  ],
   "fuba-agent/feiyu-tools": [
     {
       "at": "2026-11-18T15:08:52Z",
@@ -2469,6 +2471,10 @@
     {
       "at": "2026-12-17T12:56:30Z",
       "stars": 2989
+    },
+    {
+      "at": "2026-12-19T05:03:28Z",
+      "stars": 3111
     }
   ],
   "gabrielemontagnini/sosya": [
@@ -2675,10 +2681,6 @@
   ],
   "hproxy-com/free-proxy-list": [
     {
-      "at": "2026-11-18T00:34:05Z",
-      "stars": 94
-    },
-    {
       "at": "2026-11-18T15:08:52Z",
       "stars": 94
     },
@@ -2873,6 +2875,10 @@
     {
       "at": "2026-12-18T21:55:07Z",
       "stars": 117
+    },
+    {
+      "at": "2026-12-19T05:03:28Z",
+      "stars": 117
     }
   ],
   "hugoferreira/airc": [
@@ -3038,6 +3044,12 @@
   "johnjezl/Embedded-Lab-Control": [
     {
       "at": "2026-12-08T18:14:50Z",
+      "stars": 0
+    }
+  ],
+  "jonkos/remona": [
+    {
+      "at": "2026-12-19T05:03:28Z",
       "stars": 0
     }
   ],
@@ -3417,12 +3429,6 @@
       "stars": 0
     }
   ],
-  "mctlhq/mctl-api": [
-    {
-      "at": "2026-11-18T00:34:05Z",
-      "stars": 0
-    }
-  ],
   "medmonie/csi-mcp": [
     {
       "at": "2026-11-29T05:43:57Z",
@@ -3477,6 +3483,12 @@
       "stars": 96
     }
   ],
+  "michaelatamuk/avatar": [
+    {
+      "at": "2026-12-19T05:03:28Z",
+      "stars": 0
+    }
+  ],
   "mike840609/knowledge-hub": [
     {
       "at": "2026-12-16T05:54:38Z",
@@ -3486,6 +3498,10 @@
   "mikee111/Windows-Server-2025-IT-Lab": [
     {
       "at": "2026-12-18T05:14:25Z",
+      "stars": 0
+    },
+    {
+      "at": "2026-12-19T05:03:28Z",
       "stars": 0
     }
   ],
@@ -3602,6 +3618,12 @@
   "mrwhats-it/flagtop": [
     {
       "at": "2026-11-28T15:05:00Z",
+      "stars": 0
+    }
+  ],
+  "muhib-karim/readbell": [
+    {
+      "at": "2026-12-19T05:03:28Z",
       "stars": 0
     }
   ],
@@ -4117,12 +4139,6 @@
       "stars": 3
     }
   ],
-  "roseengineering/nina_planner_mcp_server": [
-    {
-      "at": "2026-11-18T00:34:05Z",
-      "stars": 1
-    }
-  ],
   "roshanoommenreji/thalam": [
     {
       "at": "2026-11-29T05:43:57Z",
@@ -4190,6 +4206,10 @@
   "sblattj/agentic-password-injector": [
     {
       "at": "2026-12-16T17:08:52Z",
+      "stars": 0
+    },
+    {
+      "at": "2026-12-19T05:03:28Z",
       "stars": 0
     }
   ],
@@ -4461,10 +4481,6 @@
   ],
   "tangency-labs/solidcraft": [
     {
-      "at": "2026-11-18T00:34:05Z",
-      "stars": 16944
-    },
-    {
       "at": "2026-11-18T15:08:52Z",
       "stars": 17059
     },
@@ -4643,22 +4659,10 @@
       "stars": 0
     }
   ],
-  "tokenring-ai/mcp": [
-    {
-      "at": "2026-11-18T00:34:05Z",
-      "stars": 0
-    }
-  ],
   "tolkonepiu/best-of-mcp-servers": [
     {
       "at": "2026-12-16T05:54:38Z",
       "stars": 332
-    }
-  ],
-  "tommasomarchionni/deputy": [
-    {
-      "at": "2026-11-18T00:34:05Z",
-      "stars": 0
     }
   ],
   "tomorrow-dev/tomorrow-code": [
@@ -4704,10 +4708,6 @@
     }
   ],
   "ultrastable/ultrastable": [
-    {
-      "at": "2026-11-18T00:34:05Z",
-      "stars": 0
-    },
     {
       "at": "2026-11-20T14:55:27Z",
       "stars": 0
@@ -4797,6 +4797,12 @@
       "stars": 0
     }
   ],
+  "vivaanjv-lab/sourcerouter": [
+    {
+      "at": "2026-12-19T05:03:28Z",
+      "stars": 1
+    }
+  ],
   "vivil/kikori": [
     {
       "at": "2026-12-14T07:49:06Z",
@@ -4827,12 +4833,6 @@
     {
       "at": "2026-11-26T01:35:52Z",
       "stars": 11
-    }
-  ],
-  "vstorm-co/agenticos": [
-    {
-      "at": "2026-11-18T00:34:05Z",
-      "stars": 408
     }
   ],
   "vymalo/another-agentic-system": [
