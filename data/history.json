@@ -357,6 +357,10 @@
     {
       "at": "2026-12-19T05:03:28Z",
       "stars": 1023
+    },
+    {
+      "at": "2026-12-20T21:32:04Z",
+      "stars": 1025
     }
   ],
   "Claudinho013/NetControl": [
@@ -676,6 +680,12 @@
   "Herrscherd/herrscher": [
     {
       "at": "2026-11-21T05:43:43Z",
+      "stars": 1
+    }
+  ],
+  "Hylanderry/Hunter-api": [
+    {
+      "at": "2026-12-20T21:32:04Z",
       "stars": 1
     }
   ],
@@ -1127,6 +1137,12 @@
     {
       "at": "2026-12-19T05:03:28Z",
       "stars": 240
+    }
+  ],
+  "Roskud/Browser-velocity": [
+    {
+      "at": "2026-12-20T21:32:04Z",
+      "stars": 9
     }
   ],
   "RyanCardin15/milk-and-minutes-mcp": [
@@ -2187,6 +2203,12 @@
       "stars": 729
     }
   ],
+  "dreamboard-games/board-game-design-mcp": [
+    {
+      "at": "2026-12-20T21:32:04Z",
+      "stars": 1
+    }
+  ],
   "dreamor/MemVault": [
     {
       "at": "2026-11-23T05:52:48Z",
@@ -2345,6 +2367,12 @@
       "stars": 0
     }
   ],
+  "eng-yasinsari/mcp-servers": [
+    {
+      "at": "2026-12-20T21:32:04Z",
+      "stars": 0
+    }
+  ],
   "entsforge/mcp-audit": [
     {
       "at": "2026-12-15T10:02:04Z",
@@ -2418,6 +2446,12 @@
   "ferropod/ferropod": [
     {
       "at": "2026-11-21T14:15:02Z",
+      "stars": 0
+    }
+  ],
+  "fieldgridapi/fieldgrid-mcp": [
+    {
+      "at": "2026-12-20T21:32:04Z",
       "stars": 0
     }
   ],
@@ -2650,6 +2684,12 @@
   "gustavo-em/app-intelligence": [
     {
       "at": "2026-12-08T18:14:50Z",
+      "stars": 0
+    }
+  ],
+  "guydalziel/aws-cost-mcp": [
+    {
+      "at": "2026-12-20T21:32:04Z",
       "stars": 0
     }
   ],
@@ -2932,6 +2972,10 @@
     },
     {
       "at": "2026-12-20T17:16:54Z",
+      "stars": 117
+    },
+    {
+      "at": "2026-12-20T21:32:04Z",
       "stars": 117
     }
   ],
@@ -3373,6 +3417,12 @@
       "stars": 0
     }
   ],
+  "lox/smolkite": [
+    {
+      "at": "2026-12-20T21:32:04Z",
+      "stars": 6
+    }
+  ],
   "lucasbabur/cutokyo": [
     {
       "at": "2026-12-19T16:58:59Z",
@@ -3647,6 +3697,12 @@
     {
       "at": "2026-11-27T16:11:36Z",
       "stars": 55
+    }
+  ],
+  "moid4607/AWS-Infrastructure-Automation-using-Boto3": [
+    {
+      "at": "2026-12-20T21:32:04Z",
+      "stars": 0
     }
   ],
   "morshedgit/opensignoff": [
@@ -4059,6 +4115,12 @@
       "stars": 0
     }
   ],
+  "projectworks007/apify-data-mcp": [
+    {
+      "at": "2026-12-20T21:32:04Z",
+      "stars": 0
+    }
+  ],
   "pscale-commons/bsp-mcp-server": [
     {
       "at": "2026-11-26T16:26:37Z",
@@ -4167,6 +4229,12 @@
     {
       "at": "2026-12-05T15:33:16Z",
       "stars": 0
+    }
+  ],
+  "realkarych/kora": [
+    {
+      "at": "2026-12-20T21:32:04Z",
+      "stars": 1
     }
   ],
   "reeve-iot/reeve": [
@@ -4443,6 +4511,12 @@
     {
       "at": "2026-12-07T07:59:44Z",
       "stars": 1
+    }
+  ],
+  "sm26449/webterm": [
+    {
+      "at": "2026-12-20T21:32:04Z",
+      "stars": 5
     }
   ],
   "smeltr-sh/smeltr": [
@@ -4765,6 +4839,10 @@
     {
       "at": "2026-12-17T22:00:17Z",
       "stars": 1
+    },
+    {
+      "at": "2026-12-20T21:32:04Z",
+      "stars": 1
     }
   ],
   "theycallmeloki/sandman": [
@@ -4824,6 +4902,12 @@
   "trutohq/truto-mcp-stdio": [
     {
       "at": "2026-12-07T07:59:44Z",
+      "stars": 0
+    }
+  ],
+  "tuna-os/ci": [
+    {
+      "at": "2026-12-20T21:32:04Z",
       "stars": 0
     }
   ],
