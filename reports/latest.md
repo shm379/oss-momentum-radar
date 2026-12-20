@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-19 21:13
+Updated UTC: 2026-12-20 04:53
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-19 | 1 | none | — | 100+ | 100+ | 100+ | 117 | not yet measurable | not yet measurable | 23 | MIT |
-| [alphagov/govuk-helm-charts](https://github.com/alphagov/govuk-helm-charts) | infrastructure automation | 2026-12-19 | 23 | kubernetes-events-shipper-1.3.0 | 2026-11-19 | 100+ | 100+ | 100+ | 24 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [shipkeepdev/shipkeep](https://github.com/shipkeepdev/shipkeep) | self hosted paas | 2026-12-19 | 119 | v0.1.0-beta.3 | 2026-12-18 | 29 | 62 | 100+ | 11 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [alex09x/prod-code](https://github.com/alex09x/prod-code) | mcp server | 2026-12-19 | 1 | v0.4.4 | 2026-12-19 | 37 | 59 | 100+ | 9 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2026-12-19 | 792 | monochromatic-chromapm-v0.3.0-alpha.7 | 2026-12-19 | 100+ | 100+ | 100+ | 7 | not yet measurable | not yet measurable | 0 | LGPL-3.0 |
-| [tamalmaity-dev/meghify](https://github.com/tamalmaity-dev/meghify) | self hosted paas, self hosted deployment | 2026-12-19 | 0 | v0.48.9 | 2026-12-19 | 49 | 55 | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
-| [srikanta30/vebluai](https://github.com/srikanta30/vebluai) | rust automation | 2026-12-19 | 1 | none | — | 40 | 40 | 40 | 0 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
-| [Pnex/pnex-rs](https://github.com/Pnex/pnex-rs) | rust web data | 2026-12-19 | 0 | v0.4.0-beta.1 | 2026-12-18 | 24 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [ccruz-dev/venulo-swarm](https://github.com/ccruz-dev/venulo-swarm) | agent coordination | 2026-12-19 | 0 | none | — | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | 0 | unverified |
-| [stellarzerolab/Neurochain-DSL-Stellar](https://github.com/stellarzerolab/Neurochain-DSL-Stellar) | rust automation | 2026-12-19 | 0 | v0.1.1 | 2026-04-13 | 3 | 30 | 60 | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [kryptobaseddev/cleo](https://github.com/kryptobaseddev/cleo) | agent coordination | 2026-12-20 | 28 | v2026.12.13 | 2026-12-19 | 66 | 100+ | 100+ | 161 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [vibeunion/supacloud](https://github.com/vibeunion/supacloud) | self hosted paas | 2026-12-20 | 5 | unknown | — | 25 | 100+ | 100+ | 26 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [3xDevOps/cloudfield](https://github.com/3xDevOps/cloudfield) | self hosted agent | 2026-12-20 | 474 | v0.11.0-nightly.190 | 2026-12-20 | 45 | 100+ | 100+ | 17 | not yet measurable | not yet measurable | not yet measurable | GPL-3.0 |
+| [shuaiyuan17/tomo](https://github.com/shuaiyuan17/tomo) | self hosted agent | 2026-12-20 | 10 | v0.18.0 | 2026-12-14 | 44 | 100+ | 100+ | 6 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
+| [rajneeshmahala/webhook_automtn_backup](https://github.com/rajneeshmahala/webhook_automtn_backup) | infrastructure automation | 2026-12-20 | 0 | none | — | 17 | 99 | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [azylman/aerial](https://github.com/azylman/aerial) | self hosted agent, self hosted deployment | 2026-12-20 | 1 | desktop/v0.2.66 | 2026-12-19 | 55 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [Ngone6325/fast-onepack](https://github.com/Ngone6325/fast-onepack) | rust web data | 2026-12-20 | 0 | v0.5.0 | 2026-12-20 | 31 | 31 | 31 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [huzaihhyx/status](https://github.com/huzaihhyx/status) | server monitoring | 2026-12-20 | 0 | none | — | 99 | 99 | 100+ | 0 | 0 | 0 | not yet measurable | unverified |
+| [shishi/slate](https://github.com/shishi/slate) | mcp server | 2026-12-20 | 5 | none | — | 56 | 56 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [nathjw/agent-orchestrator](https://github.com/nathjw/agent-orchestrator) | self hosted agent | 2026-12-20 | 17 | v0.2.0 | 2026-12-18 | 5 | 53 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
