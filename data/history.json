@@ -265,6 +265,10 @@
     {
       "at": "2026-12-19T21:13:18Z",
       "stars": 7
+    },
+    {
+      "at": "2026-12-20T17:16:54Z",
+      "stars": 7
     }
   ],
   "Ascaronus/RAG": [
@@ -302,12 +306,6 @@
   "BeenamoniAjay/linux-server-administration-infrastructure-automation": [
     {
       "at": "2026-12-01T01:07:53Z",
-      "stars": 0
-    }
-  ],
-  "BlessingNyuwani/marona-cpp": [
-    {
-      "at": "2026-11-19T15:38:12Z",
       "stars": 0
     }
   ],
@@ -556,12 +554,6 @@
   "EduPucheta/exoplanet-data-mcp": [
     {
       "at": "2026-11-27T16:11:36Z",
-      "stars": 0
-    }
-  ],
-  "Eilbera/dgx-multi-agent-lab": [
-    {
-      "at": "2026-11-19T15:38:12Z",
       "stars": 0
     }
   ],
@@ -847,6 +839,12 @@
     {
       "at": "2026-11-24T16:59:14Z",
       "stars": 3
+    }
+  ],
+  "LuxFerre86/chroniqo": [
+    {
+      "at": "2026-12-20T17:16:54Z",
+      "stars": 0
     }
   ],
   "MCPJam/inspector": [
@@ -1769,12 +1767,6 @@
       "stars": 2
     }
   ],
-  "azamrizki/nextboard": [
-    {
-      "at": "2026-11-19T15:38:12Z",
-      "stars": 1
-    }
-  ],
   "azylman/aerial": [
     {
       "at": "2026-12-19T16:58:59Z",
@@ -1783,12 +1775,6 @@
     {
       "at": "2026-12-20T04:53:44Z",
       "stars": 1
-    }
-  ],
-  "bcheng004/dsh-databricks-genie-one-mcp": [
-    {
-      "at": "2026-11-19T15:38:12Z",
-      "stars": 0
     }
   ],
   "becoolme/openflare-control": [
@@ -1819,12 +1805,6 @@
     {
       "at": "2026-11-20T14:55:27Z",
       "stars": 5
-    }
-  ],
-  "bmjanet/htb-ctf-agent": [
-    {
-      "at": "2026-11-19T15:38:12Z",
-      "stars": 0
     }
   ],
   "bobisme/rite": [
@@ -1983,10 +1963,6 @@
   ],
   "coollabsio/coolify": [
     {
-      "at": "2026-11-19T15:38:12Z",
-      "stars": 66263
-    },
-    {
       "at": "2026-11-29T15:05:38Z",
       "stars": 67254
     },
@@ -2037,6 +2013,10 @@
     {
       "at": "2026-12-14T07:49:06Z",
       "stars": 12
+    },
+    {
+      "at": "2026-12-20T17:16:54Z",
+      "stars": 19
     }
   ],
   "corytron/arr-remote-mcp": [
@@ -2105,12 +2085,6 @@
       "stars": 0
     }
   ],
-  "david-engelmann/maidan": [
-    {
-      "at": "2026-11-19T15:38:12Z",
-      "stars": 9
-    }
-  ],
   "davidbejar/boe-insights-mcp": [
     {
       "at": "2026-11-22T05:13:25Z",
@@ -2138,6 +2112,12 @@
   "dembaca/ai-agent-bus": [
     {
       "at": "2026-11-26T16:26:37Z",
+      "stars": 0
+    }
+  ],
+  "demo112/mcp-server-convert": [
+    {
+      "at": "2026-12-20T17:16:54Z",
       "stars": 0
     }
   ],
@@ -2271,12 +2251,6 @@
       "stars": 0
     }
   ],
-  "dynamics365ninja/d365fo-mcp-server": [
-    {
-      "at": "2026-11-19T15:38:12Z",
-      "stars": 174
-    }
-  ],
   "earlvanze/baselane-mcp": [
     {
       "at": "2026-12-17T12:56:30Z",
@@ -2316,12 +2290,6 @@
   "ekss1121/git-archaeology-mcp": [
     {
       "at": "2026-12-06T20:26:37Z",
-      "stars": 0
-    }
-  ],
-  "electrification-bus/homie5-mcp-server": [
-    {
-      "at": "2026-11-19T15:38:12Z",
       "stars": 0
     }
   ],
@@ -2615,6 +2583,12 @@
       "stars": 1
     }
   ],
+  "getyak/tapacross": [
+    {
+      "at": "2026-12-20T17:16:54Z",
+      "stars": 8
+    }
+  ],
   "gitayg/appCrane": [
     {
       "at": "2026-12-06T20:26:37Z",
@@ -2623,12 +2597,6 @@
     {
       "at": "2026-12-14T07:49:06Z",
       "stars": 8
-    }
-  ],
-  "glincker/levelrail": [
-    {
-      "at": "2026-11-19T15:38:12Z",
-      "stars": 230
     }
   ],
   "goern/forgejo-mcp": [
@@ -2641,6 +2609,12 @@
     {
       "at": "2026-11-24T03:49:38Z",
       "stars": 0
+    }
+  ],
+  "gpereira12/drydock": [
+    {
+      "at": "2026-12-20T17:16:54Z",
+      "stars": 1
     }
   ],
   "grantalope/open-sports-mcp": [
@@ -2683,6 +2657,12 @@
     {
       "at": "2026-11-20T00:19:29Z",
       "stars": 0
+    }
+  ],
+  "haksolot/ank": [
+    {
+      "at": "2026-12-20T17:16:54Z",
+      "stars": 98
     }
   ],
   "handochan/aelix-ai": [
@@ -2754,10 +2734,6 @@
     }
   ],
   "hproxy-com/free-proxy-list": [
-    {
-      "at": "2026-11-19T15:38:12Z",
-      "stars": 94
-    },
     {
       "at": "2026-11-20T00:19:29Z",
       "stars": 95
@@ -2952,6 +2928,10 @@
     },
     {
       "at": "2026-12-19T21:13:18Z",
+      "stars": 117
+    },
+    {
+      "at": "2026-12-20T17:16:54Z",
       "stars": 117
     }
   ],
@@ -3187,6 +3167,12 @@
     {
       "at": "2026-11-29T15:05:38Z",
       "stars": 0
+    }
+  ],
+  "keptinventory/kept": [
+    {
+      "at": "2026-12-20T17:16:54Z",
+      "stars": 737
     }
   ],
   "khikmadari/tfael-omni-oss": [
@@ -3555,6 +3541,10 @@
     {
       "at": "2026-12-18T21:55:07Z",
       "stars": 5770
+    },
+    {
+      "at": "2026-12-20T17:16:54Z",
+      "stars": 5781
     }
   ],
   "miabi-io/miabi": [
@@ -3605,6 +3595,12 @@
       "stars": 0
     }
   ],
+  "mintdotgg/mint-antigravity-plugin": [
+    {
+      "at": "2026-12-20T17:16:54Z",
+      "stars": 0
+    }
+  ],
   "mirrordimensions/mirrordimensions": [
     {
       "at": "2026-12-08T01:56:00Z",
@@ -3651,12 +3647,6 @@
     {
       "at": "2026-11-27T16:11:36Z",
       "stars": 55
-    }
-  ],
-  "monkeyWie/reignhub": [
-    {
-      "at": "2026-11-19T15:38:12Z",
-      "stars": 0
     }
   ],
   "morshedgit/opensignoff": [
@@ -3733,6 +3723,12 @@
     {
       "at": "2026-12-06T20:26:37Z",
       "stars": 0
+    }
+  ],
+  "myrlet/myrlet": [
+    {
+      "at": "2026-12-20T17:16:54Z",
+      "stars": 1
     }
   ],
   "mysticlancerpace/roblox-fps-unlocker": [
@@ -3911,12 +3907,6 @@
       "stars": 3
     }
   ],
-  "orib1743/nba-spoiler-free-bot": [
-    {
-      "at": "2026-11-19T15:38:12Z",
-      "stars": 0
-    }
-  ],
   "orphainoriginal-cpu/agentcore-mcp-apify": [
     {
       "at": "2026-12-09T03:45:46Z",
@@ -4039,15 +4029,15 @@
       "stars": 0
     }
   ],
-  "pragnition/autonomous-agent": [
-    {
-      "at": "2026-11-19T15:38:12Z",
-      "stars": 0
-    }
-  ],
   "prasenjit-net/go-virtual": [
     {
       "at": "2026-12-16T17:08:52Z",
+      "stars": 0
+    }
+  ],
+  "prathameshmane10/100-days-of-aws": [
+    {
+      "at": "2026-12-20T17:16:54Z",
       "stars": 0
     }
   ],
@@ -4311,12 +4301,6 @@
       "stars": 0
     }
   ],
-  "sceneview/sceneview": [
-    {
-      "at": "2026-11-19T15:38:12Z",
-      "stars": 1379
-    }
-  ],
   "scoplen/server": [
     {
       "at": "2026-11-23T05:52:48Z",
@@ -4417,6 +4401,12 @@
     {
       "at": "2026-12-19T21:13:18Z",
       "stars": 11
+    }
+  ],
+  "shippopotamuslabs/cloud-agent-compute": [
+    {
+      "at": "2026-12-20T17:16:54Z",
+      "stars": 0
     }
   ],
   "shishi/slate": [
@@ -4522,6 +4512,12 @@
   "stellarzerolab/Neurochain-DSL-Stellar": [
     {
       "at": "2026-12-19T21:13:18Z",
+      "stars": 0
+    }
+  ],
+  "stencil-hq/roboomp": [
+    {
+      "at": "2026-12-20T17:16:54Z",
       "stars": 0
     }
   ],
