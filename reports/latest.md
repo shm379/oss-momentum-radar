@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-20 21:32
+Updated UTC: 2026-12-21 05:30
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | open source CRM | 2026-12-20 | 506 | 7.9.0 | 2026-12-15 | 55 | 100+ | 100+ | 1025 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-20 | 1 | none | — | 100+ | 100+ | 100+ | 117 | 0 | not yet measurable | 19 | MIT |
-| [Roskud/Browser-velocity](https://github.com/Roskud/Browser-velocity) | rust web data | 2026-12-20 | 0 | v0.4.3 | 2026-12-20 | 23 | 100+ | 100+ | 9 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [thatacebreaker-beep/radiusmon-python](https://github.com/thatacebreaker-beep/radiusmon-python) | server monitoring | 2026-12-20 | 0 | radiusmon-python_v1.0.1 | 2026-11-28 | 30 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | Unlicense |
-| [realkarych/kora](https://github.com/realkarych/kora) | self hosted agent | 2026-12-20 | 76 | none | — | 27 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [sm26449/webterm](https://github.com/sm26449/webterm) | self hosted agent | 2026-12-20 | 4 | v3.12.1 | 2026-12-20 | 1 | 26 | 100+ | 5 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [tuna-os/ci](https://github.com/tuna-os/ci) | infrastructure automation | 2026-12-20 | 30 | none | — | 31 | 72 | 72 | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [dreamboard-games/board-game-design-mcp](https://github.com/dreamboard-games/board-game-design-mcp) | mcp server | 2026-12-20 | 1 | none | — | 3 | 11 | 11 | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [projectworks007/apify-data-mcp](https://github.com/projectworks007/apify-data-mcp) | mcp server | 2026-12-20 | 0 | none | — | 1 | 8 | 9 | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [fieldgridapi/fieldgrid-mcp](https://github.com/fieldgridapi/fieldgrid-mcp) | mcp server | 2026-12-20 | 0 | none | — | 1 | 7 | 7 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [langgenius/dify](https://github.com/langgenius/dify) | self hosted deployment | 2026-12-21 | 1675 | 1.21.0 | 2026-12-11 | 56 | 100+ | 100+ | 163429 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
+| [future-agi/future-agi](https://github.com/future-agi/future-agi) | self hosted agent | 2026-12-21 | 1329 | v1.68.0 | 2026-12-16 | 0 | 100+ | 100+ | 3687 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-21 | 1 | none | — | 100+ | 100+ | 100+ | 118 | 1 | not yet measurable | 21 | MIT |
+| [vibeunion/supacloud](https://github.com/vibeunion/supacloud) | self hosted paas | 2026-12-21 | 6 | unknown | — | 51 | 100+ | 100+ | 26 | 0 | not yet measurable | 1 | Apache-2.0 |
+| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2026-12-21 | 796 | monochromatic-cargo-shadow-v0.1.5-alpha.60 | 2026-12-21 | 100+ | 100+ | 100+ | 7 | 0 | not yet measurable | 0 | LGPL-3.0 |
+| [madfam-org/enclii](https://github.com/madfam-org/enclii) | self hosted paas | 2026-12-21 | 76 | v1.0.0-alpha.14 | 2026-10-02 | 10 | 69 | 100+ | 5 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
+| [rajneeshmahala/webhook_automtn_backup](https://github.com/rajneeshmahala/webhook_automtn_backup) | infrastructure automation | 2026-12-21 | 0 | none | — | 17 | 100+ | 100+ | 1 | 0 | not yet measurable | not yet measurable | unverified |
+| [Somto93/mydevops-portfolio](https://github.com/Somto93/mydevops-portfolio) | infrastructure automation | 2026-12-21 | 0 | none | — | 9 | 30 | 32 | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [john5788/dealscope](https://github.com/john5788/dealscope) | self hosted agent | 2026-12-21 | 0 | 1.1.0 | 2026-12-21 | 8 | 15 | 23 | 0 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
+| [Krahe/Cobalt-Core-MCP](https://github.com/Krahe/Cobalt-Core-MCP) | mcp server | 2026-12-21 | 1 | v3.42 | 2026-12-21 | 3 | 10 | 12 | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.

@@ -129,12 +129,6 @@
       "stars": 1
     }
   ],
-  "AlexLiAtDuo/mcp-active-directory-server": [
-    {
-      "at": "2026-11-20T00:19:29Z",
-      "stars": 0
-    }
-  ],
   "AlohiHQ/Sign.Plus-MCP": [
     {
       "at": "2026-12-16T17:08:52Z",
@@ -159,12 +153,6 @@
       "stars": 1
     }
   ],
-  "AntelopeJS/dms": [
-    {
-      "at": "2026-11-20T00:19:29Z",
-      "stars": 27
-    }
-  ],
   "Anton-Barinov/TropaTT": [
     {
       "at": "2026-12-06T20:26:37Z",
@@ -182,10 +170,6 @@
     }
   ],
   "Aquaticats/Monochromatic": [
-    {
-      "at": "2026-11-20T00:19:29Z",
-      "stars": 7
-    },
     {
       "at": "2026-11-20T23:41:41Z",
       "stars": 7
@@ -268,6 +252,10 @@
     },
     {
       "at": "2026-12-20T17:16:54Z",
+      "stars": 7
+    },
+    {
+      "at": "2026-12-21T05:30:11Z",
       "stars": 7
     }
   ],
@@ -392,10 +380,6 @@
     }
   ],
   "Cotal-AI/Cotal": [
-    {
-      "at": "2026-11-20T00:19:29Z",
-      "stars": 403
-    },
     {
       "at": "2026-11-20T23:41:41Z",
       "stars": 404
@@ -783,6 +767,12 @@
     {
       "at": "2026-12-17T12:56:30Z",
       "stars": 2
+    }
+  ],
+  "Krahe/Cobalt-Core-MCP": [
+    {
+      "at": "2026-12-21T05:30:11Z",
+      "stars": 0
     }
   ],
   "L337-org/send-to-influx": [
@@ -1235,6 +1225,12 @@
       "stars": 0
     }
   ],
+  "Somto93/mydevops-portfolio": [
+    {
+      "at": "2026-12-21T05:30:11Z",
+      "stars": 0
+    }
+  ],
   "Speicherstadt/kontext": [
     {
       "at": "2026-12-07T07:59:44Z",
@@ -1245,12 +1241,6 @@
     {
       "at": "2026-12-12T22:02:35Z",
       "stars": 0
-    }
-  ],
-  "Supersynergy/superiss": [
-    {
-      "at": "2026-11-20T00:19:29Z",
-      "stars": 1
     }
   ],
   "Sushant5016/Server-Disk-Capacity-Monitor": [
@@ -1336,6 +1326,12 @@
   "VenuBandi/agent-council": [
     {
       "at": "2026-12-17T00:00:05Z",
+      "stars": 0
+    }
+  ],
+  "ViperThanks/apify-llms-geo-audit-mcp": [
+    {
+      "at": "2026-12-21T05:30:11Z",
       "stars": 0
     }
   ],
@@ -1483,10 +1479,6 @@
   ],
   "agentes-chat/agentes-chat": [
     {
-      "at": "2026-11-20T00:19:29Z",
-      "stars": 1758
-    },
-    {
       "at": "2026-11-20T23:41:41Z",
       "stars": 1845
     },
@@ -1544,12 +1536,6 @@
   "alertemikope/capy-agy-subagent": [
     {
       "at": "2026-12-19T11:57:19Z",
-      "stars": 0
-    }
-  ],
-  "alex-bridges/coord": [
-    {
-      "at": "2026-11-20T00:19:29Z",
       "stars": 0
     }
   ],
@@ -1802,12 +1788,6 @@
   "benjamin-di/signin-window": [
     {
       "at": "2026-11-27T01:29:55Z",
-      "stars": 0
-    }
-  ],
-  "berntpopp/hgnc-link": [
-    {
-      "at": "2026-11-20T00:19:29Z",
       "stars": 0
     }
   ],
@@ -2463,19 +2443,11 @@
   ],
   "flisk-sh/flisk": [
     {
-      "at": "2026-11-20T00:19:29Z",
-      "stars": 54
-    },
-    {
       "at": "2026-11-22T14:05:29Z",
       "stars": 55
     }
   ],
   "florinel-chis/GopherCRM": [
-    {
-      "at": "2026-11-20T00:19:29Z",
-      "stars": 26
-    },
     {
       "at": "2026-11-21T05:43:43Z",
       "stars": 27
@@ -2553,6 +2525,10 @@
     {
       "at": "2026-12-20T12:05:34Z",
       "stars": 3597
+    },
+    {
+      "at": "2026-12-21T05:30:11Z",
+      "stars": 3687
     }
   ],
   "gabrielemontagnini/sosya": [
@@ -2592,10 +2568,6 @@
     }
   ],
   "generalbots/generalbots": [
-    {
-      "at": "2026-11-20T00:19:29Z",
-      "stars": 98
-    },
     {
       "at": "2026-11-23T05:52:48Z",
       "stars": 98
@@ -2693,12 +2665,6 @@
       "stars": 0
     }
   ],
-  "haddadyousef/nba-scout-mcp": [
-    {
-      "at": "2026-11-20T00:19:29Z",
-      "stars": 0
-    }
-  ],
   "haksolot/ank": [
     {
       "at": "2026-12-20T17:16:54Z",
@@ -2774,10 +2740,6 @@
     }
   ],
   "hproxy-com/free-proxy-list": [
-    {
-      "at": "2026-11-20T00:19:29Z",
-      "stars": 95
-    },
     {
       "at": "2026-11-20T14:55:27Z",
       "stars": 98
@@ -2977,6 +2939,10 @@
     {
       "at": "2026-12-20T21:32:04Z",
       "stars": 117
+    },
+    {
+      "at": "2026-12-21T05:30:11Z",
+      "stars": 118
     }
   ],
   "hugoferreira/airc": [
@@ -3048,6 +3014,24 @@
     },
     {
       "at": "2026-12-20T04:53:44Z",
+      "stars": 0
+    }
+  ],
+  "hyperdrive-build/offlinetabtools-mcp": [
+    {
+      "at": "2026-12-21T05:30:11Z",
+      "stars": 0
+    }
+  ],
+  "hyperdrive-build/radar-mcp": [
+    {
+      "at": "2026-12-21T05:30:11Z",
+      "stars": 0
+    }
+  ],
+  "hyperdrive-build/situation-mcp": [
+    {
+      "at": "2026-12-21T05:30:11Z",
       "stars": 0
     }
   ],
@@ -3159,6 +3143,12 @@
       "stars": 0
     }
   ],
+  "john5788/dealscope": [
+    {
+      "at": "2026-12-21T05:30:11Z",
+      "stars": 0
+    }
+  ],
   "johnjezl/Embedded-Lab-Control": [
     {
       "at": "2026-12-08T18:14:50Z",
@@ -3234,12 +3224,6 @@
   "kitze/laravel-go-mcp-oauth": [
     {
       "at": "2026-12-06T07:25:30Z",
-      "stars": 0
-    }
-  ],
-  "kleinhansda/ha-mcp-addons": [
-    {
-      "at": "2026-11-20T00:19:29Z",
       "stars": 0
     }
   ],
@@ -3339,6 +3323,10 @@
     {
       "at": "2026-12-19T16:58:59Z",
       "stars": 163344
+    },
+    {
+      "at": "2026-12-21T05:30:11Z",
+      "stars": 163429
     }
   ],
   "lduchosal/kenboard": [
@@ -3386,6 +3374,10 @@
   "liusc45/hexstrike-ai-rs": [
     {
       "at": "2026-11-30T06:20:00Z",
+      "stars": 0
+    },
+    {
+      "at": "2026-12-21T05:30:11Z",
       "stars": 0
     }
   ],
@@ -3462,6 +3454,10 @@
   "madfam-org/enclii": [
     {
       "at": "2026-12-17T05:45:46Z",
+      "stars": 5
+    },
+    {
+      "at": "2026-12-21T05:30:11Z",
       "stars": 5
     }
   ],
@@ -4211,6 +4207,10 @@
     {
       "at": "2026-12-20T04:53:44Z",
       "stars": 1
+    },
+    {
+      "at": "2026-12-21T05:30:11Z",
+      "stars": 1
     }
   ],
   "rakibuilds/rakibuilds.github.io": [
@@ -4693,10 +4693,6 @@
   ],
   "tangency-labs/solidcraft": [
     {
-      "at": "2026-11-20T00:19:29Z",
-      "stars": 17292
-    },
-    {
       "at": "2026-11-21T05:43:43Z",
       "stars": 17491
     },
@@ -5000,6 +4996,10 @@
     },
     {
       "at": "2026-12-20T12:05:34Z",
+      "stars": 26
+    },
+    {
+      "at": "2026-12-21T05:30:11Z",
       "stars": 26
     }
   ],
