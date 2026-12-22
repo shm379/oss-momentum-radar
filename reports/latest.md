@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-22 13:55
+Updated UTC: 2026-12-22 23:00
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [ClickHouse/loom](https://github.com/ClickHouse/loom) | self hosted agent | 2026-12-22 | 320 | v1.4.2 | 2026-12-03 | 100+ | 100+ | 100+ | 373 | not yet measurable | 43 | not yet measurable | Apache-2.0 |
-| [future-agi/future-agi](https://github.com/future-agi/future-agi) | self hosted agent | 2026-12-22 | 544 | v1.68.0 | 2026-12-16 | 0 | 41 | 100+ | 3799 | 112 | not yet measurable | not yet measurable | Apache-2.0 |
-| [gotempsh/temps](https://github.com/gotempsh/temps) | self hosted deployment | 2026-12-22 | 75 | v0.1.0-nightly.20261222.4607f8b9a | 2026-12-22 | 8 | 74 | 100+ | 1183 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-22 | 1 | none | — | 100+ | 100+ | 100+ | 118 | 0 | not yet measurable | 21 | MIT |
-| [moheddine-belhaj/myCloud](https://github.com/moheddine-belhaj/myCloud) | self hosted paas | 2026-12-22 | 0 | none | — | 26 | 59 | 100+ | 2 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [dabaicai001/flowra](https://github.com/dabaicai001/flowra) | rust web data | 2026-12-22 | 0 | none | — | 56 | 64 | 64 | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [robloxbot012-wq/JStack](https://github.com/robloxbot012-wq/JStack) | mcp server, server monitoring | 2026-12-22 | 5 | none | — | 12 | 58 | 74 | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [mia-cx/topdesk-mcp](https://github.com/mia-cx/topdesk-mcp) | mcp server | 2026-12-22 | 3 | none | — | 34 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [Pnex/pnex-rs](https://github.com/Pnex/pnex-rs) | rust web data | 2026-12-22 | 0 | v0.4.0-beta.1 | 2026-12-18 | 62 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [reeve-iot/reeve](https://github.com/reeve-iot/reeve) | self hosted deployment | 2026-12-22 | 10 | v1.6.0-alpha.5 | 2026-12-21 | 70 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-12-22 | 7319 | v0.69.0-nightly.20261222.236.1 | 2026-12-22 | 100+ | 100+ | 100+ | 22590 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [MikkoParkkola/nab](https://github.com/MikkoParkkola/nab) | mcp server | 2026-12-22 | 8 | v0.14.0 | 2026-12-09 | 28 | 100+ | 100+ | 20 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [vibase-ai/crm](https://github.com/vibase-ai/crm) | open source CRM | 2026-12-22 | 114 | v0.10.0 | 2026-12-21 | 11 | 100+ | 100+ | 17 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2026-12-22 | 838 | monochromatic-git-policy-cli-v0.6.1-alpha.135 | 2026-12-22 | 100+ | 100+ | 100+ | 7 | not yet measurable | not yet measurable | 0 | LGPL-3.0 |
+| [cairn-workspace/cairn](https://github.com/cairn-workspace/cairn) | self hosted agent | 2026-12-22 | 96 | desktop-preview | 2026-12-22 | 100+ | 100+ | 100+ | 7 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [bnjmnsmith6/guppi](https://github.com/bnjmnsmith6/guppi) | agent coordination | 2026-12-22 | 8 | none | — | 32 | 49 | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [MikeMilenk/Jellyfin-Deployment](https://github.com/MikeMilenk/Jellyfin-Deployment) | self hosted deployment | 2026-12-22 | 0 | none | — | 24 | 53 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [bO-05/nextaction-openclaw](https://github.com/bO-05/nextaction-openclaw) | open source CRM | 2026-12-22 | 0 | none | — | 87 | 100+ | 100+ | 0 | 0 | not yet measurable | not yet measurable | MIT |
+| [olaservo/forge-mcp-server](https://github.com/olaservo/forge-mcp-server) | mcp server | 2026-12-22 | 5 | v0.7.0-rc.9 | 2026-12-22 | 16 | 27 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [mikomiel/agent-chat](https://github.com/mikomiel/agent-chat) | self hosted agent, agent coordination | 2026-12-22 | 37 | v0.10.0 | 2026-12-22 | 20 | 22 | 76 | 0 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
