@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-22 23:00
+Updated UTC: 2026-12-23 05:55
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-12-22 | 7319 | v0.69.0-nightly.20261222.236.1 | 2026-12-22 | 100+ | 100+ | 100+ | 22590 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [MikkoParkkola/nab](https://github.com/MikkoParkkola/nab) | mcp server | 2026-12-22 | 8 | v0.14.0 | 2026-12-09 | 28 | 100+ | 100+ | 20 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [vibase-ai/crm](https://github.com/vibase-ai/crm) | open source CRM | 2026-12-22 | 114 | v0.10.0 | 2026-12-21 | 11 | 100+ | 100+ | 17 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2026-12-22 | 838 | monochromatic-git-policy-cli-v0.6.1-alpha.135 | 2026-12-22 | 100+ | 100+ | 100+ | 7 | not yet measurable | not yet measurable | 0 | LGPL-3.0 |
-| [cairn-workspace/cairn](https://github.com/cairn-workspace/cairn) | self hosted agent | 2026-12-22 | 96 | desktop-preview | 2026-12-22 | 100+ | 100+ | 100+ | 7 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [bnjmnsmith6/guppi](https://github.com/bnjmnsmith6/guppi) | agent coordination | 2026-12-22 | 8 | none | — | 32 | 49 | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [MikeMilenk/Jellyfin-Deployment](https://github.com/MikeMilenk/Jellyfin-Deployment) | self hosted deployment | 2026-12-22 | 0 | none | — | 24 | 53 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [bO-05/nextaction-openclaw](https://github.com/bO-05/nextaction-openclaw) | open source CRM | 2026-12-22 | 0 | none | — | 87 | 100+ | 100+ | 0 | 0 | not yet measurable | not yet measurable | MIT |
-| [olaservo/forge-mcp-server](https://github.com/olaservo/forge-mcp-server) | mcp server | 2026-12-22 | 5 | v0.7.0-rc.9 | 2026-12-22 | 16 | 27 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [mikomiel/agent-chat](https://github.com/mikomiel/agent-chat) | self hosted agent, agent coordination | 2026-12-22 | 37 | v0.10.0 | 2026-12-22 | 20 | 22 | 76 | 0 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
+| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-23 | 1 | none | — | 100+ | 100+ | 100+ | 119 | not yet measurable | 5 | 20 | MIT |
+| [wieslawsoltes/FerroUI](https://github.com/wieslawsoltes/FerroUI) | rust web data | 2026-12-23 | 48 | pdfium-7533-ferroui1 | 2026-12-04 | 66 | 100+ | 100+ | 386 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [vedranius/web-browser-RDM-public](https://github.com/vedranius/web-browser-RDM-public) | self hosted deployment | 2026-12-23 | 8 | v14.52.0 | 2026-12-23 | 83 | 100+ | 100+ | 6 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
+| [Birtkak/TechnoApe](https://github.com/Birtkak/TechnoApe) | rust automation | 2026-12-23 | 5 | none | — | 100+ | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [Akamoha/goodreads-mcp](https://github.com/Akamoha/goodreads-mcp) | mcp server | 2026-12-23 | 1 | none | — | 9 | 32 | 32 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [jongstra/pion](https://github.com/jongstra/pion) | self hosted agent | 2026-12-23 | 0 | v0.5.1 | 2026-12-22 | 34 | 82 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [Jay2645/dispatch-r](https://github.com/Jay2645/dispatch-r) | rust automation | 2026-12-23 | 4 | none | — | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [kaizentrick/essoria-connect](https://github.com/kaizentrick/essoria-connect) | self hosted agent | 2026-12-23 | 1 | v0.2.1-beta.1 | 2026-10-31 | 4 | 23 | 54 | 0 | not yet measurable | not yet measurable | not yet measurable | GPL-3.0 |
+| [mxr612/blog-studio](https://github.com/mxr612/blog-studio) | self hosted agent | 2026-12-23 | 0 | v3.2.1 | 2026-12-19 | 3 | 17 | 97 | 1 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
+| [JhinxDev/kairos](https://github.com/JhinxDev/kairos) | mcp server | 2026-12-23 | 0 | v0.6.1 | 2026-12-23 | 14 | 17 | 17 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
