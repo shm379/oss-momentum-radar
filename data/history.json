@@ -397,6 +397,10 @@
     {
       "at": "2026-12-04T01:02:23Z",
       "stars": 418
+    },
+    {
+      "at": "2026-12-24T13:45:51Z",
+      "stars": 436
     }
   ],
   "Crosery/herdr-pocket": [
@@ -617,6 +621,12 @@
     {
       "at": "2026-12-07T07:59:44Z",
       "stars": 0
+    }
+  ],
+  "Healthcare-AI-Guy/openpipe-health-data-pipeline": [
+    {
+      "at": "2026-12-24T13:45:51Z",
+      "stars": 85
     }
   ],
   "HelpCode-ai/anythingmcp": [
@@ -1159,6 +1169,10 @@
     {
       "at": "2026-11-24T16:59:14Z",
       "stars": 170
+    },
+    {
+      "at": "2026-12-24T13:45:51Z",
+      "stars": 862
     }
   ],
   "SantosRojas/mcp-pdf-server": [
@@ -1859,6 +1873,10 @@
     {
       "at": "2026-12-22T23:00:10Z",
       "stars": 7
+    },
+    {
+      "at": "2026-12-24T13:45:51Z",
+      "stars": 7
     }
   ],
   "camerondwills/lazyads-mcp": [
@@ -2393,6 +2411,10 @@
     {
       "at": "2026-12-04T01:02:23Z",
       "stars": 0
+    },
+    {
+      "at": "2026-12-24T13:45:51Z",
+      "stars": 0
     }
   ],
   "flireo-bv-org/voicedock-skills": [
@@ -2595,6 +2617,10 @@
     {
       "at": "2026-12-05T00:55:00Z",
       "stars": 1
+    },
+    {
+      "at": "2026-12-24T13:45:51Z",
+      "stars": 2
     }
   ],
   "guilherme-vasques-ltda/mexerica-power": [
@@ -3283,6 +3309,10 @@
     {
       "at": "2026-12-24T05:58:06Z",
       "stars": 163615
+    },
+    {
+      "at": "2026-12-24T13:45:51Z",
+      "stars": 163649
     }
   ],
   "lefthookhq/artifactkit": [
@@ -3399,6 +3429,10 @@
     {
       "at": "2026-12-21T15:04:03Z",
       "stars": 10
+    },
+    {
+      "at": "2026-12-24T13:45:51Z",
+      "stars": 11
     }
   ],
   "luizbim/milliarium": [
@@ -3457,6 +3491,12 @@
     {
       "at": "2026-12-15T10:02:04Z",
       "stars": 0
+    }
+  ],
+  "mananbharti/Motus": [
+    {
+      "at": "2026-12-24T13:45:51Z",
+      "stars": 1
     }
   ],
   "manaty/ameesh": [
@@ -3671,6 +3711,12 @@
       "stars": 2
     }
   ],
+  "mohsenmazaheri/store-mcp-server": [
+    {
+      "at": "2026-12-24T13:45:51Z",
+      "stars": 0
+    }
+  ],
   "moid4607/AWS-Infrastructure-Automation-using-Boto3": [
     {
       "at": "2026-12-20T21:32:04Z",
@@ -3706,6 +3752,12 @@
   "mr-szgz/StashRemote": [
     {
       "at": "2026-12-18T05:14:25Z",
+      "stars": 0
+    }
+  ],
+  "mrsufgi/mindmaze": [
+    {
+      "at": "2026-12-24T13:45:51Z",
       "stars": 0
     }
   ],
@@ -4449,6 +4501,12 @@
       "stars": 1
     }
   ],
+  "sixtec/monitor": [
+    {
+      "at": "2026-12-24T13:45:51Z",
+      "stars": 0
+    }
+  ],
   "sm26449/webterm": [
     {
       "at": "2026-12-20T21:32:04Z",
@@ -4703,6 +4761,10 @@
     {
       "at": "2026-12-22T23:00:10Z",
       "stars": 22590
+    },
+    {
+      "at": "2026-12-24T13:45:51Z",
+      "stars": 22827
     }
   ],
   "tanthanhkid/trinity": [
@@ -4810,6 +4872,10 @@
     },
     {
       "at": "2026-12-24T05:58:06Z",
+      "stars": 1
+    },
+    {
+      "at": "2026-12-24T13:45:51Z",
       "stars": 1
     }
   ],
@@ -5155,6 +5221,12 @@
     {
       "at": "2026-12-08T18:14:50Z",
       "stars": 4
+    }
+  ],
+  "zekielkatmis/mcp-read-webpage": [
+    {
+      "at": "2026-12-24T13:45:51Z",
+      "stars": 0
     }
   ],
   "zixwei/Octopus": [
