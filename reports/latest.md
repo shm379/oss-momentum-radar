@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-24 13:45
+Updated UTC: 2026-12-24 22:49
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [langgenius/dify](https://github.com/langgenius/dify) | self hosted deployment | 2026-12-24 | 1724 | 1.21.0 | 2026-12-11 | 100+ | 100+ | 100+ | 163649 | 61 | not yet measurable | 1867 | NOASSERTION |
-| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-12-24 | 7900 | v0.70.0-nightly.20261224.240.1 | 2026-12-24 | 100+ | 100+ | 100+ | 22827 | not yet measurable | not yet measurable | 4880 | Apache-2.0 |
-| [Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers) | mcp server | 2026-12-24 | 296 | none | — | 95 | 100+ | 100+ | 862 | not yet measurable | not yet measurable | not yet measurable | CC0-1.0 |
-| [Cotal-AI/Cotal](https://github.com/Cotal-AI/Cotal) | agent coordination | 2026-12-24 | 461 | v0.225.0 | 2026-12-24 | 97 | 100+ | 100+ | 436 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [Healthcare-AI-Guy/openpipe-health-data-pipeline](https://github.com/Healthcare-AI-Guy/openpipe-health-data-pipeline) | mcp server | 2026-12-24 | 0 | none | — | 13 | 55 | 56 | 85 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [luckyzifan/futureox-design-editor](https://github.com/luckyzifan/futureox-design-editor) | rust automation | 2026-12-24 | 239 | v0.0.0.1 | 2026-11-12 | 100+ | 100+ | 100+ | 11 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [cairn-workspace/cairn](https://github.com/cairn-workspace/cairn) | self hosted agent | 2026-12-24 | 111 | nsh-canary | 2026-12-23 | 100+ | 100+ | 100+ | 7 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [growthmora/gtmworks](https://github.com/growthmora/gtmworks) | self hosted agent | 2026-12-24 | 43 | v0.4.0 | 2026-12-10 | 100+ | 100+ | 100+ | 2 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [triple6xseven/ReflexCore](https://github.com/triple6xseven/ReflexCore) | rust automation | 2026-12-24 | 24 | v0.7.1-beta.1-windows.1 | 2026-12-18 | 100+ | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [mananbharti/Motus](https://github.com/mananbharti/Motus) | mcp server | 2026-12-24 | 7 | v0.1.0a1 | 2026-12-23 | 49 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-12-24 | 8032 | v0.70.0-nightly.20261224.240.1 | 2026-12-24 | 100+ | 100+ | 100+ | 22857 | not yet measurable | not yet measurable | 4809 | Apache-2.0 |
+| [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | open source CRM | 2026-12-24 | 607 | v1.177.0 | 2026-12-24 | 100+ | 100+ | 100+ | 5815 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [ClickHouse/loom](https://github.com/ClickHouse/loom) | self hosted agent | 2026-12-24 | 345 | v1.4.2 | 2026-12-03 | 100+ | 100+ | 100+ | 397 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [gacherubini/revy-agents](https://github.com/gacherubini/revy-agents) | self hosted agent | 2026-12-24 | 1 | none | — | 100+ | 100+ | 100+ | 3 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [skigsy/Keebzy](https://github.com/skigsy/Keebzy) | mcp server | 2026-12-24 | 0 | v0.5.11 | 2026-12-24 | 3 | 33 | 33 | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [celiaelazamey-arch/celasay](https://github.com/celiaelazamey-arch/celasay) | self hosted deployment | 2026-12-24 | 14 | v0.1.1 | 2026-12-13 | 10 | 84 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
+| [axis-digital/DeskcommCRM](https://github.com/axis-digital/DeskcommCRM) | self hosted agent, open source CRM | 2026-12-24 | 12 | none | — | 3 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [mochapulse/nexus-API](https://github.com/mochapulse/nexus-API) | server monitoring | 2026-12-24 | 1 | v0.0.2 | 2026-12-18 | 1 | 17 | 23 | 0 | not yet measurable | 0 | not yet measurable | unverified |
+| [surfskyio/surfsky-mcp](https://github.com/surfskyio/surfsky-mcp) | mcp server | 2026-12-24 | 0 | none | — | 5 | 7 | 24 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [raultov/cdp-lite](https://github.com/raultov/cdp-lite) | rust automation | 2026-12-24 | 1 | v0.3.3 | 2026-12-04 | 3 | 3 | 5 | 2 | not yet measurable | not yet measurable | not yet measurable | MIT |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
