@@ -273,6 +273,12 @@
       "stars": 2
     }
   ],
+  "Basiliskin/agentic-data-ops": [
+    {
+      "at": "2026-12-25T05:54:32Z",
+      "stars": 0
+    }
+  ],
   "BeenamoniAjay/linux-server-administration-infrastructure-automation": [
     {
       "at": "2026-12-01T01:07:53Z",
@@ -457,12 +463,6 @@
       "stars": 165
     }
   ],
-  "Dicklesworthstone/mcp_agent_mail_rust": [
-    {
-      "at": "2026-11-24T03:49:38Z",
-      "stars": 282
-    }
-  ],
   "DietKyle956/Curved": [
     {
       "at": "2026-11-24T16:59:14Z",
@@ -567,6 +567,12 @@
       "stars": 0
     }
   ],
+  "FurkanGozukara/Software-Engineering-Full-Lecture-2026-2027-Fall": [
+    {
+      "at": "2026-12-25T05:54:32Z",
+      "stars": 3
+    }
+  ],
   "GOODBOY008/r-shell": [
     {
       "at": "2026-12-18T12:37:28Z",
@@ -589,12 +595,6 @@
     {
       "at": "2026-12-18T12:37:28Z",
       "stars": 8
-    }
-  ],
-  "Govcraft/beankeeper": [
-    {
-      "at": "2026-11-24T03:49:38Z",
-      "stars": 13
     }
   ],
   "GroundedCoreAI/nexusdesk": [
@@ -865,12 +865,6 @@
       "stars": 0
     }
   ],
-  "MarcoFekry/RoboMate-CloudAutomation": [
-    {
-      "at": "2026-11-24T03:49:38Z",
-      "stars": 27
-    }
-  ],
   "MarwanDevSpace/mcp-word-ar": [
     {
       "at": "2026-12-23T05:55:08Z",
@@ -1070,6 +1064,12 @@
     },
     {
       "at": "2026-12-22T13:55:01Z",
+      "stars": 0
+    }
+  ],
+  "Prash-hash/Terraform-AWS-Automation": [
+    {
+      "at": "2026-12-25T05:54:32Z",
       "stars": 0
     }
   ],
@@ -1275,6 +1275,12 @@
       "stars": 0
     }
   ],
+  "TekesApps/computeruse2": [
+    {
+      "at": "2026-12-25T05:54:32Z",
+      "stars": 0
+    }
+  ],
   "The-Hades-Organization/Hephaestus": [
     {
       "at": "2026-11-28T23:23:16Z",
@@ -1343,6 +1349,16 @@
     {
       "at": "2026-12-24T05:58:06Z",
       "stars": 0
+    },
+    {
+      "at": "2026-12-25T05:54:32Z",
+      "stars": 0
+    }
+  ],
+  "Wincha/mudio": [
+    {
+      "at": "2026-12-25T05:54:32Z",
+      "stars": 1
     }
   ],
   "Wolfe-Jam/mcp-better": [
@@ -1465,12 +1481,6 @@
     {
       "at": "2026-12-17T00:00:05Z",
       "stars": 2348
-    }
-  ],
-  "agentscope-ai/AgentTeams": [
-    {
-      "at": "2026-11-24T03:49:38Z",
-      "stars": 6124
     }
   ],
   "agentux-os/agentux-command": [
@@ -1865,6 +1875,12 @@
       "stars": 0
     }
   ],
+  "cantainer/cans": [
+    {
+      "at": "2026-12-25T05:54:32Z",
+      "stars": 2
+    }
+  ],
   "cbetz/last-ehr": [
     {
       "at": "2026-11-26T01:35:52Z",
@@ -2137,12 +2153,6 @@
       "stars": 0
     }
   ],
-  "dollarkillerx/Washi": [
-    {
-      "at": "2026-11-24T03:49:38Z",
-      "stars": 0
-    }
-  ],
   "dooven-prime/aigc-lite": [
     {
       "at": "2026-12-04T01:02:23Z",
@@ -2375,6 +2385,12 @@
       "stars": 0
     }
   ],
+  "ferdousbhai/wsb-analyst-mcp": [
+    {
+      "at": "2026-12-25T05:54:32Z",
+      "stars": 32
+    }
+  ],
   "fieldgridapi/fieldgrid-mcp": [
     {
       "at": "2026-12-20T21:32:04Z",
@@ -2431,6 +2447,12 @@
     {
       "at": "2026-12-09T03:45:46Z",
       "stars": 0
+    }
+  ],
+  "fournarin/ctx-burn": [
+    {
+      "at": "2026-12-25T05:54:32Z",
+      "stars": 5
     }
   ],
   "frederik-bugglin/npo-crm": [
@@ -2563,12 +2585,6 @@
       "stars": 162
     }
   ],
-  "goldmarklabs/crispparse-mcp": [
-    {
-      "at": "2026-11-24T03:49:38Z",
-      "stars": 0
-    }
-  ],
   "gotempsh/temps": [
     {
       "at": "2026-12-22T13:55:01Z",
@@ -2665,6 +2681,12 @@
       "stars": 0
     }
   ],
+  "holland97/Linux-Ops-Server": [
+    {
+      "at": "2026-12-25T05:54:32Z",
+      "stars": 1
+    }
+  ],
   "hospinteltech/tukonta-mcp": [
     {
       "at": "2026-12-13T13:20:56Z",
@@ -2678,10 +2700,6 @@
     }
   ],
   "hproxy-com/free-proxy-list": [
-    {
-      "at": "2026-11-24T03:49:38Z",
-      "stars": 102
-    },
     {
       "at": "2026-11-25T16:49:46Z",
       "stars": 103
@@ -2857,6 +2875,10 @@
     {
       "at": "2026-12-24T05:58:06Z",
       "stars": 118
+    },
+    {
+      "at": "2026-12-25T05:54:32Z",
+      "stars": 118
     }
   ],
   "hugoferreira/airc": [
@@ -2869,12 +2891,6 @@
     {
       "at": "2026-12-21T15:04:03Z",
       "stars": 2
-    }
-  ],
-  "hummbl-io/oss": [
-    {
-      "at": "2026-11-24T03:49:38Z",
-      "stars": 1
     }
   ],
   "huybndc/prompting-ui-mcp": [
@@ -3077,6 +3093,12 @@
       "stars": 0
     }
   ],
+  "jonasermert/SoftwareFactory": [
+    {
+      "at": "2026-12-25T05:54:32Z",
+      "stars": 1
+    }
+  ],
   "jongstra/pion": [
     {
       "at": "2026-12-23T05:55:08Z",
@@ -3153,12 +3175,6 @@
     {
       "at": "2026-12-20T17:16:54Z",
       "stars": 737
-    }
-  ],
-  "khikmadari/tfael-omni-oss": [
-    {
-      "at": "2026-11-24T03:49:38Z",
-      "stars": 0
     }
   ],
   "kiff/planque": [
@@ -3244,10 +3260,6 @@
     }
   ],
   "langgenius/dify": [
-    {
-      "at": "2026-11-24T03:49:38Z",
-      "stars": 161782
-    },
     {
       "at": "2026-12-02T21:29:59Z",
       "stars": 162304
@@ -3402,6 +3414,10 @@
     },
     {
       "at": "2026-12-24T13:45:51Z",
+      "stars": 11
+    },
+    {
+      "at": "2026-12-25T05:54:32Z",
       "stars": 11
     }
   ],
@@ -3759,10 +3775,6 @@
   ],
   "multica-ai/multica": [
     {
-      "at": "2026-11-24T03:49:38Z",
-      "stars": 57587
-    },
-    {
       "at": "2026-11-30T06:20:00Z",
       "stars": 58423
     },
@@ -3814,12 +3826,6 @@
   "nalian1984/saas-security-quickcheck": [
     {
       "at": "2026-12-24T05:58:06Z",
-      "stars": 0
-    }
-  ],
-  "naoanao/safe-agent-mcp": [
-    {
-      "at": "2026-11-24T03:49:38Z",
       "stars": 0
     }
   ],
@@ -4045,12 +4051,6 @@
       "stars": 3
     }
   ],
-  "pikachu5555/aie-mcp-glossary-server": [
-    {
-      "at": "2026-11-24T03:49:38Z",
-      "stars": 0
-    }
-  ],
   "plumaden/plumaden-mcp": [
     {
       "at": "2026-12-06T00:00:05Z",
@@ -4198,6 +4198,10 @@
     },
     {
       "at": "2026-12-24T05:58:06Z",
+      "stars": 1
+    },
+    {
+      "at": "2026-12-25T05:54:32Z",
       "stars": 1
     }
   ],
@@ -4567,6 +4571,12 @@
       "stars": 0
     }
   ],
+  "srinathpasupathi/catalyst-agent-memory": [
+    {
+      "at": "2026-12-25T05:54:32Z",
+      "stars": 0
+    }
+  ],
   "stellarzerolab/Neurochain-DSL-Stellar": [
     {
       "at": "2026-12-19T21:13:18Z",
@@ -4674,10 +4684,6 @@
     }
   ],
   "tangency-labs/solidcraft": [
-    {
-      "at": "2026-11-24T03:49:38Z",
-      "stars": 17947
-    },
     {
       "at": "2026-11-24T16:59:14Z",
       "stars": 18048
@@ -5149,12 +5155,6 @@
     {
       "at": "2026-12-17T00:00:05Z",
       "stars": 0
-    }
-  ],
-  "yhuan416/serial-hub-mcp": [
-    {
-      "at": "2026-11-24T03:49:38Z",
-      "stars": 1
     }
   ],
   "ysntrkc/reprise": [
