@@ -245,6 +245,10 @@
     {
       "at": "2026-12-24T05:58:06Z",
       "stars": 8
+    },
+    {
+      "at": "2026-12-25T13:39:23Z",
+      "stars": 8
     }
   ],
   "Ascaronus/RAG": [
@@ -377,6 +381,12 @@
       "stars": 0
     }
   ],
+  "Contextator/Contextator": [
+    {
+      "at": "2026-12-25T13:39:23Z",
+      "stars": 6
+    }
+  ],
   "CopilotKit/OpenBot": [
     {
       "at": "2026-12-05T15:33:16Z",
@@ -443,6 +453,10 @@
     {
       "at": "2026-12-22T00:29:07Z",
       "stars": 3
+    },
+    {
+      "at": "2026-12-25T13:39:23Z",
+      "stars": 4
     }
   ],
   "DanialSaebi/VanessaVPNPanel": [
@@ -627,6 +641,12 @@
       "stars": 864
     }
   ],
+  "HerAgent-Labs/heragent": [
+    {
+      "at": "2026-12-25T13:39:23Z",
+      "stars": 0
+    }
+  ],
   "Hylanderry/Hunter-api": [
     {
       "at": "2026-12-20T21:32:04Z",
@@ -718,6 +738,12 @@
   "Jennifer249/videogrid-ai-mcp": [
     {
       "at": "2026-12-10T14:24:33Z",
+      "stars": 0
+    }
+  ],
+  "JeonghunLee/MCP-based-Linux-Development-Server": [
+    {
+      "at": "2026-12-25T13:39:23Z",
       "stars": 0
     }
   ],
@@ -1165,6 +1191,10 @@
     {
       "at": "2026-12-24T13:45:51Z",
       "stars": 862
+    },
+    {
+      "at": "2026-12-25T13:39:23Z",
+      "stars": 901
     }
   ],
   "SantosRojas/mcp-pdf-server": [
@@ -2347,12 +2377,22 @@
     {
       "at": "2026-12-23T13:40:17Z",
       "stars": 1
+    },
+    {
+      "at": "2026-12-25T13:39:23Z",
+      "stars": 1
     }
   ],
   "ethpandaops/xatu": [
     {
       "at": "2026-12-05T00:55:00Z",
       "stars": 101
+    }
+  ],
+  "evoelsewhere/keelgate": [
+    {
+      "at": "2026-12-25T13:39:23Z",
+      "stars": 1
     }
   ],
   "ezchx/indieml-ves": [
@@ -3555,6 +3595,10 @@
     {
       "at": "2026-12-13T13:20:56Z",
       "stars": 1
+    },
+    {
+      "at": "2026-12-25T13:39:23Z",
+      "stars": 1
     }
   ],
   "mehrdadmb2/dual-ping-monitor": [
@@ -3921,6 +3965,10 @@
     {
       "at": "2026-11-29T05:43:57Z",
       "stars": 10
+    },
+    {
+      "at": "2026-12-25T13:39:23Z",
+      "stars": 14
     }
   ],
   "oblien/openship": [
@@ -4153,6 +4201,12 @@
       "stars": 0
     }
   ],
+  "rahee554/FluxBrowser": [
+    {
+      "at": "2026-12-25T13:39:23Z",
+      "stars": 0
+    }
+  ],
   "rainbow2009/devops-sre-platform": [
     {
       "at": "2026-11-28T15:05:00Z",
@@ -4283,6 +4337,12 @@
     {
       "at": "2026-12-22T13:55:01Z",
       "stars": 0
+    }
+  ],
+  "robustusforeal/qalaa": [
+    {
+      "at": "2026-12-25T13:39:23Z",
+      "stars": 2
     }
   ],
   "rodion981/ha-netbird": [
@@ -4631,6 +4691,12 @@
       "stars": 4
     }
   ],
+  "surendranb/podcast-recommendations": [
+    {
+      "at": "2026-12-25T13:39:23Z",
+      "stars": 0
+    }
+  ],
   "surfskyio/surfsky-mcp": [
     {
       "at": "2026-12-24T22:49:15Z",
@@ -4839,6 +4905,12 @@
     {
       "at": "2026-12-16T05:54:38Z",
       "stars": 1
+    }
+  ],
+  "tidegap/tidegap": [
+    {
+      "at": "2026-12-25T13:39:23Z",
+      "stars": 3
     }
   ],
   "tinyguardgit/relaycade-mcp": [
@@ -5064,6 +5136,12 @@
   "vobiz-ai/Vobiz-LangChain-Agent": [
     {
       "at": "2026-12-16T05:54:38Z",
+      "stars": 0
+    }
+  ],
+  "vogler75/monster-db": [
+    {
+      "at": "2026-12-25T13:39:23Z",
       "stars": 0
     }
   ],
