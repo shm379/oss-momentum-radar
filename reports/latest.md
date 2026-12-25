@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-25 13:39
+Updated UTC: 2026-12-25 22:49
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers) | mcp server | 2026-12-25 | 309 | none | — | 43 | 100+ | 100+ | 901 | not yet measurable | not yet measurable | 731 | CC0-1.0 |
-| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2026-12-25 | 877 | monochromatic-chromapm-v0.3.0-alpha.15 | 2026-12-25 | 100+ | 100+ | 100+ | 8 | 0 | 1 | not yet measurable | LGPL-3.0 |
-| [objectstack-ai/hotcrm](https://github.com/objectstack-ai/hotcrm) | open source CRM | 2026-12-25 | 79 | v7.1.0 | 2026-12-03 | 13 | 39 | 100+ | 14 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [DOS/Ludy](https://github.com/DOS/Ludy) | open source CRM | 2026-12-25 | 670 | v0.3.99 | 2026-12-25 | 100+ | 100+ | 100+ | 4 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
-| [tidegap/tidegap](https://github.com/tidegap/tidegap) | mcp server | 2026-12-25 | 5 | v0.35.0 | 2026-12-25 | 54 | 100+ | 100+ | 3 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [robustusforeal/qalaa](https://github.com/robustusforeal/qalaa) | self hosted paas, server monitoring, self hosted deployment | 2026-12-25 | 39 | v0.1.0-alpha.1 | 2026-12-13 | 65 | 65 | 100+ | 2 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
-| [megamen32/agent-herder](https://github.com/megamen32/agent-herder) | server monitoring | 2026-12-25 | 11 | v0.3.0-rc.1 | 2026-12-24 | 100+ | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [evoelsewhere/keelgate](https://github.com/evoelsewhere/keelgate) | self hosted agent | 2026-12-25 | 36 | none | — | 96 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [JeonghunLee/MCP-based-Linux-Development-Server](https://github.com/JeonghunLee/MCP-based-Linux-Development-Server) | mcp server | 2026-12-25 | 0 | v0.6.0 | 2026-12-24 | 89 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [vogler75/monster-db](https://github.com/vogler75/monster-db) | rust web data | 2026-12-25 | 0 | none | — | 13 | 13 | 13 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-25 | 1 | none | — | 100+ | 100+ | 100+ | 119 | not yet measurable | 2 | 16 | MIT |
+| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-12-25 | 8614 | v0.72.1 | 2026-12-25 | 100+ | 100+ | 100+ | 22975 | 118 | not yet measurable | 4762 | Apache-2.0 |
+| [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | open source CRM | 2026-12-25 | 513 | 7.9.2 | 2026-12-22 | 73 | 100+ | 100+ | 1030 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [ClickHouse/loom](https://github.com/ClickHouse/loom) | self hosted agent | 2026-12-25 | 351 | v1.4.2 | 2026-12-03 | 100+ | 100+ | 100+ | 400 | 3 | not yet measurable | not yet measurable | Apache-2.0 |
+| [NordTempo/tempoDock](https://github.com/NordTempo/tempoDock) | self hosted deployment | 2026-12-25 | 14 | v0.85.0-nightly.20261225.9 | 2026-12-25 | 50 | 100+ | 100+ | 10 | not yet measurable | 0 | not yet measurable | AGPL-3.0 |
+| [gchen19/SilkRein](https://github.com/gchen19/SilkRein) | mcp server | 2026-12-25 | 206 | none | — | 100+ | 100+ | 100+ | 4 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [D2LE2/norix](https://github.com/D2LE2/norix) | self hosted paas | 2026-12-25 | 183 | v1.0.0-rc.1 | 2026-12-25 | 100+ | 100+ | 100+ | 2 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [arisylafeta/supabots](https://github.com/arisylafeta/supabots) | self hosted agent | 2026-12-25 | 12 | desktop-v1.1.0 | 2026-12-22 | 87 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [UnlikeOtherAI/Nessie](https://github.com/UnlikeOtherAI/Nessie) | self hosted agent | 2026-12-25 | 138 | desktop-macos-edge-0.1.2479 | 2026-12-03 | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
+| [founden-bot/frontierresearch-mcp](https://github.com/founden-bot/frontierresearch-mcp) | mcp server | 2026-12-25 | 0 | none | — | 8 | 17 | 17 | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.

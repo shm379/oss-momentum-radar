@@ -127,6 +127,12 @@
       "stars": 0
     }
   ],
+  "AndiHyseni/larch-and-lantern": [
+    {
+      "at": "2026-12-25T22:49:42Z",
+      "stars": 0
+    }
+  ],
   "AndryanZulfi/hermes-server-stack": [
     {
       "at": "2026-12-04T01:02:23Z",
@@ -349,6 +355,10 @@
     {
       "at": "2026-12-20T21:32:04Z",
       "stars": 1025
+    },
+    {
+      "at": "2026-12-25T22:49:42Z",
+      "stars": 1030
     }
   ],
   "Claudinho013/NetControl": [
@@ -373,6 +383,10 @@
     {
       "at": "2026-12-24T22:49:15Z",
       "stars": 397
+    },
+    {
+      "at": "2026-12-25T22:49:42Z",
+      "stars": 400
     }
   ],
   "ClickerMonkey/fnloom": [
@@ -394,10 +408,6 @@
     }
   ],
   "Cotal-AI/Cotal": [
-    {
-      "at": "2026-11-24T16:59:14Z",
-      "stars": 411
-    },
     {
       "at": "2026-11-25T01:55:30Z",
       "stars": 411
@@ -427,6 +437,12 @@
     {
       "at": "2026-11-30T06:20:00Z",
       "stars": 8
+    }
+  ],
+  "D2LE2/norix": [
+    {
+      "at": "2026-12-25T22:49:42Z",
+      "stars": 2
     }
   ],
   "DEEMERGE/mcp-conversation-fire-detector": [
@@ -475,12 +491,6 @@
     {
       "at": "2026-11-26T16:26:37Z",
       "stars": 165
-    }
-  ],
-  "DietKyle956/Curved": [
-    {
-      "at": "2026-11-24T16:59:14Z",
-      "stars": 0
     }
   ],
   "DjinnFoundry/djinnletter-skill": [
@@ -807,12 +817,6 @@
       "stars": 0
     }
   ],
-  "L337-org/send-to-influx": [
-    {
-      "at": "2026-11-24T16:59:14Z",
-      "stars": 2
-    }
-  ],
   "LIghtJUNction/bilibilive": [
     {
       "at": "2026-11-28T15:05:00Z",
@@ -865,12 +869,6 @@
     {
       "at": "2026-12-17T22:00:17Z",
       "stars": 0
-    }
-  ],
-  "LukeStackLab/db-semantic-mcp": [
-    {
-      "at": "2026-11-24T16:59:14Z",
-      "stars": 3
     }
   ],
   "LuxFerre86/chroniqo": [
@@ -957,6 +955,12 @@
       "stars": 107
     }
   ],
+  "MuhammadMohsinIbrahim/zirah-mcp": [
+    {
+      "at": "2026-12-25T22:49:42Z",
+      "stars": 2
+    }
+  ],
   "NTLx/ServerFS_MCP": [
     {
       "at": "2026-11-29T23:43:20Z",
@@ -1003,6 +1007,10 @@
     {
       "at": "2026-12-18T12:37:28Z",
       "stars": 10
+    },
+    {
+      "at": "2026-12-25T22:49:42Z",
+      "stars": 10
     }
   ],
   "ObeliaAbarca/gta-home-bakery": [
@@ -1043,12 +1051,6 @@
     {
       "at": "2026-12-15T10:02:04Z",
       "stars": 1
-    }
-  ],
-  "PandaQuQ/robroz": [
-    {
-      "at": "2026-11-24T16:59:14Z",
-      "stars": 0
     }
   ],
   "PaulTizzone/DropTrace": [
@@ -1185,10 +1187,6 @@
   ],
   "Sagargupta16/awesome-mcp-servers": [
     {
-      "at": "2026-11-24T16:59:14Z",
-      "stars": 170
-    },
-    {
       "at": "2026-12-24T13:45:51Z",
       "stars": 862
     },
@@ -1243,6 +1241,12 @@
     {
       "at": "2026-11-29T05:43:57Z",
       "stars": 1
+    }
+  ],
+  "SitpiRajendran/Vercio": [
+    {
+      "at": "2026-12-25T22:49:42Z",
+      "stars": 0
     }
   ],
   "Sloodmx/crowdsec-ui": [
@@ -1330,6 +1334,12 @@
   "TsukiNi22/xcluster": [
     {
       "at": "2026-12-05T00:55:00Z",
+      "stars": 0
+    }
+  ],
+  "UnlikeOtherAI/Nessie": [
+    {
+      "at": "2026-12-25T22:49:42Z",
       "stars": 0
     }
   ],
@@ -1599,10 +1609,6 @@
   ],
   "alphagov/govuk-helm-charts": [
     {
-      "at": "2026-11-24T16:59:14Z",
-      "stars": 24
-    },
-    {
       "at": "2026-11-26T01:35:52Z",
       "stars": 24
     },
@@ -1699,12 +1705,6 @@
       "stars": 2
     }
   ],
-  "antoinedc/MantaUI": [
-    {
-      "at": "2026-11-24T16:59:14Z",
-      "stars": 14
-    }
-  ],
   "anulum/synapse-channel": [
     {
       "at": "2026-12-15T10:02:04Z",
@@ -1739,6 +1739,12 @@
     {
       "at": "2026-12-22T23:00:10Z",
       "stars": 0
+    }
+  ],
+  "arisylafeta/supabots": [
+    {
+      "at": "2026-12-25T22:49:42Z",
+      "stars": 1
     }
   ],
   "arthurhoch/context-mcp": [
@@ -1899,12 +1905,6 @@
       "stars": 7
     }
   ],
-  "camerondwills/lazyads-mcp": [
-    {
-      "at": "2026-11-24T16:59:14Z",
-      "stars": 0
-    }
-  ],
   "cantainer/cans": [
     {
       "at": "2026-12-25T05:54:32Z",
@@ -1931,12 +1931,6 @@
     {
       "at": "2026-12-19T21:13:18Z",
       "stars": 0
-    }
-  ],
-  "cedricziel/hermes-app": [
-    {
-      "at": "2026-11-24T16:59:14Z",
-      "stars": 4
     }
   ],
   "celiaelazamey-arch/celasay": [
@@ -1985,12 +1979,6 @@
     {
       "at": "2026-12-05T15:33:16Z",
       "stars": 217
-    }
-  ],
-  "codeslp/btrain": [
-    {
-      "at": "2026-11-24T16:59:14Z",
-      "stars": 5
     }
   ],
   "contentmaster669-tech/usecue.online": [
@@ -2471,6 +2459,12 @@
       "stars": 0
     }
   ],
+  "founden-bot/frontierresearch-mcp": [
+    {
+      "at": "2026-12-25T22:49:42Z",
+      "stars": 0
+    }
+  ],
   "founden-bot/robot-training-jobs-open-data": [
     {
       "at": "2026-12-19T05:03:28Z",
@@ -2561,16 +2555,16 @@
       "stars": 0
     }
   ],
+  "gchen19/SilkRein": [
+    {
+      "at": "2026-12-25T22:49:42Z",
+      "stars": 4
+    }
+  ],
   "gdevic/mcp-ui": [
     {
       "at": "2026-12-17T22:00:17Z",
       "stars": 0
-    }
-  ],
-  "gdressino/scipq-mcp": [
-    {
-      "at": "2026-11-24T16:59:14Z",
-      "stars": 1
     }
   ],
   "genagent/gen_agent_server": [
@@ -2657,6 +2651,12 @@
     {
       "at": "2026-12-24T13:45:51Z",
       "stars": 2
+    }
+  ],
+  "guieDSM/Vaelis": [
+    {
+      "at": "2026-12-25T22:49:42Z",
+      "stars": 0
     }
   ],
   "guilherme-vasques-ltda/mexerica-power": [
@@ -2919,6 +2919,10 @@
     {
       "at": "2026-12-25T05:54:32Z",
       "stars": 118
+    },
+    {
+      "at": "2026-12-25T22:49:42Z",
+      "stars": 119
     }
   ],
   "hugoferreira/airc": [
@@ -3215,6 +3219,12 @@
     {
       "at": "2026-12-20T17:16:54Z",
       "stars": 737
+    }
+  ],
+  "khwd20060-beep/Cybersecurity-Incident-Management-System": [
+    {
+      "at": "2026-12-25T22:49:42Z",
+      "stars": 0
     }
   ],
   "kiff/planque": [
@@ -4315,12 +4325,6 @@
       "stars": 0
     }
   ],
-  "retyc/retyc-cli": [
-    {
-      "at": "2026-11-24T16:59:14Z",
-      "stars": 22
-    }
-  ],
   "rezmoss/Passback": [
     {
       "at": "2026-12-01T01:07:53Z",
@@ -4549,12 +4553,6 @@
       "stars": 1
     }
   ],
-  "simonbaron-it/HomeLab-AzureHybrid": [
-    {
-      "at": "2026-11-24T16:59:14Z",
-      "stars": 0
-    }
-  ],
   "sindef/servicer": [
     {
       "at": "2026-12-07T07:59:44Z",
@@ -4751,10 +4749,6 @@
   ],
   "tangency-labs/solidcraft": [
     {
-      "at": "2026-11-24T16:59:14Z",
-      "stars": 18048
-    },
-    {
       "at": "2026-11-25T01:55:30Z",
       "stars": 18105
     },
@@ -4849,6 +4843,10 @@
     {
       "at": "2026-12-24T22:49:15Z",
       "stars": 22857
+    },
+    {
+      "at": "2026-12-25T22:49:42Z",
+      "stars": 22975
     }
   ],
   "tanthanhkid/trinity": [
