@@ -255,6 +255,10 @@
     {
       "at": "2026-12-25T13:39:23Z",
       "stars": 8
+    },
+    {
+      "at": "2026-12-26T05:47:11Z",
+      "stars": 8
     }
   ],
   "Ascaronus/RAG": [
@@ -271,6 +275,10 @@
     {
       "at": "2026-12-10T14:24:33Z",
       "stars": 355
+    },
+    {
+      "at": "2026-12-26T05:47:11Z",
+      "stars": 355
     }
   ],
   "AvilaLabs/OpenATCA": [
@@ -281,6 +289,12 @@
     {
       "at": "2026-12-07T07:59:44Z",
       "stars": 2
+    }
+  ],
+  "BANANASJIM/homebrew-bitwig-agent": [
+    {
+      "at": "2026-12-26T05:47:11Z",
+      "stars": 0
     }
   ],
   "Basiliskin/agentic-data-ops": [
@@ -409,10 +423,6 @@
   ],
   "Cotal-AI/Cotal": [
     {
-      "at": "2026-11-25T01:55:30Z",
-      "stars": 411
-    },
-    {
       "at": "2026-11-27T01:29:55Z",
       "stars": 412
     },
@@ -449,12 +459,6 @@
     {
       "at": "2026-12-08T18:14:50Z",
       "stars": 0
-    }
-  ],
-  "DHURJATI-JS/deminic-agentic-ai": [
-    {
-      "at": "2026-11-25T01:55:30Z",
-      "stars": 1
     }
   ],
   "DOS/Ludy": [
@@ -793,6 +797,12 @@
       "stars": 0
     }
   ],
+  "KeithZhai/best-search-api-for-ai-apps": [
+    {
+      "at": "2026-12-26T05:47:11Z",
+      "stars": 0
+    }
+  ],
   "KiaroSama/Numera-Gen-MCP": [
     {
       "at": "2026-12-22T23:00:10Z",
@@ -970,6 +980,12 @@
   "NadellaGurunath/Easyshop-Ecommerce-app": [
     {
       "at": "2026-12-15T10:02:04Z",
+      "stars": 0
+    }
+  ],
+  "Nanle21/northstar-dispatch-aiconnect-mcp": [
+    {
+      "at": "2026-12-26T05:47:11Z",
       "stars": 0
     }
   ],
@@ -1455,6 +1471,12 @@
       "stars": 0
     }
   ],
+  "Zafer-Liu/Data-Analysis-Agent": [
+    {
+      "at": "2026-12-26T05:47:11Z",
+      "stars": 2691
+    }
+  ],
   "ZenoWangzy/zenoforge": [
     {
       "at": "2026-11-28T01:07:18Z",
@@ -1462,10 +1484,6 @@
     }
   ],
   "aaen-studios/loom": [
-    {
-      "at": "2026-11-25T01:55:30Z",
-      "stars": 1
-    },
     {
       "at": "2026-12-06T00:00:05Z",
       "stars": 3
@@ -1523,6 +1541,12 @@
       "stars": 2348
     }
   ],
+  "agentrq/agentrq": [
+    {
+      "at": "2026-12-26T05:47:11Z",
+      "stars": 1222
+    }
+  ],
   "agentux-os/agentux-command": [
     {
       "at": "2026-12-09T20:49:08Z",
@@ -1545,12 +1569,6 @@
     {
       "at": "2026-12-18T12:37:28Z",
       "stars": 72
-    }
-  ],
-  "aiti-ai/aiti-docs": [
-    {
-      "at": "2026-11-25T01:55:30Z",
-      "stars": 0
     }
   ],
   "ajyounguk/ema": [
@@ -1699,12 +1717,6 @@
       "stars": 0
     }
   ],
-  "anthod0/pontia": [
-    {
-      "at": "2026-11-25T01:55:30Z",
-      "stars": 2
-    }
-  ],
   "anulum/synapse-channel": [
     {
       "at": "2026-12-15T10:02:04Z",
@@ -1851,6 +1863,10 @@
     {
       "at": "2026-12-09T03:45:46Z",
       "stars": 0
+    },
+    {
+      "at": "2026-12-26T05:47:11Z",
+      "stars": 2
     }
   ],
   "benjamin-di/signin-window": [
@@ -1936,6 +1952,12 @@
   "celiaelazamey-arch/celasay": [
     {
       "at": "2026-12-24T22:49:15Z",
+      "stars": 0
+    }
+  ],
+  "cheese-work/re-multica": [
+    {
+      "at": "2026-12-26T05:47:11Z",
       "stars": 0
     }
   ],
@@ -2295,36 +2317,6 @@
       "stars": 0
     }
   ],
-  "eneko-codes/apple-screenshots-mcp": [
-    {
-      "at": "2026-11-25T01:55:30Z",
-      "stars": 0
-    }
-  ],
-  "eneko-codes/apple-shortcuts-mcp": [
-    {
-      "at": "2026-11-25T01:55:30Z",
-      "stars": 0
-    }
-  ],
-  "eneko-codes/apple-spotlight-mcp": [
-    {
-      "at": "2026-11-25T01:55:30Z",
-      "stars": 1
-    }
-  ],
-  "eneko-codes/apple-vision-mcp": [
-    {
-      "at": "2026-11-25T01:55:30Z",
-      "stars": 0
-    }
-  ],
-  "eneko-codes/apple-voicememos-mcp": [
-    {
-      "at": "2026-11-25T01:55:30Z",
-      "stars": 0
-    }
-  ],
   "eng-yasinsari/mcp-servers": [
     {
       "at": "2026-12-20T21:32:04Z",
@@ -2641,6 +2633,12 @@
     {
       "at": "2026-12-06T20:26:37Z",
       "stars": 2
+    }
+  ],
+  "gridness/safari-cli": [
+    {
+      "at": "2026-12-26T05:47:11Z",
+      "stars": 0
     }
   ],
   "growthmora/gtmworks": [
@@ -3101,12 +3099,6 @@
       "stars": 0
     }
   ],
-  "jasonsutter87/sketchcraft": [
-    {
-      "at": "2026-11-25T01:55:30Z",
-      "stars": 149
-    }
-  ],
   "jeffadickson/FPGALoader": [
     {
       "at": "2026-12-16T05:54:38Z",
@@ -3201,12 +3193,6 @@
     {
       "at": "2026-12-05T15:33:16Z",
       "stars": 27
-    }
-  ],
-  "kennysarnoski-jarvis/aris-sentinel": [
-    {
-      "at": "2026-11-25T01:55:30Z",
-      "stars": 3
     }
   ],
   "kenzysheriff-source/MA-IDS-Submission": [
@@ -3345,6 +3331,10 @@
     {
       "at": "2026-12-24T13:45:51Z",
       "stars": 163649
+    },
+    {
+      "at": "2026-12-26T05:47:11Z",
+      "stars": 163722
     }
   ],
   "lefthookhq/artifactkit": [
@@ -3757,6 +3747,12 @@
     {
       "at": "2026-11-27T16:11:36Z",
       "stars": 55
+    }
+  ],
+  "moduvoice/moduvoice-agent": [
+    {
+      "at": "2026-12-26T05:47:11Z",
+      "stars": 0
     }
   ],
   "moheddine-belhaj/myCloud": [
@@ -4267,6 +4263,10 @@
     {
       "at": "2026-12-25T05:54:32Z",
       "stars": 1
+    },
+    {
+      "at": "2026-12-26T05:47:11Z",
+      "stars": 1
     }
   ],
   "ratel-ai/ratel": [
@@ -4729,12 +4729,6 @@
       "stars": 178
     }
   ],
-  "sympoies/nils-cli": [
-    {
-      "at": "2026-11-25T01:55:30Z",
-      "stars": 4
-    }
-  ],
   "szmughal/szmughal": [
     {
       "at": "2026-12-02T21:29:59Z",
@@ -4748,10 +4742,6 @@
     }
   ],
   "tangency-labs/solidcraft": [
-    {
-      "at": "2026-11-25T01:55:30Z",
-      "stars": 18105
-    },
     {
       "at": "2026-11-25T16:49:46Z",
       "stars": 18213
@@ -4847,6 +4837,10 @@
     {
       "at": "2026-12-25T22:49:42Z",
       "stars": 22975
+    },
+    {
+      "at": "2026-12-26T05:47:11Z",
+      "stars": 22997
     }
   ],
   "tanthanhkid/trinity": [
@@ -5049,10 +5043,6 @@
   ],
   "vibeunion/supacloud": [
     {
-      "at": "2026-11-25T01:55:30Z",
-      "stars": 25
-    },
-    {
       "at": "2026-11-25T16:49:46Z",
       "stars": 25
     },
@@ -5200,6 +5190,10 @@
   "x-cmd-install/excel-mcp-server": [
     {
       "at": "2026-12-18T05:14:25Z",
+      "stars": 0
+    },
+    {
+      "at": "2026-12-26T05:47:11Z",
       "stars": 0
     }
   ],
