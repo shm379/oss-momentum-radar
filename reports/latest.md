@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-26 12:56
+Updated UTC: 2026-12-26 21:45
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [Cotal-AI/Cotal](https://github.com/Cotal-AI/Cotal) | agent coordination | 2026-12-26 | 410 | v0.234.0 | 2026-12-26 | 88 | 100+ | 100+ | 436 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [magnusfroste/flowwink](https://github.com/magnusfroste/flowwink) | open source CRM | 2026-12-26 | 3 | v4.1.0 | 2026-11-21 | 13 | 93 | 100+ | 29 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2026-12-26 | 842 | monochromatic-cargo-shadow-v0.1.5-alpha.68 | 2026-12-26 | 100+ | 100+ | 100+ | 8 | not yet measurable | not yet measurable | 1 | LGPL-3.0 |
-| [synit-io/forti-intelligence](https://github.com/synit-io/forti-intelligence) | mcp server | 2026-12-26 | 0 | v5.0.1 | 2026-12-26 | 29 | 45 | 86 | 2 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [megamen32/agent-herder](https://github.com/megamen32/agent-herder) | server monitoring | 2026-12-26 | 10 | v0.3.0-rc.1 | 2026-12-24 | 100+ | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [deanjstone-hl/argus](https://github.com/deanjstone-hl/argus) | mcp server | 2026-12-26 | 64 | v1.18.1 | 2026-12-14 | 22 | 50 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [opscrew-hub/templates](https://github.com/opscrew-hub/templates) | self hosted deployment | 2026-12-26 | 15 | none | — | 41 | 52 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [ningxialaofnag/knowledge](https://github.com/ningxialaofnag/knowledge) | self hosted agent | 2026-12-26 | 0 | v2.0.34 | 2026-12-26 | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
-| [mohmad-dev/mohmad-dev](https://github.com/mohmad-dev/mohmad-dev) | open source CRM | 2026-12-26 | 0 | none | — | 3 | 11 | 13 | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [Darshcmd/PingBot](https://github.com/Darshcmd/PingBot) | self hosted deployment | 2026-12-26 | 0 | none | — | 4 | 9 | 53 | 2 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [future-agi/future-agi](https://github.com/future-agi/future-agi) | self hosted agent | 2026-12-26 | 1183 | v1.68.2 | 2026-12-25 | 0 | 15 | 100+ | 6426 | not yet measurable | 3116 | not yet measurable | Apache-2.0 |
+| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-26 | 1 | none | — | 99 | 99 | 100+ | 120 | not yet measurable | 3 | 18 | MIT |
+| [chrisryugj/kordoc](https://github.com/chrisryugj/kordoc) | mcp server | 2026-12-26 | 1 | v4.26.20 | 2026-12-26 | 85 | 100+ | 100+ | 3413 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [drhelius/Geargrafx](https://github.com/drhelius/Geargrafx) | mcp server | 2026-12-26 | 6 | 1.8.11 | 2026-12-19 | 15 | 78 | 100+ | 275 | not yet measurable | not yet measurable | not yet measurable | GPL-3.0 |
+| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2026-12-26 | 679 | music-player-v0.2.1-alpha.2 | 2026-12-26 | 100+ | 100+ | 100+ | 8 | 0 | 1 | 1 | LGPL-3.0 |
+| [tuskinnovationsglobal/electronics-agent-kit-new-prototype](https://github.com/tuskinnovationsglobal/electronics-agent-kit-new-prototype) | rust automation | 2026-12-26 | 46 | v0.2.0-rc.11 | 2026-12-26 | 65 | 100+ | 100+ | 7 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
+| [Ascaronus/RAG](https://github.com/Ascaronus/RAG) | self hosted agent | 2026-12-26 | 0 | v0.8.4a3 | 2026-12-26 | 12 | 67 | 100+ | 3 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [megamen32/agent-herder](https://github.com/megamen32/agent-herder) | server monitoring | 2026-12-26 | 8 | v0.3.0-rc.1 | 2026-12-24 | 100+ | 100+ | 100+ | 1 | 0 | not yet measurable | not yet measurable | MIT |
+| [primitivesystemsdev/examples](https://github.com/primitivesystemsdev/examples) | mcp server | 2026-12-26 | 1 | praisonai-invoice-fbc17a67 | 2026-12-26 | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [Waddleby/backend](https://github.com/Waddleby/backend) | self hosted deployment | 2026-12-26 | 2 | v0.1.0-beta.9 | 2026-12-26 | 24 | 98 | 98 | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
