@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-26 21:45
+Updated UTC: 2026-12-27 05:37
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [future-agi/future-agi](https://github.com/future-agi/future-agi) | self hosted agent | 2026-12-26 | 1183 | v1.68.2 | 2026-12-25 | 0 | 15 | 100+ | 6426 | not yet measurable | 3116 | not yet measurable | Apache-2.0 |
-| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-26 | 1 | none | — | 99 | 99 | 100+ | 120 | not yet measurable | 3 | 18 | MIT |
-| [chrisryugj/kordoc](https://github.com/chrisryugj/kordoc) | mcp server | 2026-12-26 | 1 | v4.26.20 | 2026-12-26 | 85 | 100+ | 100+ | 3413 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [drhelius/Geargrafx](https://github.com/drhelius/Geargrafx) | mcp server | 2026-12-26 | 6 | 1.8.11 | 2026-12-19 | 15 | 78 | 100+ | 275 | not yet measurable | not yet measurable | not yet measurable | GPL-3.0 |
-| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2026-12-26 | 679 | music-player-v0.2.1-alpha.2 | 2026-12-26 | 100+ | 100+ | 100+ | 8 | 0 | 1 | 1 | LGPL-3.0 |
-| [tuskinnovationsglobal/electronics-agent-kit-new-prototype](https://github.com/tuskinnovationsglobal/electronics-agent-kit-new-prototype) | rust automation | 2026-12-26 | 46 | v0.2.0-rc.11 | 2026-12-26 | 65 | 100+ | 100+ | 7 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
-| [Ascaronus/RAG](https://github.com/Ascaronus/RAG) | self hosted agent | 2026-12-26 | 0 | v0.8.4a3 | 2026-12-26 | 12 | 67 | 100+ | 3 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [megamen32/agent-herder](https://github.com/megamen32/agent-herder) | server monitoring | 2026-12-26 | 8 | v0.3.0-rc.1 | 2026-12-24 | 100+ | 100+ | 100+ | 1 | 0 | not yet measurable | not yet measurable | MIT |
-| [primitivesystemsdev/examples](https://github.com/primitivesystemsdev/examples) | mcp server | 2026-12-26 | 1 | praisonai-invoice-fbc17a67 | 2026-12-26 | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [Waddleby/backend](https://github.com/Waddleby/backend) | self hosted deployment | 2026-12-26 | 2 | v0.1.0-beta.9 | 2026-12-26 | 24 | 98 | 98 | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-27 | 1 | none | — | 100+ | 100+ | 100+ | 121 | 2 | 4 | 19 | MIT |
+| [jekajeka2/crosswalk.to](https://github.com/jekajeka2/crosswalk.to) | mcp server | 2026-12-27 | 1 | v1.3.8 | 2026-12-13 | 24 | 100+ | 100+ | 32 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [harshal-paltse/sydrel](https://github.com/harshal-paltse/sydrel) | ci/cd reliability | 2026-12-27 | 12 | v0.2.2 | 2026-12-26 | 5 | 71 | 82 | 5 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [66Ronghua99/Hydra](https://github.com/66Ronghua99/Hydra) | self hosted agent | 2026-12-27 | 2 | dev-latest | 2026-12-14 | 14 | 100+ | 100+ | 4 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [YogaNovvaindra/kube](https://github.com/YogaNovvaindra/kube) | self hosted deployment | 2026-12-27 | 2 | none | — | 13 | 69 | 100+ | 3 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [D2LE2/norix](https://github.com/D2LE2/norix) | self hosted paas | 2026-12-27 | 166 | v1.0.0-rc.1 | 2026-12-25 | 72 | 100+ | 100+ | 2 | 0 | not yet measurable | not yet measurable | Apache-2.0 |
+| [vymalo/another-agentic-system](https://github.com/vymalo/another-agentic-system) | self hosted agent | 2026-12-27 | 37 | v0.63.0 | 2026-12-27 | 40 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [Dead-ender/memlantern](https://github.com/Dead-ender/memlantern) | mcp server | 2026-12-27 | 0 | none | — | 9 | 57 | 57 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [DevGuyRash/ratatoskr](https://github.com/DevGuyRash/ratatoskr) | rust automation | 2026-12-27 | 0 | none | — | 79 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [Luzi0390/Stellaweft](https://github.com/Luzi0390/Stellaweft) | mcp server, self hosted agent | 2026-12-27 | 0 | none | — | 36 | 43 | 43 | 0 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
