@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-28 06:16
+Updated UTC: 2026-12-28 16:45
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-28 | 1 | none | — | 100+ | 100+ | 100+ | 120 | -1 | 2 | 18 | MIT |
-| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-12-28 | 8606 | v0.75.0 | 2026-12-27 | 100+ | 100+ | 100+ | 23239 | not yet measurable | not yet measurable | 4532 | Apache-2.0 |
-| [Cotal-AI/Cotal](https://github.com/Cotal-AI/Cotal) | agent coordination | 2026-12-28 | 388 | v0.241.0 | 2026-12-28 | 100+ | 100+ | 100+ | 437 | not yet measurable | not yet measurable | 24 | Apache-2.0 |
-| [bun-browser/bun](https://github.com/bun-browser/bun) | rust automation | 2026-12-28 | 2 | v2.3.0 | 2026-12-27 | 4 | 100+ | 100+ | 4 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [D2LE2/norix](https://github.com/D2LE2/norix) | self hosted paas | 2026-12-28 | 125 | v1.0.0-rc.1 | 2026-12-25 | 99 | 100+ | 100+ | 2 | 0 | not yet measurable | not yet measurable | Apache-2.0 |
-| [realplayer2009/elecanvs](https://github.com/realplayer2009/elecanvs) | mcp server | 2026-12-28 | 0 | v1.2.0 | 2026-12-26 | 35 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [Waddleby/backend](https://github.com/Waddleby/backend) | self hosted deployment | 2026-12-28 | 13 | v0.1.0-beta.11 | 2026-12-27 | 19 | 100+ | 100+ | 1 | 1 | not yet measurable | not yet measurable | Apache-2.0 |
-| [rajneeshmahala/webhook_automtn_backup](https://github.com/rajneeshmahala/webhook_automtn_backup) | infrastructure automation | 2026-12-28 | 0 | none | — | 14 | 99 | 100+ | 1 | not yet measurable | 0 | not yet measurable | unverified |
-| [meibraransari/infra-vault](https://github.com/meibraransari/infra-vault) | self hosted deployment | 2026-12-28 | 0 | v2.0.0 | 2026-12-27 | 28 | 86 | 86 | 0 | 0 | not yet measurable | not yet measurable | NOASSERTION |
-| [yangdw2024/DynaMol-Studio](https://github.com/yangdw2024/DynaMol-Studio) | mcp server | 2026-12-28 | 0 | v0.5.0 | 2026-12-28 | 13 | 21 | 25 | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [DMontgomery40/bambu-printer-mcp](https://github.com/DMontgomery40/bambu-printer-mcp) | mcp server | 2026-12-28 | 1 | v1.1.142 | 2026-12-28 | 35 | 100+ | 100+ | 569 | not yet measurable | not yet measurable | not yet measurable | GPL-2.0 |
+| [Cotal-AI/Cotal](https://github.com/Cotal-AI/Cotal) | agent coordination | 2026-12-28 | 405 | v0.244.0 | 2026-12-28 | 99 | 99 | 100+ | 437 | 1 | not yet measurable | 24 | Apache-2.0 |
+| [smgdkngt/dobase](https://github.com/smgdkngt/dobase) | self hosted deployment | 2026-12-28 | 0 | 2026.12.28.2 | 2026-12-28 | 47 | 61 | 100+ | 185 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [alfredang/AI-LMS-TMS](https://github.com/alfredang/AI-LMS-TMS) | self hosted agent | 2026-12-28 | 4 | none | — | 4 | 97 | 100+ | 24 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [SLMAgentsLab/SLMAgents](https://github.com/SLMAgentsLab/SLMAgents) | mcp server | 2026-12-28 | 7 | ide-plugins-v0.3.0 | 2026-12-23 | 0 | 44 | 58 | 6 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [just-every/run-orbit](https://github.com/just-every/run-orbit) | open source CRM | 2026-12-28 | 2 | v0.4.71 | 2026-12-28 | 8 | 100+ | 100+ | 3 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [Laxen123/the-software-factory](https://github.com/Laxen123/the-software-factory) | agent coordination | 2026-12-28 | 0 | none | — | 11 | 69 | 100+ | 2 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [taza-ae/dubai-rules-mcp](https://github.com/taza-ae/dubai-rules-mcp) | mcp server | 2026-12-28 | 0 | v0.1.2 | 2026-12-24 | 1 | 36 | 36 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [andrewpopov/lane-broker](https://github.com/andrewpopov/lane-broker) | agent coordination | 2026-12-28 | 3 | v0.1.0 | 2026-09-06 | 22 | 46 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [dataelement/mimico](https://github.com/dataelement/mimico) | self hosted agent | 2026-12-28 | 0 | none | — | 13 | 25 | 25 | 3 | not yet measurable | not yet measurable | not yet measurable | unverified |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
