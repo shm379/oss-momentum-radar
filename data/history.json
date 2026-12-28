@@ -93,12 +93,6 @@
       "stars": 15
     }
   ],
-  "AhmadMasry/claude-self-hosted-environment-operator": [
-    {
-      "at": "2026-11-27T01:29:55Z",
-      "stars": 6
-    }
-  ],
   "Aiden-HQ/AidenHQ": [
     {
       "at": "2026-11-28T01:07:18Z",
@@ -143,6 +137,12 @@
     {
       "at": "2026-12-04T01:02:23Z",
       "stars": 1
+    }
+  ],
+  "Ankit-builds1/wakequill": [
+    {
+      "at": "2026-12-28T06:16:32Z",
+      "stars": 0
     }
   ],
   "Anton-Barinov/TropaTT": [
@@ -447,10 +447,6 @@
   ],
   "Cotal-AI/Cotal": [
     {
-      "at": "2026-11-27T01:29:55Z",
-      "stars": 412
-    },
-    {
       "at": "2026-11-28T01:07:18Z",
       "stars": 413
     },
@@ -473,6 +469,10 @@
     {
       "at": "2026-12-27T13:07:28Z",
       "stars": 436
+    },
+    {
+      "at": "2026-12-28T06:16:32Z",
+      "stars": 437
     }
   ],
   "Crosery/herdr-pocket": [
@@ -494,6 +494,10 @@
     },
     {
       "at": "2026-12-27T05:37:59Z",
+      "stars": 2
+    },
+    {
+      "at": "2026-12-28T06:16:32Z",
       "stars": 2
     }
   ],
@@ -617,12 +621,6 @@
     {
       "at": "2026-12-06T20:26:37Z",
       "stars": 0
-    }
-  ],
-  "Final-Factory/ff-factory": [
-    {
-      "at": "2026-11-27T01:29:55Z",
-      "stars": 2
     }
   ],
   "FireController-FireDevOps/FireController": [
@@ -1099,10 +1097,6 @@
   ],
   "OpenHCSDev/agent-comms": [
     {
-      "at": "2026-11-27T01:29:55Z",
-      "stars": 0
-    },
-    {
       "at": "2026-12-13T13:20:56Z",
       "stars": 0
     }
@@ -1381,6 +1375,12 @@
       "stars": 0
     }
   ],
+  "Tonksthebear/newel": [
+    {
+      "at": "2026-12-28T06:16:32Z",
+      "stars": 0
+    }
+  ],
   "ToxinNozaki/diskscout-mcp": [
     {
       "at": "2026-12-27T05:37:59Z",
@@ -1451,6 +1451,10 @@
     {
       "at": "2026-12-26T21:45:13Z",
       "stars": 0
+    },
+    {
+      "at": "2026-12-28T06:16:32Z",
+      "stars": 1
     }
   ],
   "Weftsh/weft": [
@@ -1513,6 +1517,12 @@
     {
       "at": "2026-12-27T05:37:59Z",
       "stars": 3
+    }
+  ],
+  "Yuukitake/fukidashi-mcp": [
+    {
+      "at": "2026-12-28T06:16:32Z",
+      "stars": 16
     }
   ],
   "ZacxDev/whatsapp-for-agents": [
@@ -1919,16 +1929,16 @@
       "stars": 2
     }
   ],
-  "benjamin-di/signin-window": [
-    {
-      "at": "2026-11-27T01:29:55Z",
-      "stars": 0
-    }
-  ],
   "benno303/ndis-provider-feed": [
     {
       "at": "2026-12-22T23:00:10Z",
       "stars": 1
+    }
+  ],
+  "benthepythondev00/apify-website-status-checker-a2a": [
+    {
+      "at": "2026-12-28T06:16:32Z",
+      "stars": 0
     }
   ],
   "bitbyone/uniflow": [
@@ -1965,6 +1975,12 @@
     {
       "at": "2026-12-12T22:02:35Z",
       "stars": 2
+    }
+  ],
+  "bun-browser/bun": [
+    {
+      "at": "2026-12-28T06:16:32Z",
+      "stars": 4
     }
   ],
   "cairn-workspace/cairn": [
@@ -2475,6 +2491,12 @@
       "stars": 0
     }
   ],
+  "flashcatcloud/flashduty-mcp-server": [
+    {
+      "at": "2026-12-28T06:16:32Z",
+      "stars": 8
+    }
+  ],
   "flext-sh/flext-infra": [
     {
       "at": "2026-12-04T01:02:23Z",
@@ -2809,17 +2831,7 @@
       "stars": 0
     }
   ],
-  "hourmere/hourmere": [
-    {
-      "at": "2026-11-27T01:29:55Z",
-      "stars": 0
-    }
-  ],
   "hproxy-com/free-proxy-list": [
-    {
-      "at": "2026-11-27T01:29:55Z",
-      "stars": 102
-    },
     {
       "at": "2026-11-28T01:07:18Z",
       "stars": 102
@@ -2999,6 +3011,10 @@
     {
       "at": "2026-12-27T22:11:33Z",
       "stars": 121
+    },
+    {
+      "at": "2026-12-28T06:16:32Z",
+      "stars": 120
     }
   ],
   "hugoferreira/airc": [
@@ -3100,12 +3116,6 @@
   "hyperdrive-build/situation-mcp": [
     {
       "at": "2026-12-21T05:30:11Z",
-      "stars": 0
-    }
-  ],
-  "hyphae-to/hyp": [
-    {
-      "at": "2026-11-27T01:29:55Z",
       "stars": 0
     }
   ],
@@ -3503,12 +3513,6 @@
       "stars": 1
     }
   ],
-  "lock-down/dsh-capability-switch": [
-    {
-      "at": "2026-11-27T01:29:55Z",
-      "stars": 0
-    }
-  ],
   "lockoutgate/lockout": [
     {
       "at": "2026-12-17T22:00:17Z",
@@ -3763,6 +3767,10 @@
     {
       "at": "2026-12-27T05:37:59Z",
       "stars": 0
+    },
+    {
+      "at": "2026-12-28T06:16:32Z",
+      "stars": 0
     }
   ],
   "melgarafael/DeskcommCRM": [
@@ -3827,12 +3835,6 @@
     {
       "at": "2026-12-19T05:03:28Z",
       "stars": 0
-    }
-  ],
-  "mikeng-io/nora": [
-    {
-      "at": "2026-11-27T01:29:55Z",
-      "stars": 2
     }
   ],
   "mikolstoppler/quicken-mcp": [
@@ -4333,12 +4335,6 @@
       "stars": 0
     }
   ],
-  "punt-labs/biff": [
-    {
-      "at": "2026-11-27T01:29:55Z",
-      "stars": 2
-    }
-  ],
   "pyrpc/mcp-skills": [
     {
       "at": "2026-12-02T21:29:59Z",
@@ -4435,6 +4431,10 @@
     {
       "at": "2026-12-26T05:47:11Z",
       "stars": 1
+    },
+    {
+      "at": "2026-12-28T06:16:32Z",
+      "stars": 1
     }
   ],
   "ratel-ai/ratel": [
@@ -4458,6 +4458,12 @@
   "realkarych/kora": [
     {
       "at": "2026-12-20T21:32:04Z",
+      "stars": 1
+    }
+  ],
+  "realplayer2009/elecanvs": [
+    {
+      "at": "2026-12-28T06:16:32Z",
       "stars": 1
     }
   ],
@@ -4490,12 +4496,6 @@
   "rezmoss/Passback": [
     {
       "at": "2026-12-01T01:07:53Z",
-      "stars": 1
-    }
-  ],
-  "ririnto/codex-app-server": [
-    {
-      "at": "2026-11-27T01:29:55Z",
       "stars": 1
     }
   ],
@@ -4648,10 +4648,6 @@
     }
   ],
   "shaltut/agents-board": [
-    {
-      "at": "2026-11-27T01:29:55Z",
-      "stars": 0
-    },
     {
       "at": "2026-11-28T23:23:16Z",
       "stars": 0
@@ -5015,12 +5011,10 @@
     {
       "at": "2026-12-26T05:47:11Z",
       "stars": 22997
-    }
-  ],
-  "tanthanhkid/trinity": [
+    },
     {
-      "at": "2026-11-27T01:29:55Z",
-      "stars": 0
+      "at": "2026-12-28T06:16:32Z",
+      "stars": 23239
     }
   ],
   "taskdeskdev/taskdesk": [
@@ -5031,12 +5025,6 @@
     {
       "at": "2026-12-17T05:45:46Z",
       "stars": 186
-    }
-  ],
-  "team-automation-calculator/core-iac": [
-    {
-      "at": "2026-11-27T01:29:55Z",
-      "stars": 0
     }
   ],
   "telepathy-TUP/tup-mcp-server": [
@@ -5377,6 +5365,12 @@
     {
       "at": "2026-11-27T16:11:36Z",
       "stars": 6
+    }
+  ],
+  "yangdw2024/DynaMol-Studio": [
+    {
+      "at": "2026-12-28T06:16:32Z",
+      "stars": 1
     }
   ],
   "yebisu0529-ship-it/AlphaCut-maxxing": [
