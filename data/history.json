@@ -53,10 +53,6 @@
   ],
   "ASTRANL/astranl-mcp": [
     {
-      "at": "2026-11-28T15:05:00Z",
-      "stars": 0
-    },
-    {
       "at": "2026-12-19T05:03:28Z",
       "stars": 0
     },
@@ -81,12 +77,6 @@
     {
       "at": "2026-11-29T23:43:20Z",
       "stars": 15
-    }
-  ],
-  "Aiden-HQ/AidenHQ": [
-    {
-      "at": "2026-11-28T23:23:16Z",
-      "stars": 3
     }
   ],
   "Akamoha/goodreads-mcp": [
@@ -148,10 +138,6 @@
     }
   ],
   "Aquaticats/Monochromatic": [
-    {
-      "at": "2026-11-28T23:23:16Z",
-      "stars": 7
-    },
     {
       "at": "2026-11-29T23:43:20Z",
       "stars": 7
@@ -251,6 +237,10 @@
     {
       "at": "2026-12-27T13:07:28Z",
       "stars": 8
+    },
+    {
+      "at": "2026-12-29T23:31:40Z",
+      "stars": 8
     }
   ],
   "Ascaronus/RAG": [
@@ -274,6 +264,10 @@
     },
     {
       "at": "2026-12-26T05:47:11Z",
+      "stars": 355
+    },
+    {
+      "at": "2026-12-29T23:31:40Z",
       "stars": 355
     }
   ],
@@ -445,6 +439,10 @@
     {
       "at": "2026-12-29T01:49:12Z",
       "stars": 437
+    },
+    {
+      "at": "2026-12-29T23:31:40Z",
+      "stars": 437
     }
   ],
   "Crosery/herdr-pocket": [
@@ -543,18 +541,6 @@
     {
       "at": "2026-12-06T07:25:30Z",
       "stars": 0
-    }
-  ],
-  "Docker-Hunterpedia/serverdock": [
-    {
-      "at": "2026-11-28T15:05:00Z",
-      "stars": 0
-    }
-  ],
-  "Dolibarr/dolibarr": [
-    {
-      "at": "2026-11-28T23:23:16Z",
-      "stars": 7911
     }
   ],
   "DylanLIiii/seatkit": [
@@ -703,22 +689,10 @@
       "stars": 0
     }
   ],
-  "IronAdamant/coordinationhub": [
-    {
-      "at": "2026-11-28T23:23:16Z",
-      "stars": 0
-    }
-  ],
   "JRojas23000/enterprise-network-infrastructure-lab": [
     {
       "at": "2026-12-23T05:55:08Z",
       "stars": 0
-    }
-  ],
-  "JSONbored/mem0-aio": [
-    {
-      "at": "2026-11-28T23:23:16Z",
-      "stars": 21
     }
   ],
   "JTCorrin/tramline": [
@@ -845,10 +819,10 @@
       "stars": 0
     }
   ],
-  "LIghtJUNction/bilibilive": [
+  "KyaniteLabs/kinocut": [
     {
-      "at": "2026-11-28T15:05:00Z",
-      "stars": 1
+      "at": "2026-12-29T23:31:40Z",
+      "stars": 336
     }
   ],
   "Langspan/LangSpan.dev": [
@@ -904,12 +878,6 @@
   "Luzi0390/Stellaweft": [
     {
       "at": "2026-12-27T05:37:59Z",
-      "stars": 0
-    }
-  ],
-  "MN-company/whatsapp-copilot": [
-    {
-      "at": "2026-11-28T23:23:16Z",
       "stars": 0
     }
   ],
@@ -1053,12 +1021,6 @@
     {
       "at": "2026-12-25T22:49:42Z",
       "stars": 10
-    }
-  ],
-  "ObeliaAbarca/gta-home-bakery": [
-    {
-      "at": "2026-11-28T15:05:00Z",
-      "stars": 0
     }
   ],
   "Ogshabzy23101/devops-engineering-labs": [
@@ -1351,21 +1313,9 @@
       "stars": 0
     }
   ],
-  "TargetedEntropy/ya-minecraft-mcp": [
-    {
-      "at": "2026-11-28T15:05:00Z",
-      "stars": 0
-    }
-  ],
   "TekesApps/computeruse2": [
     {
       "at": "2026-12-25T05:54:32Z",
-      "stars": 0
-    }
-  ],
-  "The-Hades-Organization/Hephaestus": [
-    {
-      "at": "2026-11-28T23:23:16Z",
       "stars": 0
     }
   ],
@@ -1688,10 +1638,6 @@
     }
   ],
   "alphagov/govuk-helm-charts": [
-    {
-      "at": "2026-11-28T15:05:00Z",
-      "stars": 24
-    },
     {
       "at": "2026-11-29T05:43:57Z",
       "stars": 24
@@ -2483,12 +2429,6 @@
       "stars": 0
     }
   ],
-  "fadiuniv1/MY_local_AI_project_public": [
-    {
-      "at": "2026-11-28T23:23:16Z",
-      "stars": 0
-    }
-  ],
   "fderuiter/wedding_website": [
     {
       "at": "2026-12-16T17:08:52Z",
@@ -2523,6 +2463,12 @@
     {
       "at": "2026-12-20T21:32:04Z",
       "stars": 0
+    }
+  ],
+  "finki-hub/mcp": [
+    {
+      "at": "2026-12-29T23:31:40Z",
+      "stars": 2
     }
   ],
   "finki-hub/monitoring": [
@@ -2713,12 +2659,6 @@
       "stars": 0
     }
   ],
-  "getrunbase/runbase": [
-    {
-      "at": "2026-11-28T15:05:00Z",
-      "stars": 1
-    }
-  ],
   "getyak/tapacross": [
     {
       "at": "2026-12-20T17:16:54Z",
@@ -2825,6 +2765,12 @@
       "stars": 98
     }
   ],
+  "hamzavaid/Lattice": [
+    {
+      "at": "2026-12-29T23:31:40Z",
+      "stars": 0
+    }
+  ],
   "harlan-zw/pulld": [
     {
       "at": "2026-12-08T01:56:00Z",
@@ -2890,14 +2836,6 @@
     }
   ],
   "hproxy-com/free-proxy-list": [
-    {
-      "at": "2026-11-28T15:05:00Z",
-      "stars": 102
-    },
-    {
-      "at": "2026-11-28T23:23:16Z",
-      "stars": 103
-    },
     {
       "at": "2026-11-29T05:43:57Z",
       "stars": 103
@@ -3077,6 +3015,10 @@
     {
       "at": "2026-12-29T14:57:03Z",
       "stars": 120
+    },
+    {
+      "at": "2026-12-29T23:31:40Z",
+      "stars": 120
     }
   ],
   "hugoferreira/airc": [
@@ -3161,6 +3103,10 @@
     {
       "at": "2026-12-27T22:11:33Z",
       "stars": 0
+    },
+    {
+      "at": "2026-12-29T23:31:40Z",
+      "stars": 0
     }
   ],
   "hyperdrive-build/offlinetabtools-mcp": [
@@ -3197,6 +3143,12 @@
     {
       "at": "2026-12-22T13:55:01Z",
       "stars": 0
+    }
+  ],
+  "imMamdouhaboammar/whatsapp-agent": [
+    {
+      "at": "2026-12-29T23:31:40Z",
+      "stars": 3
     }
   ],
   "imbertjules/ats-jobs-mcp-server": [
@@ -3243,12 +3195,6 @@
     {
       "at": "2026-12-21T15:04:03Z",
       "stars": 0
-    }
-  ],
-  "integry/propr": [
-    {
-      "at": "2026-11-28T23:23:16Z",
-      "stars": 43
     }
   ],
   "jakegallen/poascan": [
@@ -3457,6 +3403,12 @@
       "stars": 161
     }
   ],
+  "kud/mcp-lastfm": [
+    {
+      "at": "2026-12-29T23:31:40Z",
+      "stars": 1
+    }
+  ],
   "kurumitokisaki12666/Nodvanta": [
     {
       "at": "2026-12-21T15:04:03Z",
@@ -3478,12 +3430,6 @@
   "labsiqbal/minarbot": [
     {
       "at": "2026-12-04T14:45:29Z",
-      "stars": 0
-    }
-  ],
-  "landru29/mcp-aero": [
-    {
-      "at": "2026-11-28T15:05:00Z",
       "stars": 0
     }
   ],
@@ -3633,12 +3579,6 @@
       "stars": 0
     }
   ],
-  "lucasyoung972-web/content-agent-open-source": [
-    {
-      "at": "2026-11-28T15:05:00Z",
-      "stars": 0
-    }
-  ],
   "luckyzifan/futureox-design-editor": [
     {
       "at": "2026-12-13T13:20:56Z",
@@ -3761,6 +3701,12 @@
       "stars": 0
     }
   ],
+  "mantou132/AgentDeck": [
+    {
+      "at": "2026-12-29T23:31:40Z",
+      "stars": 18
+    }
+  ],
   "mapleashh-spec/po1-home-server": [
     {
       "at": "2026-12-27T22:11:33Z",
@@ -3794,6 +3740,12 @@
   "mati9012/deply": [
     {
       "at": "2026-12-23T13:40:17Z",
+      "stars": 0
+    }
+  ],
+  "mbastian71/pf2e-mcp": [
+    {
+      "at": "2026-12-29T23:31:40Z",
       "stars": 0
     }
   ],
@@ -4047,12 +3999,6 @@
       "stars": 0
     }
   ],
-  "mrwhats-it/flagtop": [
-    {
-      "at": "2026-11-28T15:05:00Z",
-      "stars": 0
-    }
-  ],
   "muhib-karim/readbell": [
     {
       "at": "2026-12-19T05:03:28Z",
@@ -4170,12 +4116,6 @@
   "nikmar0808/ai-integration-poc": [
     {
       "at": "2026-12-15T10:02:04Z",
-      "stars": 0
-    }
-  ],
-  "niko1major666/FreeCAD-AI-MCP-Server": [
-    {
-      "at": "2026-11-28T15:05:00Z",
       "stars": 0
     }
   ],
@@ -4455,12 +4395,6 @@
       "stars": 0
     }
   ],
-  "rainbow2009/devops-sre-platform": [
-    {
-      "at": "2026-11-28T15:05:00Z",
-      "stars": 0
-    }
-  ],
   "rajarshighoshal/local-memory": [
     {
       "at": "2026-12-19T16:58:59Z",
@@ -4689,12 +4623,6 @@
       "stars": 3
     }
   ],
-  "sequeltom/sqlh": [
-    {
-      "at": "2026-11-28T15:05:00Z",
-      "stars": 0
-    }
-  ],
   "sergeyhatunzev/arm64-stealth-cloud-browser-mcp": [
     {
       "at": "2026-12-17T12:56:30Z",
@@ -4726,10 +4654,6 @@
     }
   ],
   "shaltut/agents-board": [
-    {
-      "at": "2026-11-28T23:23:16Z",
-      "stars": 0
-    },
     {
       "at": "2026-12-08T18:14:50Z",
       "stars": 0
@@ -4841,6 +4765,12 @@
       "stars": 0
     }
   ],
+  "soulsteads/soulsteads": [
+    {
+      "at": "2026-12-29T23:31:40Z",
+      "stars": 7
+    }
+  ],
   "southwest-ai-labs/gestalt": [
     {
       "at": "2026-12-16T05:54:38Z",
@@ -4899,12 +4829,6 @@
       "stars": 0
     }
   ],
-  "stevenwdhu/chipmunk-money": [
-    {
-      "at": "2026-11-28T23:23:16Z",
-      "stars": 0
-    }
-  ],
   "stingrayzboy/homeserver": [
     {
       "at": "2026-12-12T05:50:56Z",
@@ -4927,12 +4851,6 @@
     {
       "at": "2026-12-10T14:24:33Z",
       "stars": 2
-    }
-  ],
-  "strata-space/strata-claude-plugin": [
-    {
-      "at": "2026-11-28T23:23:16Z",
-      "stars": 1
     }
   ],
   "styropyr0/Visionary": [
@@ -5006,14 +4924,6 @@
     }
   ],
   "tangency-labs/solidcraft": [
-    {
-      "at": "2026-11-28T15:05:00Z",
-      "stars": 18882
-    },
-    {
-      "at": "2026-11-28T23:23:16Z",
-      "stars": 18946
-    },
     {
       "at": "2026-11-29T05:43:57Z",
       "stars": 18992
@@ -5101,6 +5011,10 @@
     {
       "at": "2026-12-29T14:57:03Z",
       "stars": 23518
+    },
+    {
+      "at": "2026-12-29T23:31:40Z",
+      "stars": 23591
     }
   ],
   "taskdeskdev/taskdesk": [
@@ -5339,6 +5253,12 @@
       "stars": 26
     }
   ],
+  "vilmerfrost/bloodtools": [
+    {
+      "at": "2026-12-29T23:31:40Z",
+      "stars": 1
+    }
+  ],
   "vinayvobbili/resume-kit": [
     {
       "at": "2026-12-05T00:55:00Z",
@@ -5492,12 +5412,6 @@
   "ytht/autoClickKey": [
     {
       "at": "2026-12-23T13:40:17Z",
-      "stars": 0
-    }
-  ],
-  "yyildiz/importly-mcp": [
-    {
-      "at": "2026-11-28T23:23:16Z",
       "stars": 0
     }
   ],

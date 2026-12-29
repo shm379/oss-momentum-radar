@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-29 14:57
+Updated UTC: 2026-12-29 23:31
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-29 | 1 | none | — | 100+ | 100+ | 100+ | 120 | 0 | 2 | 17 | MIT |
-| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-12-29 | 8874 | v0.77.0 | 2026-12-29 | 100+ | 100+ | 100+ | 23518 | 279 | not yet measurable | 4526 | Apache-2.0 |
-| [privchat/privchat](https://github.com/privchat/privchat) | self hosted deployment | 2026-12-29 | 0 | none | — | 8 | 30 | 33 | 34 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [olano-ai/olano](https://github.com/olano-ai/olano) | self hosted agent | 2026-12-29 | 7 | v1.2.2 | 2026-12-24 | 6 | 29 | 100+ | 22 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [eborden/logseq-mcp-server](https://github.com/eborden/logseq-mcp-server) | mcp server | 2026-12-29 | 20 | v2.6.1 | 2026-12-26 | 46 | 100+ | 100+ | 2 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [OktoLabsAI/okto-nexus](https://github.com/OktoLabsAI/okto-nexus) | agent coordination | 2026-12-29 | 49 | v0.1.3 | 2026-07-16 | 22 | 22 | 22 | 104 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
-| [gogibeta/bloodx-browser](https://github.com/gogibeta/bloodx-browser) | mcp server | 2026-12-29 | 0 | none | — | 36 | 64 | 64 | 1 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [johnisag/stoa](https://github.com/johnisag/stoa) | self hosted agent | 2026-12-29 | 0 | none | — | 70 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [basic-automation/Mummu](https://github.com/basic-automation/Mummu) | rust automation | 2026-12-29 | 9 | v0.9.0 | 2026-12-25 | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [felegy/sysmon-mcp](https://github.com/felegy/sysmon-mcp) | mcp server | 2026-12-29 | 4 | v0.11.7 | 2026-12-29 | 7 | 47 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-12-29 | 8995 | v0.77.0 | 2026-12-29 | 100+ | 100+ | 100+ | 23591 | not yet measurable | 1001 | 4507 | Apache-2.0 |
+| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-29 | 1 | none | — | 100+ | 100+ | 100+ | 120 | not yet measurable | 2 | 17 | MIT |
+| [Cotal-AI/Cotal](https://github.com/Cotal-AI/Cotal) | agent coordination | 2026-12-29 | 389 | v0.249.2 | 2026-12-29 | 100+ | 100+ | 100+ | 437 | 0 | not yet measurable | not yet measurable | Apache-2.0 |
+| [Asymmetric-al/core](https://github.com/Asymmetric-al/core) | open source CRM | 2026-12-29 | 1323 | none | — | 100+ | 100+ | 100+ | 355 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
+| [KyaniteLabs/kinocut](https://github.com/KyaniteLabs/kinocut) | mcp server | 2026-12-29 | 2 | v2.5.2 | 2026-12-29 | 22 | 100+ | 100+ | 336 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2026-12-29 | 687 | monochromatic-git-policy-cli-v0.6.1-alpha.151 | 2026-12-29 | 100+ | 100+ | 100+ | 8 | not yet measurable | 1 | not yet measurable | LGPL-3.0 |
+| [soulsteads/soulsteads](https://github.com/soulsteads/soulsteads) | self hosted agent | 2026-12-29 | 4 | v0.3.0 | 2026-12-28 | 10 | 53 | 100+ | 7 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [imMamdouhaboammar/whatsapp-agent](https://github.com/imMamdouhaboammar/whatsapp-agent) | open source CRM | 2026-12-29 | 11 | v1.12.0 | 2026-12-18 | 100+ | 100+ | 100+ | 3 | not yet measurable | not yet measurable | not yet measurable | MPL-2.0 |
+| [finki-hub/mcp](https://github.com/finki-hub/mcp) | mcp server | 2026-12-29 | 0 | none | — | 9 | 89 | 100+ | 2 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [vilmerfrost/bloodtools](https://github.com/vilmerfrost/bloodtools) | mcp server | 2026-12-29 | 0 | v0.6.6 | 2026-12-29 | 12 | 51 | 51 | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
