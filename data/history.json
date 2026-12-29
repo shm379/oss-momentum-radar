@@ -1067,6 +1067,12 @@
       "stars": 0
     }
   ],
+  "OktoLabsAI/okto-nexus": [
+    {
+      "at": "2026-12-29T14:57:03Z",
+      "stars": 104
+    }
+  ],
   "OneForAllHub/trending-ai-mcp-radar": [
     {
       "at": "2026-12-05T00:55:00Z",
@@ -1651,6 +1657,12 @@
       "stars": 1
     }
   ],
+  "alexgustin/cloud-engineering-portfolio": [
+    {
+      "at": "2026-12-29T14:57:03Z",
+      "stars": 0
+    }
+  ],
   "alfredang/AI-LMS-TMS": [
     {
       "at": "2026-12-28T16:45:49Z",
@@ -1892,6 +1904,12 @@
     },
     {
       "at": "2026-12-22T23:00:10Z",
+      "stars": 0
+    }
+  ],
+  "basic-automation/Mummu": [
+    {
+      "at": "2026-12-29T14:57:03Z",
       "stars": 0
     }
   ],
@@ -2203,6 +2221,12 @@
       "stars": 0
     }
   ],
+  "denya/don-verifactu": [
+    {
+      "at": "2026-12-29T14:57:03Z",
+      "stars": 0
+    }
+  ],
   "diandian921/RedisPilot": [
     {
       "at": "2026-12-20T04:53:44Z",
@@ -2337,6 +2361,12 @@
       "stars": 0
     }
   ],
+  "eborden/logseq-mcp-server": [
+    {
+      "at": "2026-12-29T14:57:03Z",
+      "stars": 2
+    }
+  ],
   "egao1980/lisp-mcp": [
     {
       "at": "2026-12-13T13:20:56Z",
@@ -2364,6 +2394,12 @@
   "elmissouri16/pixelpair-mcp": [
     {
       "at": "2026-12-12T22:02:35Z",
+      "stars": 0
+    }
+  ],
+  "elwiski/t3-wiskisync-bridge": [
+    {
+      "at": "2026-12-29T14:57:03Z",
       "stars": 0
     }
   ],
@@ -2423,6 +2459,12 @@
       "stars": 101
     }
   ],
+  "etisamhaq/sovereign": [
+    {
+      "at": "2026-12-29T14:57:03Z",
+      "stars": 2
+    }
+  ],
   "evoelsewhere/keelgate": [
     {
       "at": "2026-12-25T13:39:23Z",
@@ -2451,6 +2493,12 @@
     {
       "at": "2026-12-16T17:08:52Z",
       "stars": 8
+    }
+  ],
+  "felegy/sysmon-mcp": [
+    {
+      "at": "2026-12-29T14:57:03Z",
+      "stars": 0
     }
   ],
   "fellowship-dev/prancing-pony": [
@@ -2701,6 +2749,10 @@
     {
       "at": "2026-12-29T01:49:12Z",
       "stars": 0
+    },
+    {
+      "at": "2026-12-29T14:57:03Z",
+      "stars": 1
     }
   ],
   "gotempsh/temps": [
@@ -3021,6 +3073,10 @@
     {
       "at": "2026-12-29T01:49:12Z",
       "stars": 120
+    },
+    {
+      "at": "2026-12-29T14:57:03Z",
+      "stars": 120
     }
   ],
   "hugoferreira/airc": [
@@ -3233,6 +3289,12 @@
     {
       "at": "2026-12-21T05:30:11Z",
       "stars": 0
+    }
+  ],
+  "johnisag/stoa": [
+    {
+      "at": "2026-12-29T14:57:03Z",
+      "stars": 1
     }
   ],
   "johnjezl/Embedded-Lab-Control": [
@@ -3598,6 +3660,12 @@
   "luizbim/milliarium": [
     {
       "at": "2026-12-15T10:02:04Z",
+      "stars": 0
+    }
+  ],
+  "lukonik/ghostflare": [
+    {
+      "at": "2026-12-29T14:57:03Z",
       "stars": 0
     }
   ],
@@ -4173,6 +4241,12 @@
       "stars": 0
     }
   ],
+  "olano-ai/olano": [
+    {
+      "at": "2026-12-29T14:57:03Z",
+      "stars": 22
+    }
+  ],
   "olaservo/forge-mcp-server": [
     {
       "at": "2026-12-22T23:00:10Z",
@@ -4319,6 +4393,12 @@
     {
       "at": "2026-12-26T21:45:13Z",
       "stars": 0
+    }
+  ],
+  "privchat/privchat": [
+    {
+      "at": "2026-12-29T14:57:03Z",
+      "stars": 34
     }
   ],
   "proSamik/mirror-howl": [
@@ -5017,6 +5097,10 @@
     {
       "at": "2026-12-28T06:16:32Z",
       "stars": 23239
+    },
+    {
+      "at": "2026-12-29T14:57:03Z",
+      "stars": 23518
     }
   ],
   "taskdeskdev/taskdesk": [
