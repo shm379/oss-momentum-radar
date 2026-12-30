@@ -443,6 +443,10 @@
     {
       "at": "2026-12-29T23:31:40Z",
       "stars": 437
+    },
+    {
+      "at": "2026-12-30T06:12:40Z",
+      "stars": 437
     }
   ],
   "Crosery/herdr-pocket": [
@@ -827,10 +831,6 @@
   ],
   "Langspan/LangSpan.dev": [
     {
-      "at": "2026-11-29T05:43:57Z",
-      "stars": 1
-    },
-    {
       "at": "2026-11-29T23:43:20Z",
       "stars": 1
     },
@@ -1007,12 +1007,6 @@
       "stars": 0
     }
   ],
-  "Nonprofit-Collaborative/BarnCRM": [
-    {
-      "at": "2026-11-29T05:43:57Z",
-      "stars": 0
-    }
-  ],
   "NordTempo/tempoDock": [
     {
       "at": "2026-12-18T12:37:28Z",
@@ -1085,6 +1079,12 @@
     {
       "at": "2026-12-08T18:14:50Z",
       "stars": 0
+    }
+  ],
+  "PicadoLabs/build-with-ai": [
+    {
+      "at": "2026-12-30T06:12:40Z",
+      "stars": 15
     }
   ],
   "PixelAnay/RustyDeck": [
@@ -1251,12 +1251,6 @@
     {
       "at": "2026-12-14T07:49:06Z",
       "stars": 0
-    }
-  ],
-  "SimonTarara62/capitalcom-mcp-server": [
-    {
-      "at": "2026-11-29T05:43:57Z",
-      "stars": 1
     }
   ],
   "SitpiRajendran/Vercio": [
@@ -1499,12 +1493,6 @@
       "stars": 0
     }
   ],
-  "abulhasanlakhani/gigcraft-for-fiverr": [
-    {
-      "at": "2026-11-29T05:43:57Z",
-      "stars": 0
-    }
-  ],
   "adam0307a/agentmux": [
     {
       "at": "2026-12-08T01:56:00Z",
@@ -1557,6 +1545,12 @@
     {
       "at": "2026-12-18T12:37:28Z",
       "stars": 72
+    }
+  ],
+  "airshiplabs/plaintask": [
+    {
+      "at": "2026-12-30T06:12:40Z",
+      "stars": 1
     }
   ],
   "ajyounguk/ema": [
@@ -1638,10 +1632,6 @@
     }
   ],
   "alphagov/govuk-helm-charts": [
-    {
-      "at": "2026-11-29T05:43:57Z",
-      "stars": 24
-    },
     {
       "at": "2026-11-29T23:43:20Z",
       "stars": 24
@@ -1997,6 +1987,12 @@
       "stars": 3413
     }
   ],
+  "cihebiyql/seqclone": [
+    {
+      "at": "2026-12-30T06:12:40Z",
+      "stars": 0
+    }
+  ],
   "cisoexpert/agf-claude-plugin": [
     {
       "at": "2026-12-16T17:08:52Z",
@@ -2111,6 +2107,12 @@
     {
       "at": "2026-12-22T13:55:01Z",
       "stars": 1
+    }
+  ],
+  "damione1/souffle": [
+    {
+      "at": "2026-12-30T06:12:40Z",
+      "stars": 30
     }
   ],
   "dan-tech-academy/locodeck": [
@@ -2251,12 +2253,6 @@
     {
       "at": "2026-12-26T21:45:13Z",
       "stars": 275
-    }
-  ],
-  "drichardson/pi-litellm-gateway": [
-    {
-      "at": "2026-11-29T05:43:57Z",
-      "stars": 0
     }
   ],
   "drohi-r/resolume-mcp": [
@@ -2477,6 +2473,12 @@
       "stars": 1
     }
   ],
+  "fishsoup1/Seitti": [
+    {
+      "at": "2026-12-30T06:12:40Z",
+      "stars": 0
+    }
+  ],
   "flashcatcloud/flashduty-mcp-server": [
     {
       "at": "2026-12-28T06:16:32Z",
@@ -2603,6 +2605,10 @@
     {
       "at": "2026-12-26T21:45:13Z",
       "stars": 6426
+    },
+    {
+      "at": "2026-12-30T06:12:40Z",
+      "stars": 7921
     }
   ],
   "gacherubini/revy-agents": [
@@ -2797,10 +2803,6 @@
   ],
   "hhenson/hgl-ai": [
     {
-      "at": "2026-11-29T05:43:57Z",
-      "stars": 0
-    },
-    {
       "at": "2026-11-29T23:43:20Z",
       "stars": 0
     }
@@ -2836,10 +2838,6 @@
     }
   ],
   "hproxy-com/free-proxy-list": [
-    {
-      "at": "2026-11-29T05:43:57Z",
-      "stars": 103
-    },
     {
       "at": "2026-11-29T15:05:38Z",
       "stars": 103
@@ -3149,6 +3147,10 @@
     {
       "at": "2026-12-29T23:31:40Z",
       "stars": 3
+    },
+    {
+      "at": "2026-12-30T06:12:40Z",
+      "stars": 3
     }
   ],
   "imbertjules/ats-jobs-mcp-server": [
@@ -3279,6 +3281,12 @@
       "stars": 0
     }
   ],
+  "jumoooo/skydive-mcp": [
+    {
+      "at": "2026-12-30T06:12:40Z",
+      "stars": 0
+    }
+  ],
   "jumpifequal/mcp-freesound": [
     {
       "at": "2026-12-02T21:29:59Z",
@@ -3375,12 +3383,6 @@
       "stars": 0
     }
   ],
-  "koteshrv/career-agent": [
-    {
-      "at": "2026-11-29T05:43:57Z",
-      "stars": 0
-    }
-  ],
   "kovati-project/beta-forge-workstation": [
     {
       "at": "2026-12-27T05:37:59Z",
@@ -3400,6 +3402,10 @@
     },
     {
       "at": "2026-12-20T04:53:44Z",
+      "stars": 161
+    },
+    {
+      "at": "2026-12-30T06:12:40Z",
       "stars": 161
     }
   ],
@@ -3761,12 +3767,6 @@
       "stars": 0
     }
   ],
-  "medmonie/csi-mcp": [
-    {
-      "at": "2026-11-29T05:43:57Z",
-      "stars": 0
-    }
-  ],
   "megamen32/agent-herder": [
     {
       "at": "2026-12-13T13:20:56Z",
@@ -3937,6 +3937,12 @@
       "stars": 0
     }
   ],
+  "mocklet/mocklet-self-hosted": [
+    {
+      "at": "2026-12-30T06:12:40Z",
+      "stars": 0
+    }
+  ],
   "moduvoice/moduvoice-agent": [
     {
       "at": "2026-12-26T05:47:11Z",
@@ -3978,10 +3984,6 @@
     }
   ],
   "mostlydev/shrooms": [
-    {
-      "at": "2026-11-29T05:43:57Z",
-      "stars": 21
-    },
     {
       "at": "2026-12-07T07:59:44Z",
       "stars": 23
@@ -4052,6 +4054,12 @@
   "nadiw1245/forma-kine": [
     {
       "at": "2026-12-06T07:25:30Z",
+      "stars": 0
+    }
+  ],
+  "nakisisageorge/mcp-use-africa-enhanced": [
+    {
+      "at": "2026-12-30T06:12:40Z",
       "stars": 0
     }
   ],
@@ -4138,10 +4146,6 @@
     }
   ],
   "objectstack-ai/hotcrm": [
-    {
-      "at": "2026-11-29T05:43:57Z",
-      "stars": 10
-    },
     {
       "at": "2026-12-25T13:39:23Z",
       "stars": 14
@@ -4365,12 +4369,6 @@
       "stars": 33
     }
   ],
-  "qomiralabs/ujira-mcp": [
-    {
-      "at": "2026-11-29T05:43:57Z",
-      "stars": 0
-    }
-  ],
   "quangdang46/open-macro-recorder": [
     {
       "at": "2026-12-12T22:02:35Z",
@@ -4511,6 +4509,12 @@
       "stars": 0
     }
   ],
+  "rnclang/runcil": [
+    {
+      "at": "2026-12-30T06:12:40Z",
+      "stars": 1
+    }
+  ],
   "robloxbot012-wq/JStack": [
     {
       "at": "2026-12-22T13:55:01Z",
@@ -4535,16 +4539,16 @@
       "stars": 0
     }
   ],
-  "roshanoommenreji/thalam": [
-    {
-      "at": "2026-11-29T05:43:57Z",
-      "stars": 0
-    }
-  ],
   "roymcfarland/workflow-blueprint": [
     {
       "at": "2026-12-05T00:55:00Z",
       "stars": 1
+    }
+  ],
+  "rubycatco/pier-public": [
+    {
+      "at": "2026-12-30T06:12:40Z",
+      "stars": 4
     }
   ],
   "ryder777777/darwin-omega-wealth-swarm": [
@@ -4621,6 +4625,12 @@
     {
       "at": "2026-12-11T09:12:32Z",
       "stars": 3
+    }
+  ],
+  "securityCFS/SCOPE": [
+    {
+      "at": "2026-12-30T06:12:40Z",
+      "stars": 8
     }
   ],
   "sergeyhatunzev/arm64-stealth-cloud-browser-mcp": [
@@ -4924,10 +4934,6 @@
     }
   ],
   "tangency-labs/solidcraft": [
-    {
-      "at": "2026-11-29T05:43:57Z",
-      "stars": 18992
-    },
     {
       "at": "2026-11-29T15:05:38Z",
       "stars": 19084
