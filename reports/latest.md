@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-30 23:35
+Updated UTC: 2026-12-31 06:11
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-12-30 | 9099 | v0.78.0 | 2026-12-30 | 100+ | 100+ | 100+ | 23731 | 140 | not yet measurable | 4544 | Apache-2.0 |
-| [alphagov/govuk-helm-charts](https://github.com/alphagov/govuk-helm-charts) | infrastructure automation | 2026-12-30 | 22 | kubernetes-events-shipper-1.3.0 | 2026-11-19 | 100+ | 100+ | 100+ | 24 | not yet measurable | not yet measurable | 0 | MIT |
-| [devicechain-io/devicechain](https://github.com/devicechain-io/devicechain) | mcp server | 2026-12-30 | 11 | v2.1.0-rc.2 | 2026-12-30 | 78 | 100+ | 100+ | 10 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [altikva/spero](https://github.com/altikva/spero) | self hosted agent | 2026-12-30 | 5 | v0.7.0 | 2026-12-28 | 6 | 35 | 53 | 2 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [taskto-ai/taskto](https://github.com/taskto-ai/taskto) | self hosted agent | 2026-12-30 | 9 | v0.1.0 | 2026-12-24 | 6 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [dekopon-agents/dekopon](https://github.com/dekopon-agents/dekopon) | self hosted agent | 2026-12-30 | 20 | v0.255.0 | 2026-12-30 | 33 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [gretzke/t3-kanban](https://github.com/gretzke/t3-kanban) | self hosted agent | 2026-12-30 | 0 | none | — | 89 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [dbettin/bloody-mcp](https://github.com/dbettin/bloody-mcp) | mcp server | 2026-12-30 | 0 | none | — | 22 | 61 | 87 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [huzaihhyx/status](https://github.com/huzaihhyx/status) | server monitoring | 2026-12-30 | 0 | none | — | 99 | 99 | 100+ | 0 | 0 | not yet measurable | not yet measurable | unverified |
-| [KNDPZ/WASP](https://github.com/KNDPZ/WASP) | self hosted deployment | 2026-12-30 | 0 | v19.3.1g | 2026-12-30 | 4 | 33 | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [Chudware-Foundation/Chudware](https://github.com/Chudware-Foundation/Chudware) | self hosted deployment | 2026-12-31 | 43 | v0.4.2 | 2026-12-25 | 46 | 100+ | 100+ | 9 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [D2LE2/norix](https://github.com/D2LE2/norix) | self hosted paas | 2026-12-31 | 114 | v1.0.0-rc.1 | 2026-12-25 | 47 | 100+ | 100+ | 2 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [Deep-Sixed/ContextBridge-Computer-Engine](https://github.com/Deep-Sixed/ContextBridge-Computer-Engine) | self hosted agent | 2026-12-31 | 14 | none | — | 10 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [rajneeshmahala/webhook_automtn_backup](https://github.com/rajneeshmahala/webhook_automtn_backup) | infrastructure automation | 2026-12-31 | 0 | none | — | 10 | 97 | 100+ | 1 | not yet measurable | 0 | not yet measurable | unverified |
+| [Agenteca/agenteca-cli](https://github.com/Agenteca/agenteca-cli) | mcp server | 2026-12-31 | 0 | v0.14.1 | 2026-12-30 | 4 | 34 | 73 | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [dzuy09/sitepulse-ai-kit](https://github.com/dzuy09/sitepulse-ai-kit) | mcp server | 2026-12-31 | 0 | none | — | 1 | 26 | 26 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [michael-baker-us/lightkeeper](https://github.com/michael-baker-us/lightkeeper) | server monitoring | 2026-12-31 | 0 | none | — | 10 | 10 | 10 | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [anbobrowser/browser-env-check](https://github.com/anbobrowser/browser-env-check) | mcp server | 2026-12-31 | 0 | none | — | 1 | 6 | 8 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [dhipskind253/GarminMCP](https://github.com/dhipskind253/GarminMCP) | mcp server | 2026-12-31 | 0 | none | — | 3 | 3 | 3 | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [oldliufirst/AgentSync-Studio](https://github.com/oldliufirst/AgentSync-Studio) | self hosted agent | 2026-12-31 | 0 | v0.0.14 | 2026-12-29 | 1 | 2 | 17 | 2 | not yet measurable | not yet measurable | not yet measurable | MIT |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
