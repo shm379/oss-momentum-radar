@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2026-12-31 06:11
+Updated UTC: 2026-12-31 14:26
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [Chudware-Foundation/Chudware](https://github.com/Chudware-Foundation/Chudware) | self hosted deployment | 2026-12-31 | 43 | v0.4.2 | 2026-12-25 | 46 | 100+ | 100+ | 9 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [D2LE2/norix](https://github.com/D2LE2/norix) | self hosted paas | 2026-12-31 | 114 | v1.0.0-rc.1 | 2026-12-25 | 47 | 100+ | 100+ | 2 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [Deep-Sixed/ContextBridge-Computer-Engine](https://github.com/Deep-Sixed/ContextBridge-Computer-Engine) | self hosted agent | 2026-12-31 | 14 | none | — | 10 | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [rajneeshmahala/webhook_automtn_backup](https://github.com/rajneeshmahala/webhook_automtn_backup) | infrastructure automation | 2026-12-31 | 0 | none | — | 10 | 97 | 100+ | 1 | not yet measurable | 0 | not yet measurable | unverified |
-| [Agenteca/agenteca-cli](https://github.com/Agenteca/agenteca-cli) | mcp server | 2026-12-31 | 0 | v0.14.1 | 2026-12-30 | 4 | 34 | 73 | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [dzuy09/sitepulse-ai-kit](https://github.com/dzuy09/sitepulse-ai-kit) | mcp server | 2026-12-31 | 0 | none | — | 1 | 26 | 26 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [michael-baker-us/lightkeeper](https://github.com/michael-baker-us/lightkeeper) | server monitoring | 2026-12-31 | 0 | none | — | 10 | 10 | 10 | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [anbobrowser/browser-env-check](https://github.com/anbobrowser/browser-env-check) | mcp server | 2026-12-31 | 0 | none | — | 1 | 6 | 8 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [dhipskind253/GarminMCP](https://github.com/dhipskind253/GarminMCP) | mcp server | 2026-12-31 | 0 | none | — | 3 | 3 | 3 | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
-| [oldliufirst/AgentSync-Studio](https://github.com/oldliufirst/AgentSync-Studio) | self hosted agent | 2026-12-31 | 0 | v0.0.14 | 2026-12-29 | 1 | 2 | 17 | 2 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | rust automation | 2026-12-31 | 9010 | v0.78.0-nightly.20261231.257.1 | 2026-12-31 | 100+ | 100+ | 100+ | 23807 | not yet measurable | 980 | 4475 | Apache-2.0 |
+| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2026-12-31 | 1 | none | — | 100+ | 100+ | 100+ | 120 | 0 | 2 | 13 | MIT |
+| [nima-salamat/react-paas-deployer](https://github.com/nima-salamat/react-paas-deployer) | self hosted paas | 2026-12-31 | 0 | none | — | 100+ | 100+ | 100+ | 4 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [medlabib/bloodanything](https://github.com/medlabib/bloodanything) | mcp server | 2026-12-31 | 0 | v0.1.0 | 2026-12-30 | 23 | 28 | 28 | 4 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [mehrdadmb2/dual-ping-monitor](https://github.com/mehrdadmb2/dual-ping-monitor) | server monitoring | 2026-12-31 | 0 | none | — | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [sidhujag/syscoin-education-studio](https://github.com/sidhujag/syscoin-education-studio) | agent coordination | 2026-12-31 | 8 | none | — | 100+ | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [Pix3lqu4ntum/NeoLoop](https://github.com/Pix3lqu4ntum/NeoLoop) | mcp server | 2026-12-31 | 13 | none | — | 26 | 26 | 26 | 0 | not yet measurable | not yet measurable | not yet measurable | GPL-3.0 |
+| [aniketduttaAD/lumen-assistant](https://github.com/aniketduttaAD/lumen-assistant) | mcp server | 2026-12-31 | 0 | none | — | 1 | 12 | 18 | 0 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
+| [fsdultra/PortWatch](https://github.com/fsdultra/PortWatch) | server monitoring | 2026-12-31 | 0 | none | — | 10 | 10 | 10 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [ergonlabs-io/ai-tools-index](https://github.com/ergonlabs-io/ai-tools-index) | mcp server | 2026-12-31 | 13 | none | — | 1 | 7 | 30 | 1 | not yet measurable | not yet measurable | not yet measurable | NOASSERTION |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
