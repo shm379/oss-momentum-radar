@@ -67,6 +67,12 @@
       "stars": 0
     }
   ],
+  "AdrianShah/Hivelane": [
+    {
+      "at": "2027-01-01T19:47:11Z",
+      "stars": 2
+    }
+  ],
   "Agenteca/agenteca-cli": [
     {
       "at": "2026-12-31T06:11:21Z",
@@ -633,6 +639,12 @@
       "stars": 0
     }
   ],
+  "FJRG2007/polaris": [
+    {
+      "at": "2027-01-01T19:47:11Z",
+      "stars": 118
+    }
+  ],
   "FireController-FireDevOps/FireController": [
     {
       "at": "2026-12-23T22:52:40Z",
@@ -1106,6 +1118,12 @@
   "OrderofChaos33/sincor-mcp-server": [
     {
       "at": "2026-12-29T01:49:12Z",
+      "stars": 0
+    }
+  ],
+  "Orhan-Said/little-snitch-mcp-server": [
+    {
+      "at": "2027-01-01T19:47:11Z",
       "stars": 0
     }
   ],
@@ -1919,6 +1937,12 @@
       "stars": 0
     }
   ],
+  "bapho-bush/hindsight-access": [
+    {
+      "at": "2027-01-01T19:47:11Z",
+      "stars": 0
+    }
+  ],
   "basic-automation/Mummu": [
     {
       "at": "2026-12-29T14:57:03Z",
@@ -2261,6 +2285,12 @@
       "stars": 0
     }
   ],
+  "dev-toolings/ploydok": [
+    {
+      "at": "2027-01-01T19:47:11Z",
+      "stars": 3
+    }
+  ],
   "devicechain-io/devicechain": [
     {
       "at": "2026-12-30T23:35:18Z",
@@ -2375,6 +2405,12 @@
     {
       "at": "2026-12-20T04:53:44Z",
       "stars": 0
+    }
+  ],
+  "drthimble/thalamus": [
+    {
+      "at": "2027-01-01T19:47:11Z",
+      "stars": 1
     }
   ],
   "dryvist/ansible-proxmox": [
@@ -3139,6 +3175,10 @@
     {
       "at": "2027-01-01T06:45:43Z",
       "stars": 120
+    },
+    {
+      "at": "2027-01-01T19:47:11Z",
+      "stars": 120
     }
   ],
   "hugoferreira/airc": [
@@ -3234,6 +3274,10 @@
     },
     {
       "at": "2027-01-01T06:45:43Z",
+      "stars": 0
+    },
+    {
+      "at": "2027-01-01T19:47:11Z",
       "stars": 0
     }
   ],
@@ -3341,6 +3385,12 @@
       "stars": 5
     }
   ],
+  "jacobhopping/meridian-agent-infra": [
+    {
+      "at": "2027-01-01T19:47:11Z",
+      "stars": 0
+    }
+  ],
   "jakegallen/poascan": [
     {
       "at": "2026-12-02T21:29:59Z",
@@ -3423,6 +3473,12 @@
       "stars": 0
     }
   ],
+  "jsharpe-8020/tandem": [
+    {
+      "at": "2027-01-01T19:47:11Z",
+      "stars": 1
+    }
+  ],
   "julioaguiar07/doorman": [
     {
       "at": "2026-12-30T14:14:42Z",
@@ -3477,10 +3533,22 @@
       "stars": 0
     }
   ],
+  "kayedspace/laravel-mcp-bridge": [
+    {
+      "at": "2027-01-01T19:47:11Z",
+      "stars": 10
+    }
+  ],
   "kdcube/kdcube": [
     {
       "at": "2026-12-05T15:33:16Z",
       "stars": 27
+    }
+  ],
+  "kenny-wong/xifo-world-monitor": [
+    {
+      "at": "2027-01-01T19:47:11Z",
+      "stars": 3
     }
   ],
   "keptinventory/kept": [
@@ -4121,6 +4189,12 @@
       "stars": 0
     }
   ],
+  "monxley/wardmem": [
+    {
+      "at": "2027-01-01T19:47:11Z",
+      "stars": 0
+    }
+  ],
   "morshedgit/opensignoff": [
     {
       "at": "2026-12-02T21:29:59Z",
@@ -4493,6 +4567,12 @@
       "stars": 0
     }
   ],
+  "pratamaizzat/ot-mcp-gate": [
+    {
+      "at": "2027-01-01T19:47:11Z",
+      "stars": 9
+    }
+  ],
   "prathameshmane10/100-days-of-aws": [
     {
       "at": "2026-12-20T17:16:54Z",
@@ -4545,6 +4625,12 @@
     {
       "at": "2026-12-12T05:50:56Z",
       "stars": 0
+    }
+  ],
+  "rafalpodles/board-planner": [
+    {
+      "at": "2027-01-01T19:47:11Z",
+      "stars": 4
     }
   ],
   "rafast/askesis": [
