@@ -45,12 +45,6 @@
       "stars": 4
     }
   ],
-  "7NSTEVE/Migratool": [
-    {
-      "at": "2026-12-01T01:07:53Z",
-      "stars": 0
-    }
-  ],
   "ASTRANL/astranl-mcp": [
     {
       "at": "2026-12-19T05:03:28Z",
@@ -150,10 +144,6 @@
     }
   ],
   "Aquaticats/Monochromatic": [
-    {
-      "at": "2026-12-01T01:07:53Z",
-      "stars": 7
-    },
     {
       "at": "2026-12-05T00:55:00Z",
       "stars": 7
@@ -255,6 +245,18 @@
       "stars": 8
     }
   ],
+  "ArcavenAE/director": [
+    {
+      "at": "2027-01-01T06:45:43Z",
+      "stars": 0
+    }
+  ],
+  "Archway-AI/archway-crm": [
+    {
+      "at": "2027-01-01T06:45:43Z",
+      "stars": 0
+    }
+  ],
   "Ascaronus/RAG": [
     {
       "at": "2026-12-11T09:12:32Z",
@@ -308,12 +310,6 @@
   "Basiliskin/agentic-data-ops": [
     {
       "at": "2026-12-25T05:54:32Z",
-      "stars": 0
-    }
-  ],
-  "BeenamoniAjay/linux-server-administration-infrastructure-automation": [
-    {
-      "at": "2026-12-01T01:07:53Z",
       "stars": 0
     }
   ],
@@ -423,15 +419,13 @@
       "stars": 400
     }
   ],
-  "ClickerMonkey/fnloom": [
-    {
-      "at": "2026-12-01T01:07:53Z",
-      "stars": 0
-    }
-  ],
   "Consiliency/pmcp": [
     {
       "at": "2026-12-31T23:31:06Z",
+      "stars": 24
+    },
+    {
+      "at": "2027-01-01T06:45:43Z",
       "stars": 24
     }
   ],
@@ -843,17 +837,7 @@
   ],
   "KNDPZ/WASP": [
     {
-      "at": "2026-12-01T01:07:53Z",
-      "stars": 0
-    },
-    {
       "at": "2026-12-30T23:35:18Z",
-      "stars": 0
-    }
-  ],
-  "Keiichi4414/frontatlas-data": [
-    {
-      "at": "2026-12-01T01:07:53Z",
       "stars": 0
     }
   ],
@@ -1070,6 +1054,12 @@
   "Ngone6325/fast-onepack": [
     {
       "at": "2026-12-20T04:53:44Z",
+      "stars": 0
+    }
+  ],
+  "NikkoAKstd/neo": [
+    {
+      "at": "2027-01-01T06:45:43Z",
       "stars": 0
     }
   ],
@@ -1327,6 +1317,12 @@
     {
       "at": "2026-12-14T07:49:06Z",
       "stars": 0
+    }
+  ],
+  "Silo-Server/silo-server": [
+    {
+      "at": "2027-01-01T06:45:43Z",
+      "stars": 1677
     }
   ],
   "SitpiRajendran/Vercio": [
@@ -1714,10 +1710,6 @@
     }
   ],
   "alphagov/govuk-helm-charts": [
-    {
-      "at": "2026-12-01T01:07:53Z",
-      "stars": 24
-    },
     {
       "at": "2026-12-19T21:13:18Z",
       "stars": 24
@@ -2138,10 +2130,6 @@
     }
   ],
   "corten-run/corten": [
-    {
-      "at": "2026-12-01T01:07:53Z",
-      "stars": 10
-    },
     {
       "at": "2026-12-02T21:29:59Z",
       "stars": 10
@@ -2977,10 +2965,6 @@
   ],
   "hproxy-com/free-proxy-list": [
     {
-      "at": "2026-12-01T01:07:53Z",
-      "stars": 107
-    },
-    {
       "at": "2026-12-02T21:29:59Z",
       "stars": 107
     },
@@ -3151,6 +3135,10 @@
     {
       "at": "2026-12-31T14:26:30Z",
       "stars": 120
+    },
+    {
+      "at": "2027-01-01T06:45:43Z",
+      "stars": 120
     }
   ],
   "hugoferreira/airc": [
@@ -3242,6 +3230,10 @@
     },
     {
       "at": "2026-12-30T23:35:18Z",
+      "stars": 0
+    },
+    {
+      "at": "2027-01-01T06:45:43Z",
       "stars": 0
     }
   ],
@@ -3461,6 +3453,12 @@
       "stars": 0
     }
   ],
+  "k-k1/agent-fleet": [
+    {
+      "at": "2027-01-01T06:45:43Z",
+      "stars": 18
+    }
+  ],
   "kLOsk/adloop": [
     {
       "at": "2026-12-16T05:54:38Z",
@@ -3494,12 +3492,6 @@
   "khwd20060-beep/Cybersecurity-Incident-Management-System": [
     {
       "at": "2026-12-25T22:49:42Z",
-      "stars": 0
-    }
-  ],
-  "kiff/planque": [
-    {
-      "at": "2026-12-01T01:07:53Z",
       "stars": 0
     }
   ],
@@ -3671,6 +3663,12 @@
       "stars": 9
     }
   ],
+  "linkgents/linkgents-mcp": [
+    {
+      "at": "2027-01-01T06:45:43Z",
+      "stars": 0
+    }
+  ],
   "liqflow-llc/liqflow-mcp": [
     {
       "at": "2026-12-30T23:35:18Z",
@@ -3811,12 +3809,6 @@
     {
       "at": "2026-12-13T13:20:56Z",
       "stars": 0
-    }
-  ],
-  "magicprinc/python-mcp": [
-    {
-      "at": "2026-12-01T01:07:53Z",
-      "stars": 1
     }
   ],
   "magnusfroste/flowwink": [
@@ -4397,12 +4389,6 @@
       "stars": 0
     }
   ],
-  "oxynlabs/klupt-mcp": [
-    {
-      "at": "2026-12-01T01:07:53Z",
-      "stars": 1
-    }
-  ],
   "ozmos343/casu-mcp": [
     {
       "at": "2026-12-14T07:49:06Z",
@@ -4681,12 +4667,6 @@
       "stars": 0
     }
   ],
-  "rezmoss/Passback": [
-    {
-      "at": "2026-12-01T01:07:53Z",
-      "stars": 1
-    }
-  ],
   "ritwik-mukherjee/tested-mcp": [
     {
       "at": "2026-12-28T16:45:49Z",
@@ -4741,10 +4721,10 @@
       "stars": 0
     }
   ],
-  "ryuhq/ryu-marketplace": [
+  "s243a/UnifyWeaver": [
     {
-      "at": "2026-12-01T01:07:53Z",
-      "stars": 2
+      "at": "2027-01-01T06:45:43Z",
+      "stars": 11
     }
   ],
   "s977043/dynamic-agent-topology": [
@@ -4927,6 +4907,12 @@
       "stars": 0
     }
   ],
+  "slieberth/rust-network-bdd": [
+    {
+      "at": "2027-01-01T06:45:43Z",
+      "stars": 0
+    }
+  ],
   "sm26449/webterm": [
     {
       "at": "2026-12-20T21:32:04Z",
@@ -4957,6 +4943,12 @@
       "stars": 50
     }
   ],
+  "song-nguyet/holoneuralese": [
+    {
+      "at": "2027-01-01T06:45:43Z",
+      "stars": 1
+    }
+  ],
   "soontobemil/agent-control": [
     {
       "at": "2026-12-27T05:37:59Z",
@@ -4985,6 +4977,12 @@
     {
       "at": "2026-12-18T21:55:07Z",
       "stars": 2
+    }
+  ],
+  "spkane/freecad-addon-robust-mcp-server": [
+    {
+      "at": "2027-01-01T06:45:43Z",
+      "stars": 315
     }
   ],
   "srikanta30/vebluai": [
@@ -5122,10 +5120,6 @@
     }
   ],
   "tangency-labs/solidcraft": [
-    {
-      "at": "2026-12-01T01:07:53Z",
-      "stars": 19332
-    },
     {
       "at": "2026-12-04T01:02:23Z",
       "stars": 19740
@@ -5289,6 +5283,10 @@
     {
       "at": "2026-12-16T05:54:38Z",
       "stars": 332
+    },
+    {
+      "at": "2027-01-01T06:45:43Z",
+      "stars": 528
     }
   ],
   "tomorrow-dev/tomorrow-code": [
@@ -5374,6 +5372,12 @@
   "valentinalexeev/mcp-transport": [
     {
       "at": "2026-12-15T10:02:04Z",
+      "stars": 0
+    }
+  ],
+  "vasdko4/universal-crm-ua": [
+    {
+      "at": "2027-01-01T06:45:43Z",
       "stars": 0
     }
   ],
