@@ -249,6 +249,10 @@
     {
       "at": "2026-12-31T23:31:06Z",
       "stars": 8
+    },
+    {
+      "at": "2027-01-02T06:01:30Z",
+      "stars": 8
     }
   ],
   "ArcavenAE/director": [
@@ -260,6 +264,10 @@
   "Archway-AI/archway-crm": [
     {
       "at": "2027-01-01T06:45:43Z",
+      "stars": 0
+    },
+    {
+      "at": "2027-01-02T06:01:30Z",
       "stars": 0
     }
   ],
@@ -847,6 +855,12 @@
       "stars": 0
     }
   ],
+  "KLC-CambridgeEnglish/klc-status": [
+    {
+      "at": "2027-01-02T06:01:30Z",
+      "stars": 0
+    }
+  ],
   "KNDPZ/WASP": [
     {
       "at": "2026-12-30T23:35:18Z",
@@ -971,6 +985,18 @@
     {
       "at": "2026-12-26T12:56:00Z",
       "stars": 0
+    }
+  ],
+  "Mickaell22/mcp-context-dashboard": [
+    {
+      "at": "2027-01-02T06:01:30Z",
+      "stars": 0
+    }
+  ],
+  "Mickaell22/mcp-context-server": [
+    {
+      "at": "2027-01-02T06:01:30Z",
+      "stars": 5
     }
   ],
   "Mihailorama/orgfold": [
@@ -1205,6 +1231,12 @@
       "stars": 0
     }
   ],
+  "Priyadharshan0903/valet": [
+    {
+      "at": "2027-01-02T06:01:30Z",
+      "stars": 1
+    }
+  ],
   "Pugal2601/AWS_projects": [
     {
       "at": "2026-12-10T14:24:33Z",
@@ -1268,6 +1300,12 @@
   "Ryuki0x1/CallBench": [
     {
       "at": "2026-12-22T00:29:07Z",
+      "stars": 0
+    }
+  ],
+  "SDNick484/ha-deploy": [
+    {
+      "at": "2027-01-02T06:01:30Z",
       "stars": 0
     }
   ],
@@ -2121,6 +2159,12 @@
     {
       "at": "2026-12-05T15:33:16Z",
       "stars": 217
+    }
+  ],
+  "connorwhite-online/loadpath": [
+    {
+      "at": "2027-01-02T06:01:30Z",
+      "stars": 3
     }
   ],
   "contentmaster669-tech/usecue.online": [
@@ -3563,6 +3607,12 @@
       "stars": 0
     }
   ],
+  "kibovrwa/unblurimg-mcp": [
+    {
+      "at": "2027-01-02T06:01:30Z",
+      "stars": 0
+    }
+  ],
   "kinako404/kshell": [
     {
       "at": "2026-12-28T16:45:49Z",
@@ -3843,6 +3893,12 @@
     {
       "at": "2026-12-27T22:11:33Z",
       "stars": 52
+    }
+  ],
+  "lvyanyan/agent-blackboard": [
+    {
+      "at": "2027-01-02T06:01:30Z",
+      "stars": 0
     }
   ],
   "lyibai/opspulse": [
@@ -4561,6 +4617,12 @@
       "stars": 0
     }
   ],
+  "prasaddkadam/automated-windows-infrastructure-lab": [
+    {
+      "at": "2027-01-02T06:01:30Z",
+      "stars": 0
+    }
+  ],
   "prasenjit-net/go-virtual": [
     {
       "at": "2026-12-16T17:08:52Z",
@@ -4576,6 +4638,12 @@
   "prathameshmane10/100-days-of-aws": [
     {
       "at": "2026-12-20T17:16:54Z",
+      "stars": 0
+    }
+  ],
+  "praths04/semi-supply-monitor": [
+    {
+      "at": "2027-01-02T06:01:30Z",
       "stars": 0
     }
   ],
@@ -4701,6 +4769,10 @@
     {
       "at": "2026-12-31T06:11:21Z",
       "stars": 1
+    },
+    {
+      "at": "2027-01-02T06:01:30Z",
+      "stars": 1
     }
   ],
   "raultov/cdp-lite": [
@@ -4817,6 +4889,12 @@
     {
       "at": "2026-12-23T22:52:40Z",
       "stars": 1
+    }
+  ],
+  "saagpatel/mcp-trust": [
+    {
+      "at": "2027-01-02T06:01:30Z",
+      "stars": 0
     }
   ],
   "sandbox-quantum/switch": [
@@ -5453,6 +5531,12 @@
     {
       "at": "2026-12-19T11:57:19Z",
       "stars": 5
+    }
+  ],
+  "utkarsh-manoj-pandey/norva": [
+    {
+      "at": "2027-01-02T06:01:30Z",
+      "stars": 4
     }
   ],
   "valentinalexeev/mcp-transport": [

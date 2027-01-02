@@ -1,21 +1,21 @@
 # OSS Momentum Radar
 
-Updated UTC: 2027-01-01 19:47
+Updated UTC: 2027-01-02 06:01
 
 Recent commits indicate activity, **not** a guarantee of quality. Star growth is reported only after sufficient saved observations.
 
 | Repository | Search topics | Last push (UTC) | Open items* | Latest release | Release date | Commits (24h) | Commits (7d) | Commits (30d) | Stars | Stars gained (24h) | Stars gained (7d) | Stars gained (30d) | License metadata |
 | --- | --- | --- | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list) | mcp server | 2027-01-01 | 1 | none | — | 100+ | 100+ | 100+ | 120 | 0 | not yet measurable | not yet measurable | MIT |
-| [FJRG2007/polaris](https://github.com/FJRG2007/polaris) | self hosted deployment | 2027-01-01 | 118 | ios-v0.1.7 | 2027-01-01 | 99 | 100+ | 100+ | 118 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
-| [kayedspace/laravel-mcp-bridge](https://github.com/kayedspace/laravel-mcp-bridge) | mcp server | 2027-01-01 | 0 | v0.2.60 | 2026-12-30 | 63 | 100+ | 100+ | 10 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [pratamaizzat/ot-mcp-gate](https://github.com/pratamaizzat/ot-mcp-gate) | rust web data | 2027-01-01 | 50 | v0.2.1 | 2026-12-27 | 35 | 79 | 100+ | 9 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [kenny-wong/xifo-world-monitor](https://github.com/kenny-wong/xifo-world-monitor) | server monitoring | 2027-01-01 | 0 | v2.132.0 | 2027-01-01 | 8 | 33 | 100+ | 3 | not yet measurable | not yet measurable | not yet measurable | GPL-3.0 |
-| [dev-toolings/ploydok](https://github.com/dev-toolings/ploydok) | self hosted paas | 2027-01-01 | 2 | v0.1.2 | 2026-12-28 | 57 | 100+ | 100+ | 3 | not yet measurable | not yet measurable | not yet measurable | AGPL-3.0 |
-| [AdrianShah/Hivelane](https://github.com/AdrianShah/Hivelane) | agent coordination | 2027-01-01 | 21 | none | — | 12 | 96 | 100+ | 2 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [jsharpe-8020/tandem](https://github.com/jsharpe-8020/tandem) | mcp server | 2027-01-01 | 0 | v3.6.0 | 2027-01-01 | 17 | 73 | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | MIT |
-| [drthimble/thalamus](https://github.com/drthimble/thalamus) | self hosted agent | 2027-01-01 | 0 | v2.1.2 | 2027-01-01 | 4 | 56 | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
-| [Orhan-Said/little-snitch-mcp-server](https://github.com/Orhan-Said/little-snitch-mcp-server) | mcp server | 2027-01-01 | 0 | v0.2.4 | 2026-12-31 | 10 | 37 | 43 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [Aquaticats/Monochromatic](https://github.com/Aquaticats/Monochromatic) | rust automation | 2027-01-02 | 671 | monochromatic-nested-wayland-session-v0.8.0 | 2027-01-02 | 100+ | 100+ | 100+ | 8 | 0 | 0 | not yet measurable | LGPL-3.0 |
+| [connorwhite-online/loadpath](https://github.com/connorwhite-online/loadpath) | mcp server | 2027-01-02 | 91 | v0.1.11 | 2026-12-31 | 100+ | 100+ | 100+ | 3 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [rajneeshmahala/webhook_automtn_backup](https://github.com/rajneeshmahala/webhook_automtn_backup) | infrastructure automation | 2027-01-02 | 0 | none | — | 20 | 86 | 100+ | 1 | not yet measurable | 0 | not yet measurable | unverified |
+| [Priyadharshan0903/valet](https://github.com/Priyadharshan0903/valet) | self hosted agent | 2027-01-02 | 39 | none | — | 100+ | 100+ | 100+ | 1 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [KLC-CambridgeEnglish/klc-status](https://github.com/KLC-CambridgeEnglish/klc-status) | server monitoring | 2027-01-02 | 0 | none | — | 24 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [Archway-AI/archway-crm](https://github.com/Archway-AI/archway-crm) | open source CRM | 2027-01-02 | 4 | v2.6.1 | 2026-12-31 | 64 | 100+ | 100+ | 0 | not yet measurable | not yet measurable | not yet measurable | Apache-2.0 |
+| [prasaddkadam/automated-windows-infrastructure-lab](https://github.com/prasaddkadam/automated-windows-infrastructure-lab) | infrastructure automation | 2027-01-02 | 0 | none | — | 11 | 14 | 14 | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [praths04/semi-supply-monitor](https://github.com/praths04/semi-supply-monitor) | mcp server, server monitoring | 2027-01-02 | 0 | none | — | 5 | 11 | 19 | 0 | not yet measurable | not yet measurable | not yet measurable | unverified |
+| [SDNick484/ha-deploy](https://github.com/SDNick484/ha-deploy) | self hosted deployment | 2027-01-02 | 1 | none | — | 2 | 9 | 98 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
+| [saagpatel/mcp-trust](https://github.com/saagpatel/mcp-trust) | mcp server | 2027-01-02 | 2 | v0.1.1 | 2026-07-03 | 8 | 8 | 54 | 0 | not yet measurable | not yet measurable | not yet measurable | MIT |
 
 ## Limitations
 - Not GitHub's official Trending list. Results come from sampled GitHub Search queries.
